@@ -1,0 +1,1308 @@
+{
+  "license": "CC-BY-4.0",
+  "source": "https://allaiprice.com/en/welfare",
+  "synced_at": "2026-12-29T21:51:45.912Z",
+  "count": 130,
+  "quotas": [
+    {
+      "slug": "openai-researcher-access-program",
+      "vendor": "OpenAI",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 7200,
+      "gives": "研究者申请通过后最高送 1000 美元 API 额度，12 个月内有效，每季度审核一次",
+      "url": "https://platform.openai.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "keenable-search-monthly",
+      "vendor": "Keenable",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 2880,
+      "gives": "每月送 10 万次搜索/抓取请求（含 MCP），用完停机不扣费，按官方按量价折算",
+      "url": "https://keenable.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "aws-free-tier-bedrock-new",
+      "vendor": "AWS",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 1334,
+      "gives": "新客户注册即送 100 美元，完成控制台探索任务最多再领 100 美元，免费计划 6 个月内可用于 Amazon Bedrock 等服务且不自动扣费",
+      "url": "https://aws.amazon.com/bedrock/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "hinference-ovhcloud-new",
+      "vendor": "OVHcloud",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 1333.22,
+      "gives": "首次创建公有云项目送 200 美元，激活后一个月可用于 AI 开发和部署",
+      "url": "https://endpoints.ai.cloud.ovh.net/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "doubao-teacher-202612",
+      "vendor": "豆包工作",
+      "cycle": "limited",
+      "region": "domestic",
+      "value_cny": 1000,
+      "gives": "认证教师可领 6 个月专属会员（按月发放），含每月 68 元标准额度、百元创作包及优先通道，需电脑端领取",
+      "url": "https://www.doubao.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "reducto-new",
+      "vendor": "Reducto",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 999.91,
+      "gives": "新账号有 150 美元文档处理额度，可用于解析、提取，按实际处理量扣减",
+      "url": "https://reducto.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "amd-developer-cloud-new",
+      "vendor": "AMD Developer Cloud",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 720,
+      "gives": "申请通过送 100 美元 MI300X 算力，到账起 30 天有效。关机仍计费，须销毁实例才停。已绑卡用完自动扣费，无支付方式到期或用完会删除实例和数据。",
+      "url": "https://www.amd.com/en/developer/resources/cloud-access.html",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "rime-monthly",
+      "vendor": "Rime",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 333.31,
+      "gives": "每月送 50 美元语音额度，可合成约 1667 分钟 Mist v3",
+      "url": "https://rime.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "nebius-builder-program-new",
+      "vendor": "Nebius",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 333.3,
+      "gives": "免费加入送 25 美元 AI Cloud 竞价 GPU 额度与 25 美元 Token Factory 推理额度，90 天有效，限学习测试",
+      "url": "https://studio.nebius.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "articul8-bivia-new",
+      "vendor": "Articul8 Bivia",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 300,
+      "gives": "新用户免绑卡领 10 亿免费输入 tokens，用于多模态决策模型 API，按官方单价折算",
+      "url": "https://articul8.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "alibaba-bailian-student",
+      "vendor": "阿里云百炼学生礼包",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 300,
+      "gives": "中国高校学生完成实名和学生认证，可领 300 元百炼抵扣金，领取起一年有效",
+      "url": "https://university.aliyun.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "kiro-students-monthly",
+      "vendor": "Kiro 学生计划",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 266.64,
+      "gives": "指定高校学生完成认证后，每月送 1000 积分，连送一年，按官方加购价折算",
+      "url": "https://kiro.dev/pricing/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "aws-quick-plus-new",
+      "vendor": "AWS Quick",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 166.65,
+      "gives": "新账号免绑卡领 30 天 Plus 试用（按月标价 25 美元），含 10 GB 存储、团队空间及 M365 扩展",
+      "url": "https://aws.amazon.com/q/developer/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "telnyx-ai-new",
+      "vendor": "Telnyx",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 166.65,
+      "gives": "预试用账号自动获赠 25 美元，可用于语音和智能助手，升级普通试用后赠额会变更",
+      "url": "https://portal.telnyx.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "autoclaw-new",
+      "vendor": "智谱 AutoClaw",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 120,
+      "gives": "新用户注册领取 2 亿 Tokens（官方标价价值 120 元），可在客户端内调用多种模型",
+      "url": "https://open.bigmodel.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "workbuddy-teacher-monthly",
+      "vendor": "WorkBuddy 教育公益版",
+      "cycle": "month",
+      "region": "domestic",
+      "value_cny": 100,
+      "gives": "中小学在职教师认证后，每月送 2000 积分，连送 12 个月，按官方企业版加量包估算",
+      "url": "https://www.workbuddy.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "qwenwork-ecommerce-cert-202612",
+      "vendor": "千问办公",
+      "cycle": "limited",
+      "region": "domestic",
+      "value_cny": 98,
+      "gives": "电商从业者绑定店铺完成认证，免费领 1 个月个人标准版会员（含 2,000 通用积分，原价 98 元/月），已订阅用户顺延 1 个月或增发 2,000 积分",
+      "url": "https://tongyi.aliyun.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "api-nvidia-nim-free",
+      "vendor": "NVIDIA NIM (build.nvidia.com)",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 70,
+      "gives": "API 直连免绑卡 · 免费 1,000–5,000 Credits，直接调 DeepSeek / Llama / Qwen / Nemotron OpenAI 兼容端点",
+      "url": "https://build.nvidia.com/",
+      "updated_at": "2026-12-29T21:38:23.716134Z"
+    },
+    {
+      "slug": "lightvela-cn-first-month",
+      "vendor": "腾讯 LightVela 国内站",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 68,
+      "gives": "新用户选启航月付 4500 积分档，首单免费用一个月，含 4500 模型积分。",
+      "url": "https://cloud.tencent.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "exa-onboarding-new",
+      "vendor": "Exa",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 66.78,
+      "gives": "首个团队在控制台完成新手引导送一次性 10 美元搜索和网页提取额度，不过期",
+      "url": "https://dashboard.exa.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "exa-api-monthly",
+      "vendor": "Exa",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 66.78,
+      "gives": "首个团队每月 1 日自动重置 10 美元搜索和网页提取额度，最多约 2500 次 Lite 搜索，不结转",
+      "url": "https://dashboard.exa.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "api-cerebras-daily",
+      "vendor": "Cerebras Inference",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 60,
+      "gives": "API 直连免绑卡 · 每日 1,000,000 Tokens 极速开源模型推理（Llama / Qwen，2,000+ tok/s）",
+      "url": "https://cloud.cerebras.ai/",
+      "updated_at": "2026-12-29T21:38:23.716134Z"
+    },
+    {
+      "slug": "tavily-api-monthly",
+      "vendor": "Tavily",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 53.33,
+      "gives": "免费档每月 1000 点，普通搜索每次 1 点，按官方按量价折算",
+      "url": "https://app.tavily.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "langsmith-managed-agents-202612",
+      "vendor": "LangSmith",
+      "cycle": "limited",
+      "region": "overseas",
+      "value_cny": 50,
+      "gives": "新用户 12 月 31 日前免费构建 Managed Agents，免费档含每月 7 美元 Fleet 模型额度",
+      "url": "https://smith.langchain.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "api-sambanova-daily",
+      "vendor": "SambaNova Cloud",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 50,
+      "gives": "API 直连免绑卡 · 每日免费 RDU 高速 DeepSeek / Llama / Qwen 推理调用",
+      "url": "https://cloud.sambanova.ai/",
+      "updated_at": "2026-12-29T21:38:23.716134Z"
+    },
+    {
+      "slug": "trae-cn-new",
+      "vendor": "TRAE",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 50,
+      "gives": "国内版新注册免费账号送 1000 积分，按官方积分增购价折算",
+      "url": "https://www.trae.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "api-mistral-experiment",
+      "vendor": "Mistral La Plateforme (Experiment)",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 45,
+      "gives": "API 直连免绑卡（仅手机验证）· 每月 10 亿免费实验 Token + Codestral 免费补全 API",
+      "url": "https://console.mistral.ai/",
+      "updated_at": "2026-12-29T21:38:23.716134Z"
+    },
+    {
+      "slug": "api-cloudflare-workers-ai",
+      "vendor": "Cloudflare Workers AI",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 40,
+      "gives": "API 直连免绑卡 · 每日免费 10,000 Neurons（覆盖 Llama / Qwen / BGE / Whisper / Flux）",
+      "url": "https://developers.cloudflare.com/workers-ai/",
+      "updated_at": "2026-12-29T21:38:23.716134Z"
+    },
+    {
+      "slug": "firecrawl-monthly",
+      "vendor": "Firecrawl",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 36,
+      "gives": "免费档每月送 1000 积分（约 1000 页抓取或 500 次搜索），按官方增购价折算",
+      "url": "https://www.firecrawl.dev/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "api-cohere-trial",
+      "vendor": "Cohere Trial API",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 35,
+      "gives": "API 直连免绑卡 · 每月 1,000 次免费 Command / Embed v4 / Rerank 3.5 调用（20 req/min）",
+      "url": "https://dashboard.cohere.com/",
+      "updated_at": "2026-12-29T21:38:23.716134Z"
+    },
+    {
+      "slug": "scnet-double11-new",
+      "vendor": "超算互联网",
+      "cycle": "limited",
+      "region": "domestic",
+      "value_cny": 34,
+      "gives": "活动期新用户领 1 亿词元，首期默认 GLM-5.3-Flash，按官方同模型资源包原价折算",
+      "url": "https://www.scnet.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "cerebras-new",
+      "vendor": "Cerebras",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 33.33,
+      "gives": "新账号绑卡领 5 美元体验额度，30 天内用完，到期用量暂停",
+      "url": "https://cloud.cerebras.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "nace-drex-monthly",
+      "vendor": "Nace Drex",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 33.33,
+      "gives": "注册满一个月后每月送 5 美元，按注册日发放，下次发放时清零",
+      "url": "https://nacedrex.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "nace-drex-new",
+      "vendor": "Nace Drex",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 33.33,
+      "gives": "新账号通过验证后送 5 美元，可用于模型、文档解析和搜索，三个月有效",
+      "url": "https://nacedrex.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "simular-box-new",
+      "vendor": "Simular Box",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 33.33,
+      "gives": "新账号送 5000 积分（5 美元），约可用 25 小时云桌面，90 天有效",
+      "url": "https://www.simular.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "zed-trial-new",
+      "vendor": "Zed",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 33.33,
+      "gives": "14 天试用内送 5 美元 GPT-6 Luna 用量，与 Delta 共用额度",
+      "url": "https://zed.dev/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "tencent-yuanbao-search-monthly",
+      "vendor": "腾讯元宝搜索",
+      "cycle": "month",
+      "region": "domestic",
+      "value_cny": 28,
+      "gives": "每月送 2000 次联网搜索，按官方极速版每千次 14 元折算",
+      "url": "https://yuanbao.tencent.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "qoder-new",
+      "vendor": "Qoder 国际版",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 26.66,
+      "gives": "首次登录客户端送 14 天 Pro 试用和 300 积分，按官方资源包折算",
+      "url": "https://qoder.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "trae-free",
+      "vendor": "TRAE",
+      "cycle": "month",
+      "region": "domestic",
+      "value_cny": 25,
+      "gives": "国内版免费账号每月登录领 500 积分，当月用完，按官方积分增购价折算",
+      "url": "https://www.trae.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "workbuddy-monthly",
+      "vendor": "WorkBuddy",
+      "cycle": "month",
+      "region": "domestic",
+      "value_cny": 25,
+      "gives": "个人体验版每月 500 积分，可在客户端使用，按官方加量包折算",
+      "url": "https://www.workbuddy.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "baidu-qianfan-new",
+      "vendor": "百度千帆",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 20,
+      "gives": "新注册并实名送 20 元平台代金券，有效期一个月",
+      "url": "https://console.bce.baidu.com/qianfan/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "aliyun-wanxiaozhi-new",
+      "vendor": "阿里云万小智",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 20,
+      "gives": "新客免费获赠 2000 灵感值用于体验 AI 建站与创作，网站正式发布需购版本",
+      "url": "https://www.aliyun.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "sense-raccoon-new",
+      "vendor": "商汤小浣熊",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 19.8,
+      "gives": "新账号注册后自动送 3000 积分，按官方小积分包折算",
+      "url": "https://xiaohuanxiong.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "livekit-inference-monthly",
+      "vendor": "LiveKit",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 16.67,
+      "gives": "免费档每月送 2.50 美元推理额度，可调用托管的文字和语音模型",
+      "url": "https://cloud.livekit.io/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "siliconflow-cn-verified",
+      "vendor": "硅基流动",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 16,
+      "gives": "完成实名认证后，在活动中心手动领 16 元通用代金券",
+      "url": "https://cloud.siliconflow.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "tencent-adp-monthly",
+      "vendor": "腾讯云智能体开发平台",
+      "cycle": "month",
+      "region": "domestic",
+      "value_cny": 15,
+      "gives": "实名主账号手动开通免费体验版，每月发 1.5 万资源点，按官方抵扣价折算",
+      "url": "https://lke.cloud.tencent.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "elevenlabs-monthly",
+      "vendor": "ElevenLabs",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 14.4,
+      "gives": "免费档每月 1 万积分，可做语音合成或转文字，按官方 Starter 月付所含积分折算",
+      "url": "https://elevenlabs.io/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "bailian-new",
+      "vendor": "阿里云百炼",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 14,
+      "gives": "新开通各模型通常各送 100 万词元，90 天有效，按 qwen4-max 八成输入、两成输出举例",
+      "url": "https://bailian.console.aliyun.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "kiro-free",
+      "vendor": "Kiro",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 13.33,
+      "gives": "免费档每月送 50 积分，可用 Claude 5.6 Sonnet / Haiku 及 DeepSeek V4 等开源模型",
+      "url": "https://kiro.dev/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "qoder-cn-new",
+      "vendor": "Qoder 国内版",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 12,
+      "gives": "新账号有 14 天 Pro 体验和 300 积分，按官方个人资源包折算",
+      "url": "https://qoder.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "qiniu-ai-new",
+      "vendor": "七牛云",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 10.8,
+      "gives": "新注册开发者账号即送 300 万免费 Token 资源包，可创建 API Key 调用主流模型",
+      "url": "https://www.qiniu.com/products/ai-token-api",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "quwork-new",
+      "vendor": "QuWork",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 10,
+      "gives": "新用户下载客户端并注册即得 1000 积分，可用于对话、生图与视频生成",
+      "url": "https://quwork.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "ant-ling-monthly",
+      "vendor": "蚂蚁百灵",
+      "cycle": "month",
+      "region": "domestic",
+      "value_cny": 10,
+      "gives": "新计费平台每月 1 日自动发 10 元模型抵扣券，发放当月用完",
+      "url": "https://ling.tbox.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "xfyun-astudio-new",
+      "vendor": "讯飞 AStudio",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 10,
+      "gives": "下载安装并首次登录可领 1000 积分，3 个月内可用，按官方积分增购价折算",
+      "url": "https://xinghuo.xfyun.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "jigsawstack-monthly",
+      "vendor": "JigsawStack",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 7,
+      "gives": "每月送 100 万 tokens，可用全套结构化小模型 API，按官方超额价折算",
+      "url": "https://jigsawstack.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "tinyfish-hobby-daily",
+      "vendor": "TinyFish",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 7,
+      "gives": "TinyFetch 每天免费 1000 个 URL（约 7 元），TinySearch 每小时 500 次搜索",
+      "url": "https://tinyfish.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "viggle-api-new-user",
+      "vendor": "Viggle API",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 7,
+      "gives": "新注册账号送 100 积分（约 1 美元），可调用 Viggle H3、JST-1/2、GPT Image 2.5 等 API",
+      "url": "https://viggle.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "fireworks-ai-new",
+      "vendor": "Fireworks AI",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 6.67,
+      "gives": "新账号送 1 美元体验额度，可调用开源模型推理接口，未绑卡限每分钟 10 次请求，用完暂停",
+      "url": "https://fireworks.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "qwenwork-daily",
+      "vendor": "千问办公",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 5,
+      "gives": "每日登录送 100 积分，可体验办公任务与对话（有效期内不参与月赠）",
+      "url": "https://tongyi.aliyun.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "scnet-model-new",
+      "vendor": "超算互联网模型服务",
+      "cycle": "limited",
+      "region": "domestic",
+      "value_cny": 3.4,
+      "gives": "活动期新注册账号可领 1000 万词元，当前展示 GLM-5.3-Flash，按该模型资源包原价估算",
+      "url": "https://www.scnet.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "hf-zerogpu-daily",
+      "vendor": "Hugging Face",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 3.33,
+      "gives": "免费账号每天有 5 分钟 ZeroGPU 用量，按官方超额用量价折算",
+      "url": "https://huggingface.co/spaces",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "trae-cn-daily",
+      "vendor": "TRAE",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 2.5,
+      "gives": "国内版免费账号每天签到领 50 积分，按官方积分增购价折算",
+      "url": "https://www.trae.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "baidu-miaoda-daily",
+      "vendor": "百度秒哒",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 2.2,
+      "gives": "免费账号每日登录送 100 秒点，每月最多 700，按官方加油包价折算",
+      "url": "https://miaoda.baidu.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "sense-raccoon-daily",
+      "vendor": "商汤小浣熊",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 1.98,
+      "gives": "每天自动送 300 积分，当天登录可保留 7 天，按官方小积分包折算",
+      "url": "https://xiaohuanxiong.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "tencent-tokenhub-new-2026",
+      "vendor": "腾讯云 TokenHub",
+      "cycle": "limited",
+      "region": "domestic",
+      "value_cny": 1.6,
+      "gives": "语言和多模态理解模型各送 100 万词元，以 DeepSeek V4.1 Flash 闲时八成输入折算",
+      "url": "https://cloud.tencent.com/product/lkeap",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "wps-lingxi-daily",
+      "vendor": "WPS 灵犀",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 1.25,
+      "gives": "每天签到领 100 智点，连续第 7 天起每天 200，按官方加量包折算",
+      "url": "https://lingxi.wps.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "baidu-dumate-daily",
+      "vendor": "百度搭子",
+      "cycle": "limited",
+      "region": "domestic",
+      "value_cny": 1,
+      "gives": "充能计划每日签到最高领 500 积分：桌面端先签一次领 500，网页/手机签领 200 后当日桌面端再领 300；按增量包 10 元/5000 积分折算",
+      "url": "https://yiyan.baidu.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "xfyun-astudio-daily",
+      "vendor": "讯飞 AStudio",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 1,
+      "gives": "体验版每天登录送 100 积分，31 天内可用，按官方积分增购价折算",
+      "url": "https://xinghuo.xfyun.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "cloudflare-workers-ai",
+      "vendor": "Cloudflare",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0.73,
+      "gives": "每天送 1 万算力点，北京时间 8 点重置，按 Workers AI 超额用量价折算",
+      "url": "https://developers.cloudflare.com/workers-ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "ace-music-daily",
+      "vendor": "ACE Music",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "免费档每天可生成 4 首歌，ACE-Step v1.5 不限次且可下载，其他模型不可下载",
+      "url": "https://acemusic.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "amd-token-factory-daily",
+      "vendor": "AMD Token Factory",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "开发者账号可免费调用开放模型，免费用量按账号限额，每天北京时间零点重置",
+      "url": "https://www.amd.com/en/developer.html",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "axforge-free-monthly",
+      "vendor": "AxForge",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "绑卡验证（0 扣费）后每 30 天送 300 万词元 Serverless 推理额度，并发为 1",
+      "url": "https://axforge.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "bandicam-ai-studio-new",
+      "vendor": "Bandicam AI Studio",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "新账号验证邮箱后首次打开自动送 20 至 100 积分（按注册地区区分，港台日韩欧美等 100 积分），30 天有效",
+      "url": "https://www.bandicam.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "bilibili-index-translate-free",
+      "vendor": "B站 Index 翻译",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "可直接免费调用文字、图片与长文档翻译模型，无需注册，适合小量自用",
+      "url": "https://www.bilibili.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "clod-free-daily",
+      "vendor": "CLōD",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "每天免费 50 次/20 万词元文本、5 张图及 3 个视频，另有终生 5 张高级图",
+      "url": "https://clod.io/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "cohere-trial-api-monthly",
+      "vendor": "Cohere",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "注册自动得免绑卡 Trial API Key，每月 1000 次免费调用，限非商业用途",
+      "url": "https://dashboard.cohere.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "deepai-code-daily",
+      "vendor": "DeepAI Code",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "10 款模型不限量免费用，另有每天最多 250 Theos 额度调用其余 22 款前沿模型",
+      "url": "https://deepai.org/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "dify-cloud-sandbox",
+      "vendor": "Dify Cloud",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "Sandbox 免费版送一次性 200 AI 积分，免配 API Key 试用四家基础模型",
+      "url": "https://cloud.dify.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "edgeone-makers-monthly",
+      "vendor": "EdgeOne Makers",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "免费档每月共享 50 万词元，可试用 DeepSeek、MiniMax、混元内置模型",
+      "url": "https://pages.edgeone.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "freebuff-daily",
+      "vendor": "Freebuff",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "每天零点重置 30 小时免费用量，可约用 15 小时 DeepSeek V4.1 Flash",
+      "url": "https://codebuff.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "github-copilot-free-monthly",
+      "vendor": "GitHub Copilot Free",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "每月免费补全代码 2000 次，另有 Copilot 聊天用量，由系统自动选模型",
+      "url": "https://github.com/features/copilot",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "github-copilot-student-monthly",
+      "vendor": "GitHub Copilot 学生版",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "学生认证通过后可免费用不限次代码补全，每月另有对话和智能体用量，由系统自动选模型",
+      "url": "https://education.github.com/pack",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "gemini-decision-daily",
+      "vendor": "Google AI Studio",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "决策模型免费档每天最多 1 万次，可用于分类、打分和是非判断",
+      "url": "https://aistudio.google.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "gemini-hydrogen-free",
+      "vendor": "Google AI Studio",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "Gemini 4 Hydrogen 免费档可用于对话和写代码，限额在 AI Studio 查看",
+      "url": "https://aistudio.google.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "google-antigravity-free",
+      "vendor": "Google Antigravity",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "个人免费账号无需订阅和绑卡，每周刷新智能体配额，无限 Tab 补全，含桌面、网页、手机、CLI 及 IDE 扩展",
+      "url": "https://antigravity.google/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "google-flow-daily",
+      "vendor": "Google Flow",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "登录 Google 账号每天送 50 点数，可用 Omni 1.2 Flash、Veo 3.1 Lite 及 Nano Banana 生图与视频",
+      "url": "https://labs.google/fx/tools/flow",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "google-gear-monthly",
+      "vendor": "Google GEAR",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "加入开发者计划和 GEAR，每月送 35 点学习积分，可以做 AI 实操课程",
+      "url": "https://labs.google/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "google-vids-free-202701",
+      "vendor": "Google Vids",
+      "cycle": "limited",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "登录个人 Google 账号即可免费生成最多 25 个 AI 视频（原每月 4 个），活动至 2027 年 1 月 31 日",
+      "url": "https://workspace.google.com/products/vids/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "groq-free",
+      "vendor": "Groq",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "GPT-OSS 120B、Qwen3.8 27B 等免费档每天 100 次、20 万词元",
+      "url": "https://console.groq.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "kilo-code-auto-free",
+      "vendor": "Kilo Code",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "免费版无需绑卡或充值，选 Auto Free 可路由调用当前可用免费模型",
+      "url": "https://kilocode.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "krea-free-daily",
+      "vendor": "Krea",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "免费账号每天送 100 算力点，免绑卡，可体验 Krea 3、Krea Agent 与实时生图模型。",
+      "url": "https://www.krea.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "lg-exaone-daily",
+      "vendor": "LG EXAONE",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "免费调用 K-EXAONE 等模型，默认每天最多 86400 次请求",
+      "url": "https://www.lgresearch.ai/exaone",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "langsmith-raven-1-202612",
+      "vendor": "LangSmith",
+      "cycle": "limited",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "智能体轨迹评估模型 raven-1 在 LangSmith 在线评估器中限免至 12 月 31 日",
+      "url": "https://smith.langchain.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "nvidia-nim",
+      "vendor": "NVIDIA",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "开发测试可免费调用 NVIDIA NIM 提供的模型，有速率限制",
+      "url": "https://build.nvidia.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "netlify-free-monthly-300-credits",
+      "vendor": "Netlify",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "免费套餐每月含 300 积分，模型调用、带宽和部署共用，用完后项目会暂停",
+      "url": "https://www.netlify.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "notrat",
+      "vendor": "Notrat",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "每天 8 万积分，每日 0 点刷新不累计，登录即享，按模型倍率扣减",
+      "url": "https://notrat.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "openai-codex-oss",
+      "vendor": "OpenAI",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "开源维护者可申请 6 个月含 Codex 的 ChatGPT Pro、API 额度及按需开通 Codex Security",
+      "url": "https://platform.openai.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "openrouter-free",
+      "vendor": "OpenRouter",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "免费模型合计每天 50 次，历史累计购买至少 10 美元额度后每天 1000 次",
+      "url": "https://openrouter.ai/models?max_price=0",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "pixverse-new",
+      "vendor": "PixVerse",
+      "cycle": "new",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "新用户注册免费账号送 60 初始积分，免费基础版最高输出 540p 并带水印",
+      "url": "https://app.pixverse.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "pixverse-daily",
+      "vendor": "PixVerse",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "每天登录免费账号领 30 积分，当日 UTC 24:00 过期不累积，最高 540p 带水印",
+      "url": "https://app.pixverse.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "sandbase-data-api",
+      "vendor": "SandBase",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "每个组织每天 100 次合资格数据 API 免费调用（搜索、社交、电商等），UTC 0 点重置",
+      "url": "https://sandbase.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "sesame-voice-daily",
+      "vendor": "Sesame",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "免费账号每天可语音聊天 30 分钟，用完等次日刷新",
+      "url": "https://www.sesame.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "somark-oxr-free",
+      "vendor": "SoMark",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "OXR 文档解析接口免注册免费调用，可能排队，适合个人试用",
+      "url": "https://somark.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "suno-daily-credits",
+      "vendor": "Suno",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "免费账号每天送 50 创作积分（可用 v6-mini 模型），当日有效不可结转，不支持商用和下载",
+      "url": "https://suno.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "today-ai-cn-new-account",
+      "vendor": "Today AI",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "国内站新用户注册领 3 亿 Token 和 3 个月 Pro 权益",
+      "url": "https://today.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "vaaya-free-daily",
+      "vendor": "Vaaya",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "每天 20 万词元免费推理，含 DeepSeek V4.1 Flash 等模型及语音嵌入额度",
+      "url": "https://vaaya.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "viggle-free-daily",
+      "vendor": "Viggle",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "免费版每天刷新 5 积分，可生成带水印 Mix 视频（单任务、限非商用、素材保留 7 天）",
+      "url": "https://viggle.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "workbuddy-intl-deepseek-v41-flash-202612",
+      "vendor": "WorkBuddy 国际版",
+      "cycle": "limited",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "国际版客户端可选用 DeepSeek-V4.1-Flash-1214，12 月底前免费使用",
+      "url": "https://www.workbuddy.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "qiniu-conatus-daily-202612",
+      "vendor": "七牛云",
+      "cycle": "limited",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "实名认证用户每日可免费领 1 亿 Token 调用 Conatus 聚合模型，当日用尽报错不扣余额",
+      "url": "https://www.qiniu.com/products/ai-token-api",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "qwenwork-new",
+      "vendor": "千问办公",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "新用户首次注册送 300 通用积分，有效期 3 个月，可用于办公任务与对话",
+      "url": "https://tongyi.aliyun.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "huawei-codearts-checkin-2026",
+      "vendor": "华为云码道",
+      "cycle": "limited",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "积分制个人体验版每天签到领 50 积分，畅享/尊享版更高，当天用完，活动到 12 月 31 日",
+      "url": "https://www.huaweicloud.com/product/codearts.html",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "wechat-cloudbase-2026",
+      "vendor": "微信小程序云开发",
+      "cycle": "limited",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "成长计划第二期送 10 亿词元和 10 万张生图，12月24日起限小程序及云开发控制台调用，6个月有效",
+      "url": "https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/basis/getting-started.html",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "zhipu-flash",
+      "vendor": "智谱",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "GLM-5-Flash、GLM-4.7-Flash 输入、输出和缓存均免费",
+      "url": "https://open.bigmodel.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "zhipu-glm-coding-plan-new",
+      "vendor": "智谱 GLM Coding Plan",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "从未订阅过 GLM Coding Plan 的新用户可领 7 天体验卡（含 2000 积分），在支持的编程工具里调用套餐模型",
+      "url": "https://bigmodel.cn/glm-coding",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "zcode-new",
+      "vendor": "智谱 ZCode",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "新用户登录 ZCode 领 5 天体验套餐，每天送 GLM-5.4 300 万、GLM-5.3-Flash 500 万词元，期满失效",
+      "url": "https://open.bigmodel.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "sakura-ai-monthly",
+      "vendor": "樱花云 AI Engine",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "每月免费调用文本生成接口 3000 次，各免费模型共用，次月自动刷新",
+      "url": "https://www.sakura.ad.jp/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "volcengine-ark-inference-new",
+      "vendor": "火山方舟",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "注册即获在线推理试用额度，各模型分别计算，进入开通管理看可用额度",
+      "url": "https://console.volcengine.com/ark",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "teleagent-new",
+      "vendor": "电信星辰智能体",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "新注册自动送 3000 积分，三个月有效，可用来做办公任务",
+      "url": "https://www.ctyun.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "teleagent-monthly",
+      "vendor": "电信星辰智能体",
+      "cycle": "month",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "每月登录再送 3000 积分，发放当月有效",
+      "url": "https://www.ctyun.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "zhihu-search-daily",
+      "vendor": "知乎搜索",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "实名账号每天有 5000 次免费搜索接口调用，未实名每天 10 次",
+      "url": "https://zhida.zhihu.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "siliconflow-free",
+      "vendor": "硅基流动",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "部分对话、文档识别、语音、向量和生图模型可免费调用，按官方目录选择",
+      "url": "https://cloud.siliconflow.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "meoo-daily",
+      "vendor": "秒悟",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "免费版每天首次登录送 500 积分（付费档位更高），可用来生成应用和图片",
+      "url": "https://meoo.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "meoo-new",
+      "vendor": "秒悟",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "新账号首月送 5000 积分，可用来生成应用和图片",
+      "url": "https://meoo.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "ecloud-moma-25m-tokens-2026",
+      "vendor": "移动云 MoMA",
+      "cycle": "limited",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "未领过本次额度的新老用户可领 2500 万词元，30 天有效，限部分自营模型且限流每分钟 3000 词元",
+      "url": "https://ecloud.10086.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "mobileclaw-double11-2026",
+      "vendor": "移动云 MobileClaw",
+      "cycle": "limited",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "每天登录领 100 万词元，每月领 1000 万，各笔 30 天有效。实名新用户另送 2500 万",
+      "url": "https://ecloud.10086.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "meituan-miaoshou-new",
+      "vendor": "美团妙手",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "新用户首次登录妙手 AI 工作台即得 1000 Credits 见面礼",
+      "url": "https://www.meituan.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "antdigital-dtmaas-new",
+      "vendor": "蚂蚁数科 DTMaaS",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "新用户专享免费领 1000 Credit，可调用 20 余款全模态模型",
+      "url": "https://www.antdigital.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "xfyun-spark-free",
+      "vendor": "讯飞星火",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "Spark-X2.5-1.7B 免费，Spark-X2.6-4B 限时免费，后者截止时间尚未公布",
+      "url": "https://xinghuo.xfyun.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "doubao-work-desktop-trial",
+      "vendor": "豆包工作",
+      "cycle": "new",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "下载并登录桌面端可领 30 天订阅权益，已付费会员顺延，具体档位在账户内查看",
+      "url": "https://www.doubao.com/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "modelscope-daily",
+      "vendor": "魔搭社区",
+      "cycle": "day",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "登录送 200 魔粒，绑阿里云再加 50，调用接口还需实名并验证邮箱",
+      "url": "https://modelscope.cn/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    }
+  ]
+}
