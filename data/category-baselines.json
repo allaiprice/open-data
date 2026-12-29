@@ -1,27 +1,27 @@
 {
   "license": "CC-BY-4.0",
   "source": "https://allaiprice.com/en/cards",
-  "synced_at": "2026-12-29T21:51:45.912Z",
+  "synced_at": "2026-12-29T21:58:34.777Z",
   "count": 57,
   "categories": [
     {
       "category": "chatgpt-plus",
-      "total_offers": 10870,
-      "valid_offers": 5065,
+      "total_offers": 10943,
+      "valid_offers": 5055,
       "min_fen": 4794,
       "warranty_direct_min_fen": 6989,
-      "p25_fen": 7710,
-      "median_fen": 10043,
-      "q3_fen": 12747,
-      "lower_fence_fen": 5021,
-      "upper_fence_fen": 20302,
-      "below_box_count": 570,
-      "above_box_count": 191
+      "p25_fen": 7704,
+      "median_fen": 9999,
+      "q3_fen": 12744,
+      "lower_fence_fen": 4999,
+      "upper_fence_fen": 20304,
+      "below_box_count": 562,
+      "above_box_count": 151
     },
     {
       "category": "claude-pro",
-      "total_offers": 2219,
-      "valid_offers": 972,
+      "total_offers": 2249,
+      "valid_offers": 994,
       "min_fen": 9246,
       "warranty_direct_min_fen": 14100,
       "p25_fen": 15500,
@@ -29,13 +29,13 @@
       "q3_fen": 29000,
       "lower_fence_fen": 8750,
       "upper_fence_fen": 49250,
-      "below_box_count": 74,
-      "above_box_count": 78
+      "below_box_count": 76,
+      "above_box_count": 89
     },
     {
       "category": "gemini-pro",
-      "total_offers": 5142,
-      "valid_offers": 2057,
+      "total_offers": 5172,
+      "valid_offers": 2067,
       "min_fen": 5783,
       "warranty_direct_min_fen": 9972,
       "p25_fen": 9888,
@@ -43,8 +43,8 @@
       "q3_fen": 13500,
       "lower_fence_fen": 5983,
       "upper_fence_fen": 18918,
-      "below_box_count": 606,
-      "above_box_count": 237
+      "below_box_count": 610,
+      "above_box_count": 246
     },
     {
       "category": "grok-super",
@@ -62,17 +62,17 @@
     },
     {
       "category": "chatgpt-team",
-      "total_offers": 1421,
-      "valid_offers": 445,
+      "total_offers": 1435,
+      "valid_offers": 447,
       "min_fen": 6000,
       "warranty_direct_min_fen": 39500,
       "p25_fen": 7859,
-      "median_fen": 16282,
+      "median_fen": 16500,
       "q3_fen": 23130,
       "lower_fence_fen": 7859,
       "upper_fence_fen": 46036,
-      "below_box_count": 191,
-      "above_box_count": 72
+      "below_box_count": 192,
+      "above_box_count": 73
     },
     {
       "category": "chatgpt-team-timed",
@@ -90,8 +90,8 @@
     },
     {
       "category": "chatgpt-go",
-      "total_offers": 1307,
-      "valid_offers": 743,
+      "total_offers": 1314,
+      "valid_offers": 745,
       "min_fen": 2436,
       "warranty_direct_min_fen": 2600,
       "p25_fen": 3207,
@@ -104,8 +104,8 @@
     },
     {
       "category": "perplexity",
-      "total_offers": 172,
-      "valid_offers": 114,
+      "total_offers": 184,
+      "valid_offers": 122,
       "min_fen": 8121,
       "warranty_direct_min_fen": 0,
       "p25_fen": 15748,
@@ -113,13 +113,13 @@
       "q3_fen": 22002,
       "lower_fence_fen": 9565,
       "upper_fence_fen": 31383,
-      "below_box_count": 45,
-      "above_box_count": 56
+      "below_box_count": 49,
+      "above_box_count": 59
     },
     {
       "category": "midjourney",
-      "total_offers": 166,
-      "valid_offers": 148,
+      "total_offers": 174,
+      "valid_offers": 156,
       "min_fen": 5000,
       "warranty_direct_min_fen": 0,
       "p25_fen": 8144,
@@ -128,7 +128,7 @@
       "lower_fence_fen": 4895,
       "upper_fence_fen": 16206,
       "below_box_count": 13,
-      "above_box_count": 98
+      "above_box_count": 102
     },
     {
       "category": "notion-ai",
@@ -159,7 +159,7 @@
     },
     {
       "category": "email-gmail",
-      "total_offers": 3912,
+      "total_offers": 3925,
       "valid_offers": 1124,
       "min_fen": 870,
       "warranty_direct_min_fen": 14800,
@@ -168,12 +168,12 @@
       "q3_fen": 2262,
       "lower_fence_fen": 900,
       "upper_fence_fen": 3762,
-      "below_box_count": 196,
+      "below_box_count": 197,
       "above_box_count": 231
     },
     {
       "category": "email-outlook",
-      "total_offers": 3534,
+      "total_offers": 3536,
       "valid_offers": 1229,
       "min_fen": 250,
       "warranty_direct_min_fen": 0,
@@ -187,8 +187,8 @@
     },
     {
       "category": "sms-general",
-      "total_offers": 3286,
-      "valid_offers": 1755,
+      "total_offers": 3293,
+      "valid_offers": 1760,
       "min_fen": 296,
       "warranty_direct_min_fen": 0,
       "p25_fen": 785,
@@ -200,36 +200,36 @@
       "above_box_count": 111
     },
     {
-      "category": "chatgpt-pro-100",
-      "total_offers": 3246,
-      "valid_offers": 2000,
-      "min_fen": 38267,
-      "warranty_direct_min_fen": 58000,
-      "p25_fen": 63445,
-      "median_fen": 66640,
-      "q3_fen": 69620,
-      "lower_fence_fen": 54183,
-      "upper_fence_fen": 82948,
-      "below_box_count": 105,
-      "above_box_count": 163
-    },
-    {
       "category": "muse-account",
-      "total_offers": 3219,
-      "valid_offers": 800,
-      "min_fen": 555,
+      "total_offers": 3267,
+      "valid_offers": 814,
+      "min_fen": 536,
       "warranty_direct_min_fen": 0,
       "p25_fen": 900,
       "median_fen": 1285,
-      "q3_fen": 1928,
+      "q3_fen": 1926,
       "lower_fence_fen": 642,
-      "upper_fence_fen": 3470,
-      "below_box_count": 531,
-      "above_box_count": 233
+      "upper_fence_fen": 3465,
+      "below_box_count": 540,
+      "above_box_count": 236
+    },
+    {
+      "category": "chatgpt-pro-100",
+      "total_offers": 3258,
+      "valid_offers": 2004,
+      "min_fen": 38267,
+      "warranty_direct_min_fen": 58000,
+      "p25_fen": 63446,
+      "median_fen": 66641,
+      "q3_fen": 69544,
+      "lower_fence_fen": 54299,
+      "upper_fence_fen": 82872,
+      "below_box_count": 107,
+      "above_box_count": 171
     },
     {
       "category": "email-apple-gv",
-      "total_offers": 3205,
+      "total_offers": 3208,
       "valid_offers": 1619,
       "min_fen": 600,
       "warranty_direct_min_fen": 8158,
@@ -243,22 +243,22 @@
     },
     {
       "category": "chatgpt-pro-200",
-      "total_offers": 2153,
-      "valid_offers": 1435,
+      "total_offers": 2160,
+      "valid_offers": 1439,
       "min_fen": 65199,
       "warranty_direct_min_fen": 66800,
-      "p25_fen": 104003,
+      "p25_fen": 104054,
       "median_fen": 110078,
       "q3_fen": 120000,
-      "lower_fence_fen": 80008,
-      "upper_fence_fen": 143995,
+      "lower_fence_fen": 80135,
+      "upper_fence_fen": 143919,
       "below_box_count": 53,
-      "above_box_count": 170
+      "above_box_count": 174
     },
     {
       "category": "sms-chatgpt",
       "total_offers": 2052,
-      "valid_offers": 948,
+      "valid_offers": 949,
       "min_fen": 190,
       "warranty_direct_min_fen": 0,
       "p25_fen": 268,
@@ -267,26 +267,12 @@
       "lower_fence_fen": 200,
       "upper_fence_fen": 2723,
       "below_box_count": 107,
-      "above_box_count": 298
-    },
-    {
-      "category": "chatgpt-pro-500",
-      "total_offers": 1675,
-      "valid_offers": 1065,
-      "min_fen": 180000,
-      "warranty_direct_min_fen": 286800,
-      "p25_fen": 307000,
-      "median_fen": 320000,
-      "q3_fen": 335000,
-      "lower_fence_fen": 265000,
-      "upper_fence_fen": 399000,
-      "below_box_count": 78,
-      "above_box_count": 61
+      "above_box_count": 299
     },
     {
       "category": "muse-boost",
-      "total_offers": 1666,
-      "valid_offers": 628,
+      "total_offers": 1688,
+      "valid_offers": 632,
       "min_fen": 200,
       "warranty_direct_min_fen": 0,
       "p25_fen": 347,
@@ -294,8 +280,22 @@
       "q3_fen": 1285,
       "lower_fence_fen": 225,
       "upper_fence_fen": 2692,
-      "below_box_count": 74,
+      "below_box_count": 77,
       "above_box_count": 46
+    },
+    {
+      "category": "chatgpt-pro-500",
+      "total_offers": 1683,
+      "valid_offers": 1069,
+      "min_fen": 180000,
+      "warranty_direct_min_fen": 286800,
+      "p25_fen": 307000,
+      "median_fen": 320000,
+      "q3_fen": 335000,
+      "lower_fence_fen": 265000,
+      "upper_fence_fen": 399000,
+      "below_box_count": 79,
+      "above_box_count": 62
     },
     {
       "category": "api-openai",
@@ -313,36 +313,36 @@
     },
     {
       "category": "gemini-ultra-20x",
-      "total_offers": 1267,
-      "valid_offers": 607,
+      "total_offers": 1273,
+      "valid_offers": 609,
       "min_fen": 69800,
       "warranty_direct_min_fen": 122332,
-      "p25_fen": 131584,
+      "p25_fen": 131835,
       "median_fen": 140000,
       "q3_fen": 149350,
-      "lower_fence_fen": 104935,
+      "lower_fence_fen": 105563,
       "upper_fence_fen": 177350,
-      "below_box_count": 71,
-      "above_box_count": 52
+      "below_box_count": 74,
+      "above_box_count": 55
     },
     {
       "category": "gemini-ultra-5x",
-      "total_offers": 1232,
-      "valid_offers": 646,
+      "total_offers": 1240,
+      "valid_offers": 648,
       "min_fen": 40994,
       "warranty_direct_min_fen": 53000,
       "p25_fen": 65586,
-      "median_fen": 68362,
-      "q3_fen": 74160,
-      "lower_fence_fen": 52725,
-      "upper_fence_fen": 87832,
-      "below_box_count": 48,
-      "above_box_count": 58
+      "median_fen": 68000,
+      "q3_fen": 74212,
+      "lower_fence_fen": 52647,
+      "upper_fence_fen": 87812,
+      "below_box_count": 49,
+      "above_box_count": 62
     },
     {
       "category": "grok-build-pro",
-      "total_offers": 950,
-      "valid_offers": 558,
+      "total_offers": 972,
+      "valid_offers": 578,
       "min_fen": 4000,
       "warranty_direct_min_fen": 5510,
       "p25_fen": 5640,
@@ -350,13 +350,13 @@
       "q3_fen": 17291,
       "lower_fence_fen": 3675,
       "upper_fence_fen": 34767,
-      "below_box_count": 23,
-      "above_box_count": 216
+      "below_box_count": 25,
+      "above_box_count": 226
     },
     {
       "category": "claude-ultra",
-      "total_offers": 904,
-      "valid_offers": 394,
+      "total_offers": 909,
+      "valid_offers": 396,
       "min_fen": 89209,
       "warranty_direct_min_fen": 155000,
       "p25_fen": 158000,
@@ -364,13 +364,13 @@
       "q3_fen": 219900,
       "lower_fence_fen": 87600,
       "upper_fence_fen": 312750,
-      "below_box_count": 39,
-      "above_box_count": 72
+      "below_box_count": 40,
+      "above_box_count": 73
     },
     {
       "category": "grok-premium",
-      "total_offers": 775,
-      "valid_offers": 357,
+      "total_offers": 776,
+      "valid_offers": 358,
       "min_fen": 11000,
       "warranty_direct_min_fen": 11500,
       "p25_fen": 20000,
@@ -379,12 +379,12 @@
       "lower_fence_fen": 11500,
       "upper_fence_fen": 34500,
       "below_box_count": 198,
-      "above_box_count": 103
+      "above_box_count": 104
     },
     {
       "category": "claude-max-5x",
-      "total_offers": 703,
-      "valid_offers": 375,
+      "total_offers": 711,
+      "valid_offers": 378,
       "min_fen": 45211,
       "warranty_direct_min_fen": 75600,
       "p25_fen": 79156,
@@ -393,12 +393,12 @@
       "lower_fence_fen": 43200,
       "upper_fence_fen": 151866,
       "below_box_count": 19,
-      "above_box_count": 113
+      "above_box_count": 116
     },
     {
       "category": "sms-google",
-      "total_offers": 651,
-      "valid_offers": 201,
+      "total_offers": 653,
+      "valid_offers": 203,
       "min_fen": 400,
       "warranty_direct_min_fen": 0,
       "p25_fen": 715,
@@ -407,7 +407,7 @@
       "lower_fence_fen": 420,
       "upper_fence_fen": 2265,
       "below_box_count": 73,
-      "above_box_count": 73
+      "above_box_count": 74
     },
     {
       "category": "claude-free",
@@ -439,7 +439,7 @@
     },
     {
       "category": "capcut",
-      "total_offers": 480,
+      "total_offers": 481,
       "valid_offers": 188,
       "min_fen": 990,
       "warranty_direct_min_fen": 0,
@@ -467,7 +467,7 @@
     },
     {
       "category": "dreamina",
-      "total_offers": 416,
+      "total_offers": 418,
       "valid_offers": 22,
       "min_fen": 20063,
       "warranty_direct_min_fen": 0,
@@ -481,8 +481,8 @@
     },
     {
       "category": "gemini-ai-plus",
-      "total_offers": 384,
-      "valid_offers": 164,
+      "total_offers": 395,
+      "valid_offers": 173,
       "min_fen": 2300,
       "warranty_direct_min_fen": 3500,
       "p25_fen": 3900,
@@ -490,8 +490,8 @@
       "q3_fen": 4635,
       "lower_fence_fen": 2798,
       "upper_fence_fen": 5737,
-      "below_box_count": 85,
-      "above_box_count": 61
+      "below_box_count": 87,
+      "above_box_count": 67
     },
     {
       "category": "grok-ultra",
@@ -523,8 +523,8 @@
     },
     {
       "category": "grok-build-ultra",
-      "total_offers": 244,
-      "valid_offers": 141,
+      "total_offers": 254,
+      "valid_offers": 151,
       "min_fen": 69606,
       "warranty_direct_min_fen": 137800,
       "p25_fen": 129500,
@@ -532,8 +532,8 @@
       "q3_fen": 154800,
       "lower_fence_fen": 91550,
       "upper_fence_fen": 192750,
-      "below_box_count": 38,
-      "above_box_count": 25
+      "below_box_count": 39,
+      "above_box_count": 32
     },
     {
       "category": "video-gen-ai",
@@ -551,8 +551,8 @@
     },
     {
       "category": "sms-claude",
-      "total_offers": 181,
-      "valid_offers": 132,
+      "total_offers": 182,
+      "valid_offers": 133,
       "min_fen": 140,
       "warranty_direct_min_fen": 0,
       "p25_fen": 199,
@@ -560,7 +560,7 @@
       "q3_fen": 247,
       "lower_fence_fen": 127,
       "upper_fence_fen": 319,
-      "above_box_count": 52
+      "above_box_count": 53
     },
     {
       "category": "kyc-student",
@@ -634,8 +634,8 @@
     },
     {
       "category": "muse-power",
-      "total_offers": 141,
-      "valid_offers": 66,
+      "total_offers": 143,
+      "valid_offers": 67,
       "min_fen": 4039,
       "warranty_direct_min_fen": 0,
       "p25_fen": 5156,
@@ -784,7 +784,7 @@
     },
     {
       "category": "other",
-      "total_offers": 18733,
+      "total_offers": 18737,
       "valid_offers": 4574,
       "min_fen": 207,
       "warranty_direct_min_fen": 0,
