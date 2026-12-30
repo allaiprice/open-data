@@ -1,8 +1,8 @@
 {
   "license": "CC-BY-4.0",
   "source": "https://allaiprice.com/en/welfare",
-  "synced_at": "2026-12-29T21:58:34.777Z",
-  "count": 130,
+  "synced_at": "2026-12-30T08:26:09.435Z",
+  "count": 129,
   "quotas": [
     {
       "slug": "openai-researcher-access-program",
@@ -182,7 +182,7 @@
       "value_cny": 70,
       "gives": "API 直连免绑卡 · 免费 1,000–5,000 Credits，直接调 DeepSeek / Llama / Qwen / Nemotron OpenAI 兼容端点",
       "url": "https://build.nvidia.com/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "lightvela-cn-first-month",
@@ -222,7 +222,7 @@
       "value_cny": 60,
       "gives": "API 直连免绑卡 · 每日 1,000,000 Tokens 极速开源模型推理（Llama / Qwen，2,000+ tok/s）",
       "url": "https://cloud.cerebras.ai/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "tavily-api-monthly",
@@ -252,7 +252,7 @@
       "value_cny": 50,
       "gives": "API 直连免绑卡 · 每日免费 RDU 高速 DeepSeek / Llama / Qwen 推理调用",
       "url": "https://cloud.sambanova.ai/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "trae-cn-new",
@@ -272,17 +272,7 @@
       "value_cny": 45,
       "gives": "API 直连免绑卡（仅手机验证）· 每月 10 亿免费实验 Token + Codestral 免费补全 API",
       "url": "https://console.mistral.ai/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
-    },
-    {
-      "slug": "api-cloudflare-workers-ai",
-      "vendor": "Cloudflare Workers AI",
-      "cycle": "day",
-      "region": "overseas",
-      "value_cny": 40,
-      "gives": "API 直连免绑卡 · 每日免费 10,000 Neurons（覆盖 Llama / Qwen / BGE / Whisper / Flux）",
-      "url": "https://developers.cloudflare.com/workers-ai/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "firecrawl-monthly",
@@ -302,7 +292,7 @@
       "value_cny": 35,
       "gives": "API 直连免绑卡 · 每月 1,000 次免费 Command / Embed v4 / Rerank 3.5 调用（20 req/min）",
       "url": "https://dashboard.cohere.com/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "scnet-double11-new",

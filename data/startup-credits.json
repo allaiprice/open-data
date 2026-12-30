@@ -1,7 +1,7 @@
 {
   "license": "CC-BY-4.0",
   "source": "https://allaiprice.com/en/welfare",
-  "synced_at": "2026-12-29T21:58:34.777Z",
+  "synced_at": "2026-12-30T08:26:09.435Z",
   "count": 32,
   "grants": [
     {
@@ -12,7 +12,7 @@
       "value_cny": 2340000,
       "gives": "最高 $350,000（首年 $250K + 次年 $100K，0 股权）· API 直连 Vertex AI / Gemini / Claude / TPU，未融资起步档 $2,000",
       "url": "https://cloud.google.com/startup",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-cloudflare-workers",
@@ -22,7 +22,7 @@
       "value_cny": 1670000,
       "gives": "最高 $250,000 云/Workers AI/R2/边缘网络额度（0 股权）· API 直连 Workers AI，起步档 $5,000",
       "url": "https://www.cloudflare.com/forstartups/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-microsoft-founders",
@@ -32,7 +32,7 @@
       "value_cny": 1003000,
       "gives": "最高 $150,000 Azure + Azure OpenAI 额度（0 股权）· 个人/独立开发者无需融资即可领 $1,000–$5,000 API 直连额度",
       "url": "https://www.microsoft.com/en-us/startups",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-aliyun-star",
@@ -42,7 +42,7 @@
       "value_cny": 1000000,
       "gives": "¥3,500–¥1,000,000 阿里云与百炼大模型 API 直连抵扣券（0 股权）· 个人/初创企业均可申领",
       "url": "https://startup.aliyun.com/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-ovhcloud-startup",
@@ -52,7 +52,7 @@
       "value_cny": 720000,
       "gives": "最高 €100,000 欧洲云主机与 GPU 推理算力额度（0 股权）· 含一对一架构顾问",
       "url": "https://startup.ovhcloud.com/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-aws-activate",
@@ -62,7 +62,7 @@
       "value_cny": 669000,
       "gives": "最高 $100,000 AWS 与 Amazon Bedrock (Claude / Nova) 算力券（0 股权）· 自筹项目可领 $1,000 起步",
       "url": "https://aws.amazon.com/startups/credits",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-anthropic-startups",
@@ -72,7 +72,7 @@
       "value_cny": 669000,
       "gives": "最高 $100,000 Claude API 直连额度（合作 VC/加速器通常批 $25,000 起，0 股权）+ 高速率 RPM",
       "url": "https://www.anthropic.com/startups",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-digitalocean-hatch",
@@ -82,7 +82,7 @@
       "value_cny": 669000,
       "gives": "最高 $100,000 云资源与 GPU Droplets 额度（12 个月有效，0 股权）",
       "url": "https://www.digitalocean.com/hatch",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-huawei-cloud-startup",
@@ -92,7 +92,7 @@
       "value_cny": 500000,
       "gives": "最高 ¥500,000 云资源与昇腾 ModelArts Studio API 直连算力券（0 股权）",
       "url": "https://www.huaweicloud.com/intl/zh-cn/startup/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-tencent-cloud-startup",
@@ -102,7 +102,7 @@
       "value_cny": 500000,
       "gives": "最高 ¥500,000 腾讯云算力与混元/LKEAP API 直连代金券（0 股权）",
       "url": "https://cloud.tencent.com/act/pro/startup",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-modal-startups",
@@ -112,7 +112,7 @@
       "value_cny": 334500,
       "gives": "最高 $50,000 Serverless GPU（H100 / B200 按秒计费）算力额度（0 股权）· API 直连推理部署",
       "url": "https://modal.com/startups",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-volcengine-startup",
@@ -122,7 +122,7 @@
       "value_cny": 300000,
       "gives": "最高 ¥300,000 火山方舟豆包大模型 Token API 直连与 GPU 算力券（0 股权）",
       "url": "https://www.volcengine.com/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-baidu-qianfan-startup",
@@ -132,7 +132,7 @@
       "value_cny": 300000,
       "gives": "最高 ¥300,000 千帆大模型平台 API 直连与算力抵扣券（0 股权）",
       "url": "https://cloud.baidu.com/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-jdcloud-startup",
@@ -142,7 +142,7 @@
       "value_cny": 200000,
       "gives": "最高 ¥200,000 云主机与大模型推理 API 直连抵扣券（0 股权）",
       "url": "https://www.jdcloud.com/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-openai-startups",
@@ -152,7 +152,7 @@
       "value_cny": 167250,
       "gives": "$2,500–$25,000 OpenAI API 直连额度 + Tier 升级（需合作 VC 或加速器推荐，0 股权）",
       "url": "https://openai.com/startups/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-together-startups",
@@ -162,7 +162,7 @@
       "value_cny": 167250,
       "gives": "$5,000–$25,000 开源模型 Serverless API 直连与微调算力额度（0 股权）",
       "url": "https://www.together.ai/startups",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-vercel-startups",
@@ -172,7 +172,7 @@
       "value_cny": 133800,
       "gives": "最高 $20,000 托管 + AI Gateway / Fluid Compute 额度（通过合作加速器申请）",
       "url": "https://vercel.com/startups",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-zhipu-z-plan",
@@ -182,7 +182,7 @@
       "value_cny": 100000,
       "gives": "最高 ¥100,000 GLM 全系列模型 API 直连额度 + 创业加速对接",
       "url": "https://open.bigmodel.cn/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-cohere-startups",
@@ -192,7 +192,7 @@
       "value_cny": 66900,
       "gives": "最高 $10,000 Command / Embed / Rerank API 直连额度（0 股权）",
       "url": "https://cohere.com/startups",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-fireworks-startups",
@@ -202,7 +202,7 @@
       "value_cny": 66900,
       "gives": "最高 $10,000 Serverless 推理与 LoRA 部署 API 直连额度",
       "url": "https://fireworks.ai/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-groq-startups",
@@ -212,7 +212,7 @@
       "value_cny": 66900,
       "gives": "最高 $10,000 LPU 超低延迟推理 API 直连额度 + 专属并发通道",
       "url": "https://groq.com/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-mistral-startups",
@@ -222,7 +222,7 @@
       "value_cny": 66900,
       "gives": "最高 $10,000 Mistral / Codestral API 直连额度 + 欧盟合规部署辅导",
       "url": "https://mistral.ai/startups/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-nvidia-inception",
@@ -232,7 +232,7 @@
       "value_cny": 66900,
       "gives": "免费加入（无融资门槛，0 股权）· 含云厂商合作 GPU 抵扣券、NIM API 直连与硬件折扣",
       "url": "https://www.nvidia.com/en-us/startups/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-minimax-startup",
@@ -242,7 +242,7 @@
       "value_cny": 50000,
       "gives": "最高 ¥50,000 文本 / 语音 / 海螺视频多模态 API 直连定向额度",
       "url": "https://platform.minimaxi.com/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-infini-startup",
@@ -252,7 +252,7 @@
       "value_cny": 50000,
       "gives": "异构 GPU 集群与 MaaS API 直连创业抵扣额度",
       "url": "https://cloud.infini-ai.com/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-siliconflow-startup",
@@ -262,7 +262,7 @@
       "value_cny": 50000,
       "gives": "开源大模型高速 API 直连算力券 + 高并发 RPM 企业白名单",
       "url": "https://cloud.siliconflow.cn/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-mongodb-startups",
@@ -272,7 +272,7 @@
       "value_cny": 33450,
       "gives": "$500–$5,000 Atlas Vector Search 数据库额度 + 一对一技术辅导",
       "url": "https://www.mongodb.com/solutions/startups",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-supabase-startups",
@@ -282,7 +282,7 @@
       "value_cny": 33450,
       "gives": "$300–$5,000 Postgres + pgvector + Auth 托管额度（合作加速器专享）",
       "url": "https://supabase.com/partners/integrations",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-stepfun-startup",
@@ -292,7 +292,7 @@
       "value_cny": 30000,
       "gives": "多模态 Step 系列 API 直连初创启动包与技术支持",
       "url": "https://platform.stepfun.com/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-elevenlabs-grants",
@@ -302,7 +302,7 @@
       "value_cny": 27000,
       "gives": "最高 12 个月 Scale 级 AI 语音 API 直连额度（约 $4,090 / 33M 字符，0 股权）",
       "url": "https://elevenlabs.io/grants",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-modelscope-dev",
@@ -312,7 +312,7 @@
       "value_cny": 10000,
       "gives": "开源模型免费每日 API 直连调用（2,000 次/日）+ 免费 GPU Notebook 算力",
       "url": "https://modelscope.cn/",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "startup-github-edu-pack",
@@ -322,7 +322,7 @@
       "value_cny": 6690,
       "gives": "高校学生认证即领：Copilot Pro 免费 + Azure $100 + DigitalOcean $200 + JetBrains 全家桶（0 股权）",
       "url": "https://education.github.com/pack",
-      "updated_at": "2026-12-29T21:38:23.716134Z"
+      "updated_at": "2026-12-30T07:59:06.381743Z"
     }
   ]
 }

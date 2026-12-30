@@ -1,15 +1,15 @@
 # AI Coding Plans Benchmark (71 Plans)
 
-> Auto-synced from [AllAIPrice Coding Plans](https://allaiprice.com/en/coding) · Updated `2026-12-29` · License: CC-BY-4.0
+> Auto-synced from [AllAIPrice Coding Plans](https://allaiprice.com/en/coding) · Updated `2026-12-30` · License: CC-BY-4.0
 
 | Vendor | Plan | Monthly USD | Pool (M tok) | $/100M | Cache Note |
 | --- | --- | ---: | ---: | ---: | --- |
 | 智谱 AI (GLM) | [GLM Coding Plan Lite](https://allaiprice.com/en/coding/zhipu%3Aglm-coding-lite) | $3.00 | 140M | $2.14 | OK |
 | MiniMax (海螺) | [MiniMax Coding Plan](https://allaiprice.com/en/coding/minimax%3Acoding-plan) | $4.30 | 200M | $2.15 | OK |
-| 阿里云百炼 (Qwen) | [百炼 Qwen Coding Plan](https://allaiprice.com/en/coding/alibaba%3Aqwen-coding) | $6.00 | 320M | $1.88 | OK |
 | 火山引擎 (豆包) | [火山方舟 Coding Plan Lite](https://allaiprice.com/en/coding/volcengine%3Aark-coding-lite) | $6.00 | 320M | $1.88 | ⚠️ Full-rate cache |
-| 京东云 (JoyCode) | [京东云 Coding Plan](https://allaiprice.com/en/coding/jdcloud%3Acoding-plan) | $6.00 | 300M | $2.00 | ⚠️ Full-rate cache |
+| 阿里云百炼 (Qwen) | [百炼 Qwen Coding Plan](https://allaiprice.com/en/coding/alibaba%3Aqwen-coding) | $6.00 | 320M | $1.88 | OK |
 | 腾讯云 (混元) | [腾讯云 Coding Plan Lite](https://allaiprice.com/en/coding/tencent%3Alkeap-coding-lite) | $6.00 | 300M | $2.00 | ⚠️ Full-rate cache |
+| 京东云 (JoyCode) | [京东云 Coding Plan](https://allaiprice.com/en/coding/jdcloud%3Acoding-plan) | $6.00 | 300M | $2.00 | ⚠️ Full-rate cache |
 | 百度智能云 (千帆) | [千帆 Coding Plan Lite](https://allaiprice.com/en/coding/baidu%3Aqianfan-coding-lite) | $6.00 | 300M | $2.00 | ⚠️ Full-rate cache |
 | 华为云 (ModelArts) | [华为云 MaaS Coding Plan](https://allaiprice.com/en/coding/huawei%3Amaas-coding) | $7.00 | 340M | $2.06 | OK |
 | 月之暗面 (Kimi) | [Kimi Code Membership](https://allaiprice.com/en/coding/kimi%3Acoding-plan) | $7.30 | 280M | $2.61 | OK |
@@ -32,13 +32,13 @@
 | GitHub | [GitHub Copilot Business](https://allaiprice.com/en/coding/github%3Acopilot-business) | $19.00 | 220M | $8.64 | ⚠️ Full-rate cache |
 | Google | [Google AI Pro (Gemini CLI · 5TB)](https://allaiprice.com/en/coding/google%3Aai-pro-code) | $19.99 | 220M | $9.09 | OK |
 | JetBrains | [JetBrains AI Ultimate](https://allaiprice.com/en/coding/jetbrains%3Aai-ultimate) | $20.00 | 210M | $9.52 | ⚠️ Full-rate cache |
+| Zed | [Zed Pro](https://allaiprice.com/en/coding/zed%3Apro) | $20.00 | 180M | $11.11 | OK |
 | Perplexity | [Perplexity Pro](https://allaiprice.com/en/coding/perplexity%3Apro) | $20.00 | 180M | $11.11 | OK |
 | TRAE (ByteDance) | [TRAE Pro](https://allaiprice.com/en/coding/trae%3Apro) | $20.00 | 180M | $11.11 | OK |
-| Zed | [Zed Pro](https://allaiprice.com/en/coding/zed%3Apro) | $20.00 | 180M | $11.11 | OK |
 | Factory | [Factory Droid Pro](https://allaiprice.com/en/coding/factory%3Apro) | $20.00 | 170M | $11.76 | OK |
 | Cognition (Devin) | [Devin Desktop Pro（原 Windsurf）](https://allaiprice.com/en/coding/devin%3Adesktop-pro) | $20.00 | 160M | $12.50 | OK |
-| Grok Build（原 Cursor） | [Grok Build Pro（原 Cursor Pro）](https://allaiprice.com/en/coding/cursor%3Apro) | $20.00 | 150M | $13.33 | ⚠️ Full-rate cache |
 | Vercel | [v0 Premium](https://allaiprice.com/en/coding/vercel%3Av0-premium) | $20.00 | 150M | $13.33 | OK |
+| Grok Build（原 Cursor） | [Grok Build Pro（原 Cursor Pro）](https://allaiprice.com/en/coding/cursor%3Apro) | $20.00 | 150M | $13.33 | ⚠️ Full-rate cache |
 | Replit | [Replit Core (Agent)](https://allaiprice.com/en/coding/replit%3Acore) | $20.00 | 140M | $14.29 | ⚠️ Full-rate cache |
 | OpenAI | [ChatGPT Plus (Codex)](https://allaiprice.com/en/coding/openai%3Aplus-codex) | $20.00 | 130M | $15.38 | OK |
 | Anthropic | [Claude Pro (Claude Code)](https://allaiprice.com/en/coding/claude%3Apro) | $20.00 | 130M | $15.38 | OK |
@@ -64,8 +64,8 @@
 | Cognition (Devin) | [Devin Desktop + Cloud Teams](https://allaiprice.com/en/coding/devin%3Acloud-team) | $80.00 | 720M | $11.11 | OK |
 | GitHub | [Copilot Max](https://allaiprice.com/en/coding/github%3Acopilot-max) | $100.00 | 1600M | $6.25 | OK |
 | Augment Code | [Augment Code Developer](https://allaiprice.com/en/coding/augment%3Adeveloper) | $100.00 | 950M | $10.53 | OK |
-| OpenAI | [ChatGPT Pro 100 (5x)](https://allaiprice.com/en/coding/openai%3Apro-100) | $100.00 | 700M | $14.29 | OK |
 | Anthropic | [Claude Max 5x](https://allaiprice.com/en/coding/claude%3Amax-5x) | $100.00 | 700M | $14.29 | OK |
+| OpenAI | [ChatGPT Pro 100 (5x)](https://allaiprice.com/en/coding/openai%3Apro-100) | $100.00 | 700M | $14.29 | OK |
 | Anthropic | [Claude Team Premium](https://allaiprice.com/en/coding/claude%3Ateam-premium) | $150.00 | 1200M | $12.50 | OK |
 | Google | [Google AI Ultra 20x (30TB)](https://allaiprice.com/en/coding/google%3Aai-ultra-code) | $199.99 | 2200M | $9.09 | OK |
 | Anthropic | [Claude Ultra（原 Max 20x）](https://allaiprice.com/en/coding/claude%3Aultra) | $200.00 | 2400M | $8.33 | OK |
