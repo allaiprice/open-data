@@ -1,8 +1,8 @@
 {
   "license": "CC-BY-4.0",
   "source": "https://allaiprice.com/en/welfare",
-  "synced_at": "2026-12-30T08:26:09.435Z",
-  "count": 129,
+  "synced_at": "2026-12-31T08:28:52.222Z",
+  "count": 126,
   "quotas": [
     {
       "slug": "openai-researcher-access-program",
@@ -131,8 +131,8 @@
       "region": "overseas",
       "value_cny": 166.65,
       "gives": "新账号免绑卡领 30 天 Plus 试用（按月标价 25 美元），含 10 GB 存储、团队空间及 M365 扩展",
-      "url": "https://aws.amazon.com/q/developer/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "url": "https://aws.amazon.com/quick",
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "telnyx-ai-new",
@@ -175,16 +175,6 @@
       "updated_at": "2026-12-24T22:42:17.592444Z"
     },
     {
-      "slug": "api-nvidia-nim-free",
-      "vendor": "NVIDIA NIM (build.nvidia.com)",
-      "cycle": "month",
-      "region": "overseas",
-      "value_cny": 70,
-      "gives": "API 直连免绑卡 · 免费 1,000–5,000 Credits，直接调 DeepSeek / Llama / Qwen / Nemotron OpenAI 兼容端点",
-      "url": "https://build.nvidia.com/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
       "slug": "lightvela-cn-first-month",
       "vendor": "腾讯 LightVela 国内站",
       "cycle": "new",
@@ -192,16 +182,6 @@
       "value_cny": 68,
       "gives": "新用户选启航月付 4500 积分档，首单免费用一个月，含 4500 模型积分。",
       "url": "https://cloud.tencent.com/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
-    },
-    {
-      "slug": "exa-onboarding-new",
-      "vendor": "Exa",
-      "cycle": "new",
-      "region": "overseas",
-      "value_cny": 66.78,
-      "gives": "首个团队在控制台完成新手引导送一次性 10 美元搜索和网页提取额度，不过期",
-      "url": "https://dashboard.exa.ai/",
       "updated_at": "2026-12-24T22:42:17.592444Z"
     },
     {
@@ -215,14 +195,14 @@
       "updated_at": "2026-12-24T22:42:17.592444Z"
     },
     {
-      "slug": "api-cerebras-daily",
-      "vendor": "Cerebras Inference",
-      "cycle": "day",
+      "slug": "exa-onboarding-new",
+      "vendor": "Exa",
+      "cycle": "new",
       "region": "overseas",
-      "value_cny": 60,
-      "gives": "API 直连免绑卡 · 每日 1,000,000 Tokens 极速开源模型推理（Llama / Qwen，2,000+ tok/s）",
-      "url": "https://cloud.cerebras.ai/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "value_cny": 66.78,
+      "gives": "首个团队在控制台完成新手引导送一次性 10 美元搜索和网页提取额度，不过期",
+      "url": "https://dashboard.exa.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
     },
     {
       "slug": "tavily-api-monthly",
@@ -240,19 +220,9 @@
       "cycle": "limited",
       "region": "overseas",
       "value_cny": 50,
-      "gives": "新用户 12 月 31 日前免费构建 Managed Agents，免费档含每月 7 美元 Fleet 模型额度",
+      "gives": "新用户 12 月 31 日前免费构建 Managed Agents，免费档含每月 7 美元 Fleet 模型额度 [2026-12-31 截止]",
       "url": "https://smith.langchain.com/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
-    },
-    {
-      "slug": "api-sambanova-daily",
-      "vendor": "SambaNova Cloud",
-      "cycle": "day",
-      "region": "overseas",
-      "value_cny": 50,
-      "gives": "API 直连免绑卡 · 每日免费 RDU 高速 DeepSeek / Llama / Qwen 推理调用",
-      "url": "https://cloud.sambanova.ai/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "trae-cn-new",
@@ -265,16 +235,6 @@
       "updated_at": "2026-12-24T22:42:17.592444Z"
     },
     {
-      "slug": "api-mistral-experiment",
-      "vendor": "Mistral La Plateforme (Experiment)",
-      "cycle": "day",
-      "region": "overseas",
-      "value_cny": 45,
-      "gives": "API 直连免绑卡（仅手机验证）· 每月 10 亿免费实验 Token + Codestral 免费补全 API",
-      "url": "https://console.mistral.ai/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
       "slug": "firecrawl-monthly",
       "vendor": "Firecrawl",
       "cycle": "month",
@@ -283,16 +243,6 @@
       "gives": "免费档每月送 1000 积分（约 1000 页抓取或 500 次搜索），按官方增购价折算",
       "url": "https://www.firecrawl.dev/",
       "updated_at": "2026-12-24T22:42:17.592444Z"
-    },
-    {
-      "slug": "api-cohere-trial",
-      "vendor": "Cohere Trial API",
-      "cycle": "month",
-      "region": "overseas",
-      "value_cny": 35,
-      "gives": "API 直连免绑卡 · 每月 1,000 次免费 Command / Embed v4 / Rerank 3.5 调用（20 req/min）",
-      "url": "https://dashboard.cohere.com/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
     },
     {
       "slug": "scnet-double11-new",
@@ -321,8 +271,8 @@
       "region": "overseas",
       "value_cny": 33.33,
       "gives": "注册满一个月后每月送 5 美元，按注册日发放，下次发放时清零",
-      "url": "https://nacedrex.ai/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "url": "https://nace.ai/",
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "nace-drex-new",
@@ -331,8 +281,8 @@
       "region": "overseas",
       "value_cny": 33.33,
       "gives": "新账号通过验证后送 5 美元，可用于模型、文档解析和搜索，三个月有效",
-      "url": "https://nacedrex.ai/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "url": "https://nace.ai/",
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "simular-box-new",
@@ -480,9 +430,9 @@
       "cycle": "month",
       "region": "overseas",
       "value_cny": 13.33,
-      "gives": "免费档每月送 50 积分，可用 Claude 5.6 Sonnet / Haiku 及 DeepSeek V4 等开源模型",
+      "gives": "50 免费积分/月，可用 Claude Sonnet 4.5 / Haiku 4.5 及开源模型（旗舰 5.6 需 Pro）",
       "url": "https://kiro.dev/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "qoder-cn-new",
@@ -625,6 +575,16 @@
       "updated_at": "2026-12-24T22:42:17.592444Z"
     },
     {
+      "slug": "api-sambanova-daily",
+      "vendor": "SambaNova Cloud",
+      "cycle": "day",
+      "region": "overseas",
+      "value_cny": 2,
+      "gives": "API 直连免绑卡 · 每模型每日 20 次请求（20 RPD / 200K TPD，20 RPM）RDU 高速开源推理",
+      "url": "https://cloud.sambanova.ai/",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
+    },
+    {
       "slug": "sense-raccoon-daily",
       "vendor": "商汤小浣熊",
       "cycle": "day",
@@ -657,12 +617,12 @@
     {
       "slug": "baidu-dumate-daily",
       "vendor": "百度搭子",
-      "cycle": "limited",
+      "cycle": "day",
       "region": "domestic",
       "value_cny": 1,
       "gives": "充能计划每日签到最高领 500 积分：桌面端先签一次领 500，网页/手机签领 200 后当日桌面端再领 300；按增量包 10 元/5000 积分折算",
       "url": "https://yiyan.baidu.com/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "xfyun-astudio-daily",
@@ -701,8 +661,8 @@
       "region": "domestic",
       "value_cny": 0,
       "gives": "开发者账号可免费调用开放模型，免费用量按账号限额，每天北京时间零点重置",
-      "url": "https://www.amd.com/en/developer.html",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "url": "https://developer.amd.com.cn/radeon/tokenfactory",
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "axforge-free-monthly",
@@ -731,8 +691,8 @@
       "region": "domestic",
       "value_cny": 0,
       "gives": "可直接免费调用文字、图片与长文档翻译模型，无需注册，适合小量自用",
-      "url": "https://www.bilibili.com/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "url": "https://index-translate.bilibili.com",
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "clod-free-daily",
@@ -837,12 +797,12 @@
     {
       "slug": "google-antigravity-free",
       "vendor": "Google Antigravity",
-      "cycle": "month",
+      "cycle": "week",
       "region": "overseas",
       "value_cny": 0,
       "gives": "个人免费账号无需订阅和绑卡，每周刷新智能体配额，无限 Tab 补全，含桌面、网页、手机、CLI 及 IDE 扩展",
       "url": "https://antigravity.google/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "google-flow-daily",
@@ -851,8 +811,8 @@
       "region": "overseas",
       "value_cny": 0,
       "gives": "登录 Google 账号每天送 50 点数，可用 Omni 1.2 Flash、Veo 3.1 Lite 及 Nano Banana 生图与视频",
-      "url": "https://labs.google/fx/tools/flow",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "url": "https://flow.google.com/",
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "google-gear-monthly",
@@ -861,8 +821,8 @@
       "region": "overseas",
       "value_cny": 0,
       "gives": "加入开发者计划和 GEAR，每月送 35 点学习积分，可以做 AI 实操课程",
-      "url": "https://labs.google/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "url": "https://skills.google/",
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "google-vids-free-202701",
@@ -920,19 +880,29 @@
       "cycle": "limited",
       "region": "overseas",
       "value_cny": 0,
-      "gives": "智能体轨迹评估模型 raven-1 在 LangSmith 在线评估器中限免至 12 月 31 日",
+      "gives": "智能体轨迹评估模型 raven-1 在 LangSmith 在线评估器中限免至 12 月 31 日 [2026-12-31 截止]",
       "url": "https://smith.langchain.com/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "updated_at": "2026-12-30T10:11:28.470319Z"
+    },
+    {
+      "slug": "api-mistral-experiment",
+      "vendor": "Mistral Studio (Free Mode)",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "API 直连免绑卡（需手机验证且允许数据用于改进模型）· 控制台动态分配免费速率与实验额度 + Codestral 免费补全",
+      "url": "https://console.mistral.ai/",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
       "slug": "nvidia-nim",
       "vendor": "NVIDIA",
-      "cycle": "day",
+      "cycle": "new",
       "region": "overseas",
       "value_cny": 0,
-      "gives": "开发测试可免费调用 NVIDIA NIM 提供的模型，有速率限制",
+      "gives": "注册即赠 1,000 免费推理积分（企业邮箱最高 5,000，一次性试用，约 40 RPM 原型测试）",
       "url": "https://build.nvidia.com/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "netlify-free-monthly-300-credits",
@@ -951,8 +921,8 @@
       "region": "domestic",
       "value_cny": 0,
       "gives": "每天 8 万积分，每日 0 点刷新不累计，登录即享，按模型倍率扣减",
-      "url": "https://notrat.ai/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "url": "https://notrat.cn/",
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "openai-codex-oss",
@@ -1041,8 +1011,8 @@
       "region": "domestic",
       "value_cny": 0,
       "gives": "国内站新用户注册领 3 亿 Token 和 3 个月 Pro 权益",
-      "url": "https://today.ai/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "url": "https://todayai.cn/",
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "vaaya-free-daily",
@@ -1070,9 +1040,9 @@
       "cycle": "limited",
       "region": "overseas",
       "value_cny": 0,
-      "gives": "国际版客户端可选用 DeepSeek-V4.1-Flash-1214，12 月底前免费使用",
+      "gives": "国际版客户端可选用 DeepSeek-V4.1-Flash-1214，12 月底前免费使用 [2026-12-31 截止]",
       "url": "https://www.workbuddy.ai/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "qiniu-conatus-daily-202612",
@@ -1080,9 +1050,9 @@
       "cycle": "limited",
       "region": "domestic",
       "value_cny": 0,
-      "gives": "实名认证用户每日可免费领 1 亿 Token 调用 Conatus 聚合模型，当日用尽报错不扣余额",
+      "gives": "实名认证用户每日可免费领 1 亿 Token 调用 Conatus 聚合模型，当日用尽报错不扣余额 [2026-12-31 截止]",
       "url": "https://www.qiniu.com/products/ai-token-api",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "qwenwork-new",
@@ -1100,9 +1070,9 @@
       "cycle": "limited",
       "region": "domestic",
       "value_cny": 0,
-      "gives": "积分制个人体验版每天签到领 50 积分，畅享/尊享版更高，当天用完，活动到 12 月 31 日",
+      "gives": "积分制个人体验版每天签到领 50 积分，畅享/尊享版更高，当天用完，活动到 12 月 31 日 [2026-12-31 截止]",
       "url": "https://www.huaweicloud.com/product/codearts.html",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "wechat-cloudbase-2026",
@@ -1110,9 +1080,9 @@
       "cycle": "limited",
       "region": "domestic",
       "value_cny": 0,
-      "gives": "成长计划第二期送 10 亿词元和 10 万张生图，12月24日起限小程序及云开发控制台调用，6个月有效",
+      "gives": "成长计划第二期送 10 亿词元和 10 万张生图，12月24日起限小程序及云开发控制台调用，6个月有效 [2026-12-31 截止]",
       "url": "https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/basis/getting-started.html",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "zhipu-flash",
@@ -1120,9 +1090,9 @@
       "cycle": "day",
       "region": "domestic",
       "value_cny": 0,
-      "gives": "GLM-5-Flash、GLM-4.7-Flash 输入、输出和缓存均免费",
+      "gives": "GLM-4.7-Flash 与 GLM-Z1-Flash 输入/输出/缓存永久免费（注：GLM-5.3-Flash 为按量付费模型）",
       "url": "https://open.bigmodel.cn/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "zhipu-glm-coding-plan-new",
@@ -1190,9 +1160,9 @@
       "cycle": "day",
       "region": "domestic",
       "value_cny": 0,
-      "gives": "实名账号每天有 5000 次免费搜索接口调用，未实名每天 10 次",
-      "url": "https://zhida.zhihu.com/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
+      "gives": "开发者搜索 API 注册即享 5,000 次/天，完成实名认证升级至 10,000 次/天",
+      "url": "https://developer.zhihu.com/",
+      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "siliconflow-free",

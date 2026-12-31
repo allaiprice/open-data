@@ -15,15 +15,15 @@ Daily machine-readable **JSON & Markdown** snapshots of global AI pricing benchm
 <!-- STATS:START -->
 | Dataset | Records | JSON | Markdown Table | Live Interactive UI |
 | --- | ---: | --- | --- | --- |
-| **AI Coding Plans** | 71 | [coding-plans.json](data/coding-plans.json) | [coding-plans.md](tables/coding-plans.md) | [allaiprice.com/en/coding](https://allaiprice.com/en/coding) |
-| **Equity-Free Startup Credits** | 32 | [startup-credits.json](data/startup-credits.json) | [startup-credits.md](tables/startup-credits.md) | [allaiprice.com/en/welfare](https://allaiprice.com/en/welfare) |
-| **Developer Free Quotas** | 129 | [free-quotas.json](data/free-quotas.json) | — | [allaiprice.com/en/welfare](https://allaiprice.com/en/welfare) |
+| **AI Coding Plans** | 68 | [coding-plans.json](data/coding-plans.json) | [coding-plans.md](tables/coding-plans.md) | [allaiprice.com/en/coding](https://allaiprice.com/en/coding) |
+| **Equity-Free Startup Credits** | 28 | [startup-credits.json](data/startup-credits.json) | [startup-credits.md](tables/startup-credits.md) | [allaiprice.com/en/welfare](https://allaiprice.com/en/welfare) |
+| **Developer Free Quotas** | 126 | [free-quotas.json](data/free-quotas.json) | — | [allaiprice.com/en/welfare](https://allaiprice.com/en/welfare) |
 | **Official Cross-Region Prices** | 120 | [official-regional.json](data/official-regional.json) | [official-chatgpt-plus.md](tables/official-chatgpt-plus.md) | [allaiprice.com/en/official](https://allaiprice.com/en/official) |
 | **Spot Category Baselines** | 57 | [category-baselines.json](data/category-baselines.json) | [category-baselines.md](tables/category-baselines.md) | [allaiprice.com/en/cards](https://allaiprice.com/en/cards) |
 | **Official LLM API Pricing** | 250 | [models-summary.json](data/models-summary.json) | — | [allaiprice.com/en/models](https://allaiprice.com/en/models) |
 | **AI Pricing Ecosystem Radar** | 125 | [ecosystem-directory.json](data/ecosystem-directory.json) | — | [allaiprice.com/en/ecosystem](https://allaiprice.com/en/ecosystem) |
 
-_Last synced: `2026-12-30T08:26:09.435Z`_
+_Last synced: `2026-12-31T08:28:52.222Z`_
 <!-- STATS:END -->
 
 ---

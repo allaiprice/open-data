@@ -1,7 +1,7 @@
 {
   "license": "CC-BY-4.0",
   "source": "https://allaiprice.com/en/ecosystem",
-  "synced_at": "2026-12-30T08:26:09.435Z",
+  "synced_at": "2026-12-31T08:28:52.222Z",
   "count": 125,
   "sites": [
     {
@@ -31,10 +31,10 @@
       "evidence_note_en": "Verified non-selling neutral stance with CC-BY-4.0/MIT open GitHub datasets, /llms.txt, /SKILL.md, and /api/mzz/mcp; robots.txt strictly respected (directory dossier & reachability only).",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 432,
-      "last_probed_at": "2026-12-30T07:59:23.372914Z",
+      "latency_ms": 134,
+      "last_probed_at": "2026-12-31T07:47:39.068986Z",
       "sort_rank": 8,
-      "updated_at": "2026-12-30T07:59:23.372914Z"
+      "updated_at": "2026-12-31T07:47:39.068986Z"
     },
     {
       "slug": "agitop-cc",
@@ -64,10 +64,10 @@
       "evidence_note_en": "Verified pricetoken.cc 301-redirects to www.agitop.cc; publishes /llms.txt and does not sell accounts directly.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 912,
-      "last_probed_at": "2026-12-30T07:59:24.090886Z",
+      "latency_ms": 1799,
+      "last_probed_at": "2026-12-31T07:47:40.973117Z",
       "sort_rank": 10,
-      "updated_at": "2026-12-30T07:59:24.090886Z"
+      "updated_at": "2026-12-31T07:47:40.973117Z"
     },
     {
       "slug": "veridrop-org",
@@ -97,10 +97,10 @@
       "evidence_note_en": "Open-source canarybyte/veridrop project; main domain protected by Cloudflare WAF in Dec 2026.",
       "probe_status": "cf_protected",
       "http_status": 403,
-      "latency_ms": 912,
-      "last_probed_at": "2026-12-30T07:59:27.875889Z",
+      "latency_ms": 1016,
+      "last_probed_at": "2026-12-31T07:47:47.868993Z",
       "sort_rank": 11,
-      "updated_at": "2026-12-30T07:59:27.875889Z"
+      "updated_at": "2026-12-31T07:47:47.868993Z"
     },
     {
       "slug": "aiclub-center",
@@ -129,10 +129,10 @@
       "evidence_note_en": "Direct outbound links to original 16688/catfk/wzyp product pages with zero redirect wall, zero in-table paid pins, and zero affiliate hijacking.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1181,
-      "last_probed_at": "2026-12-30T07:59:24.237615Z",
+      "latency_ms": 2242,
+      "last_probed_at": "2026-12-31T07:47:41.387998Z",
       "sort_rank": 12,
-      "updated_at": "2026-12-30T07:59:24.237615Z"
+      "updated_at": "2026-12-31T07:47:41.387998Z"
     },
     {
       "slug": "getcheapai-com",
@@ -159,10 +159,10 @@
       "summary_en": "Top-rated multilingual AI comparator covering 60+ relays, 398+ models, regional official prices, and card shops.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 549,
-      "last_probed_at": "2026-12-30T07:59:23.476015Z",
+      "latency_ms": 575,
+      "last_probed_at": "2026-12-31T07:47:39.525522Z",
       "sort_rank": 14,
-      "updated_at": "2026-12-30T07:59:23.476015Z"
+      "updated_at": "2026-12-31T07:47:39.525522Z"
     },
     {
       "slug": "lowb-cc",
@@ -191,10 +191,10 @@
       "evidence_note_en": "Tracks card malls plus Telegram suppliers with /llms.txt; source-available license restricts commercial data reuse.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 621,
-      "last_probed_at": "2026-12-30T07:59:23.742663Z",
+      "latency_ms": 810,
+      "last_probed_at": "2026-12-31T07:47:39.818011Z",
       "sort_rank": 14,
-      "updated_at": "2026-12-30T07:59:23.742663Z"
+      "updated_at": "2026-12-31T07:47:39.818011Z"
     },
     {
       "slug": "priceai-cc",
@@ -224,10 +224,10 @@
       "evidence_note_en": "Unrelated to priceai.club or priceai.io; in-table ranking sorts strictly by price with ?source=priceai attribution.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1085,
-      "last_probed_at": "2026-12-30T07:59:28.291704Z",
+      "latency_ms": 2431,
+      "last_probed_at": "2026-12-31T07:47:41.393187Z",
       "sort_rank": 16,
-      "updated_at": "2026-12-30T07:59:28.291704Z"
+      "updated_at": "2026-12-31T07:47:41.393187Z"
     },
     {
       "slug": "pricememo-cn",
@@ -256,10 +256,10 @@
       "evidence_note_en": "Full-stack MIT open-source codebase; outbound redirect dialog includes sponsor slots, and 4 former clone domains were retired in Dec 2026.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 342,
-      "last_probed_at": "2026-12-30T07:59:23.269333Z",
+      "latency_ms": 267,
+      "last_probed_at": "2026-12-31T07:47:39.218239Z",
       "sort_rank": 18,
-      "updated_at": "2026-12-30T07:59:23.269333Z"
+      "updated_at": "2026-12-31T07:47:39.218239Z"
     },
     {
       "slug": "aiapiprice-com",
@@ -287,10 +287,10 @@
       "evidence_note_en": "Integrates newapi-ratio-probe telemetry and separates warranted vs non-warranted spot prices.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1618,
-      "last_probed_at": "2026-12-30T07:59:24.557178Z",
+      "latency_ms": 1594,
+      "last_probed_at": "2026-12-31T07:47:40.531039Z",
       "sort_rank": 20,
-      "updated_at": "2026-12-30T07:59:24.557178Z"
+      "updated_at": "2026-12-31T07:47:40.531039Z"
     },
     {
       "slug": "aipkgo-com",
@@ -319,10 +319,10 @@
       "evidence_note_en": "Publishes open JSON feeds, /changes audit feed, /shops health profiles, and /llms.txt.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1414,
-      "last_probed_at": "2026-12-30T07:59:24.341446Z",
+      "latency_ms": 2866,
+      "last_probed_at": "2026-12-31T07:47:42.66848Z",
       "sort_rank": 22,
-      "updated_at": "2026-12-30T07:59:24.341446Z"
+      "updated_at": "2026-12-31T07:47:42.66848Z"
     },
     {
       "slug": "q-9f9-net",
@@ -350,10 +350,10 @@
       "evidence_note_en": "Tracks rapid stock changes on wzyp/16688 with specialized timed-kick schedule parsing.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 228,
-      "last_probed_at": "2026-12-30T07:59:23.587956Z",
+      "latency_ms": 255,
+      "last_probed_at": "2026-12-31T07:47:42.905881Z",
       "sort_rank": 24,
-      "updated_at": "2026-12-30T07:59:23.587956Z"
+      "updated_at": "2026-12-31T07:47:42.905881Z"
     },
     {
       "slug": "sierra666com-com",
@@ -382,10 +382,10 @@
       "evidence_note_en": "Publishes dacong-price-radar/v1 machine discovery manifest and /llms.txt.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1343,
-      "last_probed_at": "2026-12-30T07:59:24.720432Z",
+      "latency_ms": 2888,
+      "last_probed_at": "2026-12-31T07:47:42.627575Z",
       "sort_rank": 26,
-      "updated_at": "2026-12-30T07:59:24.720432Z"
+      "updated_at": "2026-12-31T07:47:42.627575Z"
     },
     {
       "slug": "chaaijia-com",
@@ -414,10 +414,10 @@
       "evidence_note_en": "Includes a /paofu runaway ledger, filters ¥1 bait SKUs, and accepts bigejia.v1 merchant JSON feeds.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 549,
-      "last_probed_at": "2026-12-30T07:59:24.364774Z",
+      "latency_ms": 5441,
+      "last_probed_at": "2026-12-31T07:47:45.455207Z",
       "sort_rank": 28,
-      "updated_at": "2026-12-30T07:59:24.364774Z"
+      "updated_at": "2026-12-31T07:47:45.455207Z"
     },
     {
       "slug": "shuita-xyz",
@@ -446,10 +446,10 @@
       "evidence_note_en": "Cloudflare-protected; maintainer transparently disclosed ~23.3% affiliate-tagged outbound links in public GitHub issues with isolated sponsor slots.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 914,
-      "last_probed_at": "2026-12-30T07:59:24.776063Z",
+      "latency_ms": 2218,
+      "last_probed_at": "2026-12-31T07:47:42.089623Z",
       "sort_rank": 30,
-      "updated_at": "2026-12-30T07:59:24.776063Z"
+      "updated_at": "2026-12-31T07:47:42.089623Z"
     },
     {
       "slug": "burnless",
@@ -479,10 +479,10 @@
       "evidence_note_en": "Static zero-login architecture with fast edge delivery, associated with aihot.news.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 826,
-      "last_probed_at": "2026-12-30T07:59:24.951275Z",
+      "latency_ms": 942,
+      "last_probed_at": "2026-12-31T07:47:41.94625Z",
       "sort_rank": 32,
-      "updated_at": "2026-12-30T07:59:24.951275Z"
+      "updated_at": "2026-12-31T07:47:41.94625Z"
     },
     {
       "slug": "aipricegood-com",
@@ -510,10 +510,10 @@
       "evidence_note_en": "Actively filters out-of-stock items; companion tool hosted at codex-reset-radar.pages.dev.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 813,
-      "last_probed_at": "2026-12-30T07:59:24.907308Z",
+      "latency_ms": 726,
+      "last_probed_at": "2026-12-31T07:47:41.733451Z",
       "sort_rank": 34,
-      "updated_at": "2026-12-30T07:59:24.907308Z"
+      "updated_at": "2026-12-31T07:47:41.733451Z"
     },
     {
       "slug": "okkmax-com",
@@ -540,10 +540,10 @@
       "summary_en": "Independent open-source relay purity, pelican visual test, downgrade & context verification platform with MCP.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1860,
-      "last_probed_at": "2026-12-30T07:59:26.10344Z",
+      "latency_ms": 1762,
+      "last_probed_at": "2026-12-31T07:47:43.322239Z",
       "sort_rank": 34,
-      "updated_at": "2026-12-30T07:59:26.10344Z"
+      "updated_at": "2026-12-31T07:47:43.322239Z"
     },
     {
       "slug": "apiranking-com",
@@ -569,10 +569,10 @@
       "summary_en": "Independent relay leaderboard focused on multi-model authenticity, long-context anti-downgrade logs, and billing audits.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 223,
-      "last_probed_at": "2026-12-30T07:59:24.567236Z",
+      "latency_ms": 1707,
+      "last_probed_at": "2026-12-31T07:47:43.145723Z",
       "sort_rank": 35,
-      "updated_at": "2026-12-30T07:59:24.567236Z"
+      "updated_at": "2026-12-31T07:47:43.145723Z"
     },
     {
       "slug": "biwu-ai",
@@ -600,10 +600,10 @@
       "evidence_note_en": "Direct outbound links to source shops; serves /llms.txt.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 754,
-      "last_probed_at": "2026-12-30T07:59:25.311955Z",
+      "latency_ms": 827,
+      "last_probed_at": "2026-12-31T07:47:42.77413Z",
       "sort_rank": 36,
-      "updated_at": "2026-12-30T07:59:25.311955Z"
+      "updated_at": "2026-12-31T07:47:42.77413Z"
     },
     {
       "slug": "modeloc-com",
@@ -629,10 +629,10 @@
       "summary_en": "Independent model original-consistency & anti-dilution audit platform with relay directory and community scoring.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1128,
-      "last_probed_at": "2026-12-30T07:59:26.063989Z",
+      "latency_ms": 1399,
+      "last_probed_at": "2026-12-31T07:47:44.336602Z",
       "sort_rank": 36,
-      "updated_at": "2026-12-30T07:59:26.063989Z"
+      "updated_at": "2026-12-31T07:47:44.336602Z"
     },
     {
       "slug": "helpaio-com",
@@ -658,10 +658,10 @@
       "summary_en": "Self-funded 24/7 real-call probe monitoring Claude/Codex/Grok/Gemini relays with transparent methodology and /llms.txt.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 6414,
-      "last_probed_at": "2026-12-30T07:59:31.001235Z",
+      "latency_ms": 2035,
+      "last_probed_at": "2026-12-31T07:47:44.17965Z",
       "sort_rank": 37,
-      "updated_at": "2026-12-30T07:59:31.001235Z"
+      "updated_at": "2026-12-31T07:47:44.17965Z"
     },
     {
       "slug": "dingyuejia-com",
@@ -689,10 +689,10 @@
       "evidence_note_en": "Operates hosted MCP at dingyuejia.com/api/mcp and /llms.txt, listed on Glama and mcpservers.org.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 2111,
-      "last_probed_at": "2026-12-30T07:59:26.948461Z",
+      "latency_ms": 3461,
+      "last_probed_at": "2026-12-31T07:47:47.20244Z",
       "sort_rank": 38,
-      "updated_at": "2026-12-30T07:59:26.948461Z"
+      "updated_at": "2026-12-31T07:47:47.20244Z"
     },
     {
       "slug": "tokenscanai-com",
@@ -718,10 +718,10 @@
       "summary_en": "Monitors 398 API relays with model-dilution checks, protocol fingerprinting, and red/black list alerts.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1038,
-      "last_probed_at": "2026-12-30T07:59:26.0191Z",
+      "latency_ms": 2472,
+      "last_probed_at": "2026-12-31T07:47:45.197721Z",
       "sort_rank": 38,
-      "updated_at": "2026-12-30T07:59:26.0191Z"
+      "updated_at": "2026-12-31T07:47:45.197721Z"
     },
     {
       "slug": "model-check-org",
@@ -748,10 +748,10 @@
       "summary_en": "Open-source L2 black-box multilingual behavioral fingerprinting engine and hosted verifier (Apache-2.0).",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 3837,
-      "last_probed_at": "2026-12-30T07:59:28.923204Z",
+      "latency_ms": 2127,
+      "last_probed_at": "2026-12-31T07:47:44.943095Z",
       "sort_rank": 39,
-      "updated_at": "2026-12-30T07:59:28.923204Z"
+      "updated_at": "2026-12-31T07:47:44.943095Z"
     },
     {
       "slug": "kaquanbijia-com",
@@ -780,10 +780,10 @@
       "evidence_note_en": "Publishes /llms.txt; focuses on live digital card & subscription price lookup.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1693,
-      "last_probed_at": "2026-12-30T07:59:26.658891Z",
+      "latency_ms": 699,
+      "last_probed_at": "2026-12-31T07:47:43.647305Z",
       "sort_rank": 40,
-      "updated_at": "2026-12-30T07:59:26.658891Z"
+      "updated_at": "2026-12-31T07:47:43.647305Z"
     },
     {
       "slug": "relay-radar-gh",
@@ -808,12 +808,12 @@
       "reported_scale": "GitHub ★156 · 5 维中转站质量与成本榜",
       "summary_zh": "提供 5 维度中转站质量、真伪与成本排名的开源项目，同时支持本地 CLI 与网页看板。",
       "summary_en": "Open-source 5-dimension API relay quality, authenticity, and cost leaderboard with local CLI and Web UI.",
-      "probe_status": "online",
-      "http_status": 200,
-      "latency_ms": 2244,
-      "last_probed_at": "2026-12-30T07:59:28.383808Z",
+      "probe_status": "offline",
+      "http_status": 0,
+      "latency_ms": 10001,
+      "last_probed_at": "2026-12-31T07:47:53.170826Z",
       "sort_rank": 40,
-      "updated_at": "2026-12-30T07:59:28.383808Z"
+      "updated_at": "2026-12-31T07:47:53.170826Z"
     },
     {
       "slug": "aifeeradar-com",
@@ -839,10 +839,10 @@
       "summary_en": "Comparator covering official subscriptions, regional pricing plans, and API channels with /llms.txt.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 827,
-      "last_probed_at": "2026-12-30T07:59:27.210515Z",
+      "latency_ms": 721,
+      "last_probed_at": "2026-12-31T07:47:44.085158Z",
       "sort_rank": 41,
-      "updated_at": "2026-12-30T07:59:27.210515Z"
+      "updated_at": "2026-12-31T07:47:44.085158Z"
     },
     {
       "slug": "aicodex-radar",
@@ -868,10 +868,10 @@
       "summary_en": "Card-shop spot-floor verifier and risk-grade radar with /llms.txt.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1331,
-      "last_probed_at": "2026-12-30T07:59:27.424898Z",
+      "latency_ms": 3053,
+      "last_probed_at": "2026-12-31T07:47:46.744769Z",
       "sort_rank": 42,
-      "updated_at": "2026-12-30T07:59:27.424898Z"
+      "updated_at": "2026-12-31T07:47:46.744769Z"
     },
     {
       "slug": "boaile-com",
@@ -899,10 +899,10 @@
       "evidence_note_en": "Direct outbound links to original stores with bundled buyer utility tools.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 893,
-      "last_probed_at": "2026-12-30T07:59:27.006691Z",
+      "latency_ms": 1263,
+      "last_probed_at": "2026-12-31T07:47:45.402597Z",
       "sort_rank": 42,
-      "updated_at": "2026-12-30T07:59:27.006691Z"
+      "updated_at": "2026-12-31T07:47:45.402597Z"
     },
     {
       "slug": "airadar-vip",
@@ -929,10 +929,10 @@
       "summary_en": "AI subscription purchase and renewal radar featuring weekly reports and price-drop alerts.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1124,
-      "last_probed_at": "2026-12-30T07:59:28.221891Z",
+      "latency_ms": 1177,
+      "last_probed_at": "2026-12-31T07:47:45.367243Z",
       "sort_rank": 43,
-      "updated_at": "2026-12-30T07:59:28.221891Z"
+      "updated_at": "2026-12-31T07:47:45.367243Z"
     },
     {
       "slug": "baipiao-org",
@@ -958,10 +958,10 @@
       "summary_en": "Dual-track site combining an AI card-shop price directory with a real-call relay billing & success-rate benchmark.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1462,
-      "last_probed_at": "2026-12-30T07:59:29.140263Z",
+      "latency_ms": 1844,
+      "last_probed_at": "2026-12-31T07:47:47.65008Z",
       "sort_rank": 44,
-      "updated_at": "2026-12-30T07:59:29.140263Z"
+      "updated_at": "2026-12-31T07:47:47.65008Z"
     },
     {
       "slug": "kwld-me",
@@ -989,10 +989,10 @@
       "evidence_note_en": "Differentiates via domain-age lookup and pre-buy merchant safety checks.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 3564,
-      "last_probed_at": "2026-12-30T07:59:31.076133Z",
+      "latency_ms": 1960,
+      "last_probed_at": "2026-12-31T07:47:47.370991Z",
       "sort_rank": 44,
-      "updated_at": "2026-12-30T07:59:31.076133Z"
+      "updated_at": "2026-12-31T07:47:47.370991Z"
     },
     {
       "slug": "aicheap-net",
@@ -1018,10 +1018,10 @@
       "summary_en": "Tracks Coding AI, 16688, wzyp/ldxp, Telegram USD suppliers, and App Store official prices.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 2308,
-      "last_probed_at": "2026-12-30T07:59:30.379583Z",
+      "latency_ms": 3102,
+      "last_probed_at": "2026-12-31T07:47:48.902069Z",
       "sort_rank": 45,
-      "updated_at": "2026-12-30T07:59:30.379583Z"
+      "updated_at": "2026-12-31T07:47:48.902069Z"
     },
     {
       "slug": "grokcode-cn",
@@ -1047,10 +1047,10 @@
       "summary_en": "Model ladder, API verification, and card-shop/relay multiplier radar with /llms.txt.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 166,
-      "last_probed_at": "2026-12-30T07:59:27.606833Z",
+      "latency_ms": 1056,
+      "last_probed_at": "2026-12-31T07:47:46.647934Z",
       "sort_rank": 46,
-      "updated_at": "2026-12-30T07:59:27.606833Z"
+      "updated_at": "2026-12-31T07:47:46.647934Z"
     },
     {
       "slug": "ping4u-cc",
@@ -1079,10 +1079,10 @@
       "evidence_note_en": "Publishes CC-BY-4.0 open datasets with transparent payment-fee adjustments.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 459,
-      "last_probed_at": "2026-12-30T07:59:28.112353Z",
+      "latency_ms": 723,
+      "last_probed_at": "2026-12-31T07:47:46.195254Z",
       "sort_rank": 46,
-      "updated_at": "2026-12-30T07:59:28.112353Z"
+      "updated_at": "2026-12-31T07:47:46.195254Z"
     },
     {
       "slug": "aiprobe-yumeapi",
@@ -1109,10 +1109,10 @@
       "summary_en": "Lightweight open-source card-shop and API metadata probe.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 240,
-      "last_probed_at": "2026-12-30T07:59:28.182023Z",
+      "latency_ms": 333,
+      "last_probed_at": "2026-12-31T07:47:45.91989Z",
       "sort_rank": 47,
-      "updated_at": "2026-12-30T07:59:28.182023Z"
+      "updated_at": "2026-12-31T07:47:45.91989Z"
     },
     {
       "slug": "eggstriker-ai",
@@ -1136,12 +1136,12 @@
       "reported_scale": "144 家 API 中转站全景对比",
       "summary_zh": "覆盖 140+ 家 AI API 中转站的倍率、充值汇率与稳定性全景对比站。",
       "summary_en": "Panoramic comparison of 140+ AI API relay stations.",
-      "probe_status": "online",
-      "http_status": 200,
-      "latency_ms": 590,
-      "last_probed_at": "2026-12-30T07:59:28.837389Z",
+      "probe_status": "offline",
+      "http_status": 0,
+      "latency_ms": 298,
+      "last_probed_at": "2026-12-31T07:47:46.261184Z",
       "sort_rank": 48,
-      "updated_at": "2026-12-30T07:59:28.837389Z"
+      "updated_at": "2026-12-31T07:47:46.261184Z"
     },
     {
       "slug": "price-yufu-pub",
@@ -1170,10 +1170,10 @@
       "evidence_note_en": "Distinct open-source project unrelated to shijiabijia.cn despite sharing the Chinese name 拾价.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 102,
-      "last_probed_at": "2026-12-30T07:59:28.338135Z",
+      "latency_ms": 189,
+      "last_probed_at": "2026-12-31T07:47:46.480203Z",
       "sort_rank": 48,
-      "updated_at": "2026-12-30T07:59:28.338135Z"
+      "updated_at": "2026-12-31T07:47:46.480203Z"
     },
     {
       "slug": "apitokennav-com",
@@ -1199,10 +1199,10 @@
       "summary_en": "Directory of 105 API relays filterable by model, Cursor/Codex compatibility, and minimum deposit.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 949,
-      "last_probed_at": "2026-12-30T07:59:29.625023Z",
+      "latency_ms": 2594,
+      "last_probed_at": "2026-12-31T07:47:50.111868Z",
       "sort_rank": 49,
-      "updated_at": "2026-12-30T07:59:29.625023Z"
+      "updated_at": "2026-12-31T07:47:50.111868Z"
     },
     {
       "slug": "shijiabijia-cn",
@@ -1231,10 +1231,10 @@
       "evidence_note_en": "Independent open-source codebase separate from price.yufu.pub.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 295,
-      "last_probed_at": "2026-12-30T07:59:28.812902Z",
+      "latency_ms": 549,
+      "last_probed_at": "2026-12-31T07:47:47.307964Z",
       "sort_rank": 50,
-      "updated_at": "2026-12-30T07:59:28.812902Z"
+      "updated_at": "2026-12-31T07:47:47.307964Z"
     },
     {
       "slug": "zznav-site",
@@ -1260,10 +1260,10 @@
       "summary_en": "Independent API relay directory combined with an exit-scam fraud blacklist.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1025,
-      "last_probed_at": "2026-12-30T07:59:29.720174Z",
+      "latency_ms": 1144,
+      "last_probed_at": "2026-12-31T07:47:48.497816Z",
       "sort_rank": 50,
-      "updated_at": "2026-12-30T07:59:29.720174Z"
+      "updated_at": "2026-12-31T07:47:48.497816Z"
     },
     {
       "slug": "chatgpt-top",
@@ -1289,10 +1289,10 @@
       "summary_en": "Zero-affiliate API relay directory curated for Claude Code, Cursor, and Codex users.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 716,
-      "last_probed_at": "2026-12-30T07:59:29.578425Z",
+      "latency_ms": 2177,
+      "last_probed_at": "2026-12-31T07:47:49.460599Z",
       "sort_rank": 51,
-      "updated_at": "2026-12-30T07:59:29.578425Z"
+      "updated_at": "2026-12-31T07:47:49.460599Z"
     },
     {
       "slug": "faka-wawlp-com",
@@ -1321,10 +1321,10 @@
       "evidence_note_en": "Verified live /.well-known/price-radar.json (price-radar-v1) and /mcp endpoints.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 874,
-      "last_probed_at": "2026-12-30T07:59:29.70987Z",
+      "latency_ms": 1742,
+      "last_probed_at": "2026-12-31T07:47:48.965581Z",
       "sort_rank": 52,
-      "updated_at": "2026-12-30T07:59:29.70987Z"
+      "updated_at": "2026-12-31T07:47:48.965581Z"
     },
     {
       "slug": "zzznav-com",
@@ -1350,10 +1350,10 @@
       "summary_en": "Daily-patrolled directory of 113 manually audited relays with an 18-model multiplier calculator.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 268,
-      "last_probed_at": "2026-12-30T07:59:29.238968Z",
+      "latency_ms": 313,
+      "last_probed_at": "2026-12-31T07:47:48.118014Z",
       "sort_rank": 52,
-      "updated_at": "2026-12-30T07:59:29.238968Z"
+      "updated_at": "2026-12-31T07:47:48.118014Z"
     },
     {
       "slug": "apixuan-com",
@@ -1379,10 +1379,10 @@
       "summary_en": "API relay ranking and client configuration guide hub.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1393,
-      "last_probed_at": "2026-12-30T07:59:30.893915Z",
+      "latency_ms": 2118,
+      "last_probed_at": "2026-12-31T07:47:49.882288Z",
       "sort_rank": 53,
-      "updated_at": "2026-12-30T07:59:30.893915Z"
+      "updated_at": "2026-12-31T07:47:49.882288Z"
     },
     {
       "slug": "apivs-si",
@@ -1408,10 +1408,10 @@
       "summary_en": "Real-request uptime, TTFT latency, and protocol-compatibility relay comparator.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1269,
-      "last_probed_at": "2026-12-30T07:59:30.655336Z",
+      "latency_ms": 2162,
+      "last_probed_at": "2026-12-31T07:47:49.886663Z",
       "sort_rank": 54,
-      "updated_at": "2026-12-30T07:59:30.655336Z"
+      "updated_at": "2026-12-31T07:47:49.886663Z"
     },
     {
       "slug": "qingsubijia-top",
@@ -1440,10 +1440,10 @@
       "evidence_note_en": "Publishes /llms.txt and /api/public/prices.json openly.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1556,
-      "last_probed_at": "2026-12-30T07:59:30.806615Z",
+      "latency_ms": 1673,
+      "last_probed_at": "2026-12-31T07:47:49.548129Z",
       "sort_rank": 54,
-      "updated_at": "2026-12-30T07:59:30.806615Z"
+      "updated_at": "2026-12-31T07:47:49.548129Z"
     },
     {
       "slug": "chunduai-com",
@@ -1469,10 +1469,10 @@
       "summary_en": "AI coding guide hub synced with Veridrop relay purity rankings.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1782,
-      "last_probed_at": "2026-12-30T07:59:31.363345Z",
+      "latency_ms": 1454,
+      "last_probed_at": "2026-12-31T07:47:49.9346Z",
       "sort_rank": 55,
-      "updated_at": "2026-12-30T07:59:31.363345Z"
+      "updated_at": "2026-12-31T07:47:49.9346Z"
     },
     {
       "slug": "apisou-com",
@@ -1498,10 +1498,10 @@
       "summary_en": "Searchable directory of 140+ relays tagged by official-forward, open-source, and reverse-proxy sources.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 2058,
-      "last_probed_at": "2026-12-30T07:59:32.230137Z",
+      "latency_ms": 1052,
+      "last_probed_at": "2026-12-31T07:47:50.000179Z",
       "sort_rank": 56,
-      "updated_at": "2026-12-30T07:59:32.230137Z"
+      "updated_at": "2026-12-31T07:47:50.000179Z"
     },
     {
       "slug": "parity-sirhao-top",
@@ -1530,10 +1530,10 @@
       "evidence_note_en": "Serves /llms.txt alongside companion open-source repo ldxp-sync-kit.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1785,
-      "last_probed_at": "2026-12-30T07:59:32.200635Z",
+      "latency_ms": 1936,
+      "last_probed_at": "2026-12-31T07:47:51.067867Z",
       "sort_rank": 56,
-      "updated_at": "2026-12-30T07:59:32.200635Z"
+      "updated_at": "2026-12-31T07:47:51.067867Z"
     },
     {
       "slug": "airelaycheck-com",
@@ -1559,10 +1559,10 @@
       "summary_en": "Relay verification site focused on per-model billing evidence and audit trails.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 300,
-      "last_probed_at": "2026-12-30T07:59:30.030446Z",
+      "latency_ms": 358,
+      "last_probed_at": "2026-12-31T07:47:49.352137Z",
       "sort_rank": 57,
-      "updated_at": "2026-12-30T07:59:30.030446Z"
+      "updated_at": "2026-12-31T07:47:49.352137Z"
     },
     {
       "slug": "aiproxy-best",
@@ -1588,10 +1588,10 @@
       "summary_en": "Lightweight AI API relay price comparison dashboard.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 2280,
-      "last_probed_at": "2026-12-30T07:59:32.885159Z",
+      "latency_ms": 2139,
+      "last_probed_at": "2026-12-31T07:47:52.071173Z",
       "sort_rank": 58,
-      "updated_at": "2026-12-30T07:59:32.885159Z"
+      "updated_at": "2026-12-31T07:47:52.071173Z"
     },
     {
       "slug": "price-ljhboard-cn",
@@ -1620,10 +1620,10 @@
       "evidence_note_en": "Read-only comparator with /llms.txt and zero checkout interception.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1055,
-      "last_probed_at": "2026-12-30T07:59:31.43791Z",
+      "latency_ms": 5403,
+      "last_probed_at": "2026-12-31T07:47:55.098035Z",
       "sort_rank": 58,
-      "updated_at": "2026-12-30T07:59:31.43791Z"
+      "updated_at": "2026-12-31T07:47:55.098035Z"
     },
     {
       "slug": "aiapipk-com",
@@ -1647,12 +1647,12 @@
       "reported_scale": "自费 vs 赞助分离实测竞技场（Uptime/TTFT/TPS）",
       "summary_zh": "明确区分自费实测与赞助测试的 API 中转站性能竞技场（可用率 / TTFT / TPS）。",
       "summary_en": "Relay performance arena transparently separating self-funded vs sponsored uptime/TTFT/TPS runs.",
-      "probe_status": "online",
-      "http_status": 200,
-      "latency_ms": 1718,
-      "last_probed_at": "2026-12-30T07:59:32.40982Z",
+      "probe_status": "offline",
+      "http_status": 0,
+      "latency_ms": 10006,
+      "last_probed_at": "2026-12-31T07:47:59.628557Z",
       "sort_rank": 59,
-      "updated_at": "2026-12-30T07:59:32.40982Z"
+      "updated_at": "2026-12-31T07:47:59.628557Z"
     },
     {
       "slug": "aiiid-online",
@@ -1680,10 +1680,10 @@
       "evidence_note_en": "Operated separately from cardnav.xyz despite sharing the CardNav display name.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 3380,
-      "last_probed_at": "2026-12-30T07:59:34.203678Z",
+      "latency_ms": 9010,
+      "last_probed_at": "2026-12-31T07:47:58.923287Z",
       "sort_rank": 60,
-      "updated_at": "2026-12-30T07:59:34.203678Z"
+      "updated_at": "2026-12-31T07:47:58.923287Z"
     },
     {
       "slug": "aizhangdaye-com",
@@ -1712,10 +1712,10 @@
       "evidence_note_en": "Serves /llms.txt with an open-source multi-mall scraper repository.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1068,
-      "last_probed_at": "2026-12-30T07:59:31.964354Z",
+      "latency_ms": 1269,
+      "last_probed_at": "2026-12-31T07:47:51.258557Z",
       "sort_rank": 62,
-      "updated_at": "2026-12-30T07:59:31.964354Z"
+      "updated_at": "2026-12-31T07:47:51.258557Z"
     },
     {
       "slug": "aiduoduo-cc",
@@ -1744,10 +1744,10 @@
       "evidence_note_en": "MIT licensed and publishes /llms.txt.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 2555,
-      "last_probed_at": "2026-12-30T07:59:33.561089Z",
+      "latency_ms": 2914,
+      "last_probed_at": "2026-12-31T07:47:53.755858Z",
       "sort_rank": 64,
-      "updated_at": "2026-12-30T07:59:33.561089Z"
+      "updated_at": "2026-12-31T07:47:53.755858Z"
     },
     {
       "slug": "pricego-cc",
@@ -1776,10 +1776,10 @@
       "evidence_note_en": "Backed by open guide repository bixinsports/pricego-guides.",
       "probe_status": "offline",
       "http_status": 0,
-      "latency_ms": 255,
-      "last_probed_at": "2026-12-30T07:59:31.333017Z",
+      "latency_ms": 10000,
+      "last_probed_at": "2026-12-31T07:48:00.159549Z",
       "sort_rank": 66,
-      "updated_at": "2026-12-30T07:59:31.333017Z"
+      "updated_at": "2026-12-31T07:48:00.159549Z"
     },
     {
       "slug": "shanhainexus-com",
@@ -1808,10 +1808,10 @@
       "evidence_note_en": "Covers cross-border U-cards and community merchant notes alongside AI subscriptions.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 2613,
-      "last_probed_at": "2026-12-30T07:59:34.947669Z",
+      "latency_ms": 1579,
+      "last_probed_at": "2026-12-31T07:47:52.720864Z",
       "sort_rank": 68,
-      "updated_at": "2026-12-30T07:59:34.947669Z"
+      "updated_at": "2026-12-31T07:47:52.720864Z"
     },
     {
       "slug": "priceai-io",
@@ -1839,10 +1839,10 @@
       "evidence_note_en": "Independent operation unrelated to priceai.cc or priceai.club.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 824,
-      "last_probed_at": "2026-12-30T07:59:32.7586Z",
+      "latency_ms": 1348,
+      "last_probed_at": "2026-12-31T07:47:52.992533Z",
       "sort_rank": 70,
-      "updated_at": "2026-12-30T07:59:32.7586Z"
+      "updated_at": "2026-12-31T07:47:52.992533Z"
     },
     {
       "slug": "aibuy-top",
@@ -1870,10 +1870,10 @@
       "evidence_note_en": "Focuses on surfacing hidden purchase restrictions and risk warnings.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1616,
-      "last_probed_at": "2026-12-30T07:59:33.235703Z",
+      "latency_ms": 1684,
+      "last_probed_at": "2026-12-31T07:47:53.155205Z",
       "sort_rank": 72,
-      "updated_at": "2026-12-30T07:59:33.235703Z"
+      "updated_at": "2026-12-31T07:47:53.155205Z"
     },
     {
       "slug": "aiprice-club",
@@ -1903,10 +1903,10 @@
       "evidence_note_en": "Observed facts: 6-domain sister cluster; sells in-table top/top-20 sponsored placements; appends wzyp invite_token; commercial API requires approval.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 303,
-      "last_probed_at": "2026-12-30T07:59:32.441144Z",
+      "latency_ms": 291,
+      "last_probed_at": "2026-12-31T07:47:52.492807Z",
       "sort_rank": 110,
-      "updated_at": "2026-12-30T07:59:32.441144Z"
+      "updated_at": "2026-12-31T07:47:52.492807Z"
     },
     {
       "slug": "aibijia-top",
@@ -1936,10 +1936,10 @@
       "evidence_note_en": "Browser-verified: multiple paid sponsored rows appear above lower-priced organic offers on /p/chatgpt-plus/; unrelated to aibijia.org or aibijia.xyz.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 926,
-      "last_probed_at": "2026-12-30T07:59:33.132276Z",
+      "latency_ms": 1159,
+      "last_probed_at": "2026-12-31T07:47:53.668428Z",
       "sort_rank": 112,
-      "updated_at": "2026-12-30T07:59:33.132276Z"
+      "updated_at": "2026-12-31T07:47:53.668428Z"
     },
     {
       "slug": "folkbench-com",
@@ -1968,10 +1968,10 @@
       "evidence_note_en": "Verified online with /llms.txt; community directories note editorial/partner ranking weighting.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 2228,
-      "last_probed_at": "2026-12-30T07:59:34.488358Z",
+      "latency_ms": 1502,
+      "last_probed_at": "2026-12-31T07:47:54.273279Z",
       "sort_rank": 112,
-      "updated_at": "2026-12-30T07:59:34.488358Z"
+      "updated_at": "2026-12-31T07:47:54.273279Z"
     },
     {
       "slug": "openprice-cc",
@@ -2000,10 +2000,10 @@
       "evidence_note_en": "Browser-verified: top row on ChatGPT Plus is a paid sponsor; outbound clicks pass through /go/offer/ with Cloudflare Turnstile; header includes kmdian ?ref=.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 5916,
-      "last_probed_at": "2026-12-30T07:59:38.65957Z",
+      "latency_ms": 3971,
+      "last_probed_at": "2026-12-31T07:47:57.381574Z",
       "sort_rank": 114,
-      "updated_at": "2026-12-30T07:59:38.65957Z"
+      "updated_at": "2026-12-31T07:47:57.381574Z"
     },
     {
       "slug": "9aib-com",
@@ -2032,10 +2032,10 @@
       "evidence_note_en": "Browser-verified: default composite channel ranking prioritizes claimed ¥1,000 deposit merchants across top slots.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 844,
-      "last_probed_at": "2026-12-30T07:59:33.522393Z",
+      "latency_ms": 745,
+      "last_probed_at": "2026-12-31T07:47:53.914095Z",
       "sort_rank": 116,
-      "updated_at": "2026-12-30T07:59:33.522393Z"
+      "updated_at": "2026-12-31T07:47:53.914095Z"
     },
     {
       "slug": "cardnav-xyz",
@@ -2065,10 +2065,10 @@
       "evidence_note_en": "Author confirmed in GitHub #3 that only the frontend is open-sourced; select outbound links carry ?ref=CARDNAV; unrelated to aiiid.online.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 911,
-      "last_probed_at": "2026-12-30T07:59:34.648395Z",
+      "latency_ms": 3145,
+      "last_probed_at": "2026-12-31T07:47:56.665072Z",
       "sort_rank": 118,
-      "updated_at": "2026-12-30T07:59:34.648395Z"
+      "updated_at": "2026-12-31T07:47:56.665072Z"
     },
     {
       "slug": "aibijia-org",
@@ -2097,10 +2097,10 @@
       "evidence_note_en": "GitHub README carries a fixed sponsored shop banner; distinct from aibijia.top and aibijia.xyz.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1077,
-      "last_probed_at": "2026-12-30T07:59:35.245303Z",
+      "latency_ms": 858,
+      "last_probed_at": "2026-12-31T07:47:56.767566Z",
       "sort_rank": 120,
-      "updated_at": "2026-12-30T07:59:35.245303Z"
+      "updated_at": "2026-12-31T07:47:56.767566Z"
     },
     {
       "slug": "aibij-top",
@@ -2129,10 +2129,10 @@
       "evidence_note_en": "Own /llms.txt explicitly states coverage is limited to 25 designated stores and links may earn commissions.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 617,
-      "last_probed_at": "2026-12-30T07:59:33.920294Z",
+      "latency_ms": 3488,
+      "last_probed_at": "2026-12-31T07:47:57.248462Z",
       "sort_rank": 122,
-      "updated_at": "2026-12-30T07:59:33.920294Z"
+      "updated_at": "2026-12-31T07:47:57.248462Z"
     },
     {
       "slug": "findbestapi-com",
@@ -2161,10 +2161,10 @@
       "evidence_note_en": "Operates a curated recommendation and commercial referral model.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 851,
-      "last_probed_at": "2026-12-30T07:59:34.129641Z",
+      "latency_ms": 793,
+      "last_probed_at": "2026-12-31T07:47:54.716829Z",
       "sort_rank": 124,
-      "updated_at": "2026-12-30T07:59:34.129641Z"
+      "updated_at": "2026-12-31T07:47:54.716829Z"
     },
     {
       "slug": "radar-ftuashcahs-xyz",
@@ -2193,10 +2193,10 @@
       "evidence_note_en": "Repository documentation includes ?aff= referral parameters for select relays.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 564,
-      "last_probed_at": "2026-12-30T07:59:34.191913Z",
+      "latency_ms": 421,
+      "last_probed_at": "2026-12-31T07:47:54.823957Z",
       "sort_rank": 126,
-      "updated_at": "2026-12-30T07:59:34.191913Z"
+      "updated_at": "2026-12-31T07:47:54.823957Z"
     },
     {
       "slug": "vs-yiketools-com",
@@ -2224,10 +2224,10 @@
       "evidence_note_en": "Includes integrated commercial referral links.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 998,
-      "last_probed_at": "2026-12-30T07:59:34.868966Z",
+      "latency_ms": 1870,
+      "last_probed_at": "2026-12-31T07:47:57.127636Z",
       "sort_rank": 128,
-      "updated_at": "2026-12-30T07:59:34.868966Z"
+      "updated_at": "2026-12-31T07:47:57.127636Z"
     },
     {
       "slug": "aicdks-com",
@@ -2256,10 +2256,10 @@
       "linked_shop_key": "ind:aicdks.com",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 159,
-      "last_probed_at": "2026-12-30T07:59:34.223706Z",
+      "latency_ms": 216,
+      "last_probed_at": "2026-12-31T07:47:55.229513Z",
       "sort_rank": 210,
-      "updated_at": "2026-12-30T07:59:34.223706Z"
+      "updated_at": "2026-12-31T07:47:55.229513Z"
     },
     {
       "slug": "compare-mengzeshop-com",
@@ -2288,10 +2288,10 @@
       "linked_shop_key": "ind:compare.mengzeshop.com",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 588,
-      "last_probed_at": "2026-12-30T07:59:34.91225Z",
+      "latency_ms": 2255,
+      "last_probed_at": "2026-12-31T07:47:57.587255Z",
       "sort_rank": 212,
-      "updated_at": "2026-12-30T07:59:34.91225Z"
+      "updated_at": "2026-12-31T07:47:57.587255Z"
     },
     {
       "slug": "peipeiai-cc",
@@ -2318,12 +2318,12 @@
       "evidence_note_zh": "自家 /llms.txt 坦诚标注双店聚合商城属性（代理码 1212）；AllAIPrice 已通过 bigejia.v1 接入并显式标注「自营多店壳」。",
       "evidence_note_en": "Own /llms.txt transparently discloses dual-shop aggregation; ingested via bigejia.v1 and explicitly badged as Self-Op Shell on AllAIPrice.",
       "linked_shop_key": "ind:peipeiai.cc",
-      "probe_status": "online",
-      "http_status": 200,
-      "latency_ms": 3420,
-      "last_probed_at": "2026-12-30T07:59:37.890931Z",
+      "probe_status": "offline",
+      "http_status": 0,
+      "latency_ms": 10977,
+      "last_probed_at": "2026-12-31T07:48:06.257834Z",
       "sort_rank": 214,
-      "updated_at": "2026-12-30T07:59:37.890931Z"
+      "updated_at": "2026-12-31T07:48:06.257834Z"
     },
     {
       "slug": "aicdkhub-com",
@@ -2351,10 +2351,10 @@
       "evidence_note_en": "Site announcements explicitly reference self-operated wzyp shop HUE6Y89K with prominent self-operated item badges.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1367,
-      "last_probed_at": "2026-12-30T07:59:35.815723Z",
+      "latency_ms": 1783,
+      "last_probed_at": "2026-12-31T07:47:58.696285Z",
       "sort_rank": 216,
-      "updated_at": "2026-12-30T07:59:35.815723Z"
+      "updated_at": "2026-12-31T07:47:58.696285Z"
     },
     {
       "slug": "aisubfox-com",
@@ -2382,10 +2382,10 @@
       "evidence_note_en": "Own /llms.txt explicitly states GPTPro Shop is operated by the same party.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 980,
-      "last_probed_at": "2026-12-30T07:59:35.213727Z",
+      "latency_ms": 1580,
+      "last_probed_at": "2026-12-31T07:47:58.377359Z",
       "sort_rank": 218,
-      "updated_at": "2026-12-30T07:59:35.213727Z"
+      "updated_at": "2026-12-31T07:47:58.377359Z"
     },
     {
       "slug": "submiao-com",
@@ -2413,10 +2413,10 @@
       "evidence_note_en": "Verified /data/rank.json lists operator-affiliated xingqiaosub.com inside the ranked merchants.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 2062,
-      "last_probed_at": "2026-12-30T07:59:36.555422Z",
+      "latency_ms": 1923,
+      "last_probed_at": "2026-12-31T07:47:59.35197Z",
       "sort_rank": 220,
-      "updated_at": "2026-12-30T07:59:36.555422Z"
+      "updated_at": "2026-12-31T07:47:59.35197Z"
     },
     {
       "slug": "supply-aivora-cn",
@@ -2444,10 +2444,10 @@
       "evidence_note_en": "Operated directly by retail/wholesale storefront www.aivora.cn.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 2154,
-      "last_probed_at": "2026-12-30T07:59:37.321778Z",
+      "latency_ms": 2516,
+      "last_probed_at": "2026-12-31T07:48:00.790456Z",
       "sort_rank": 222,
-      "updated_at": "2026-12-30T07:59:37.321778Z"
+      "updated_at": "2026-12-31T07:48:00.790456Z"
     },
     {
       "slug": "shukaplanet-com",
@@ -2475,10 +2475,10 @@
       "evidence_note_en": "Discloses own dual shops (16688 S833876 + wzyp VJX8A2B1) mixed with third-party reference pricing.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1024,
-      "last_probed_at": "2026-12-30T07:59:35.921459Z",
+      "latency_ms": 874,
+      "last_probed_at": "2026-12-31T07:47:58.536741Z",
       "sort_rank": 224,
-      "updated_at": "2026-12-30T07:59:35.921459Z"
+      "updated_at": "2026-12-31T07:47:58.536741Z"
     },
     {
       "slug": "kazhan-store",
@@ -2507,10 +2507,10 @@
       "linked_shop_key": "ind:kazhan.store",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 868,
-      "last_probed_at": "2026-12-30T07:59:35.804329Z",
+      "latency_ms": 557,
+      "last_probed_at": "2026-12-31T07:47:58.182742Z",
       "sort_rank": 226,
-      "updated_at": "2026-12-30T07:59:35.804329Z"
+      "updated_at": "2026-12-31T07:47:58.182742Z"
     },
     {
       "slug": "subkit-cc",
@@ -2539,10 +2539,10 @@
       "linked_shop_key": "ind:shop.subkit.cc",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 836,
-      "last_probed_at": "2026-12-30T07:59:36.011775Z",
+      "latency_ms": 1071,
+      "last_probed_at": "2026-12-31T07:47:59.321634Z",
       "sort_rank": 228,
-      "updated_at": "2026-12-30T07:59:36.011775Z"
+      "updated_at": "2026-12-31T07:47:59.321634Z"
     },
     {
       "slug": "xzzai-vip",
@@ -2571,10 +2571,10 @@
       "linked_shop_key": "ind:shop.xzzai.vip",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 724,
-      "last_probed_at": "2026-12-30T07:59:35.950304Z",
+      "latency_ms": 921,
+      "last_probed_at": "2026-12-31T07:47:59.978527Z",
       "sort_rank": 230,
-      "updated_at": "2026-12-30T07:59:35.950304Z"
+      "updated_at": "2026-12-31T07:47:59.978527Z"
     },
     {
       "slug": "9aipay-com",
@@ -2602,10 +2602,10 @@
       "evidence_note_en": "Positioned as a B2B wholesale recruitment plaza rather than an open retail comparator.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 155,
-      "last_probed_at": "2026-12-30T07:59:35.558563Z",
+      "latency_ms": 2201,
+      "last_probed_at": "2026-12-31T07:48:00.931668Z",
       "sort_rank": 232,
-      "updated_at": "2026-12-30T07:59:35.558563Z"
+      "updated_at": "2026-12-31T07:48:00.931668Z"
     },
     {
       "slug": "onlyai-pro",
@@ -2634,10 +2634,10 @@
       "linked_shop_key": "ind:onlyai.pro",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 242,
-      "last_probed_at": "2026-12-30T07:59:35.939432Z",
+      "latency_ms": 979,
+      "last_probed_at": "2026-12-31T07:48:00.132557Z",
       "sort_rank": 234,
-      "updated_at": "2026-12-30T07:59:35.939432Z"
+      "updated_at": "2026-12-31T07:48:00.132557Z"
     },
     {
       "slug": "apiprice-app",
@@ -2665,10 +2665,10 @@
       "evidence_note_en": "Focuses exclusively on LLM token APIs and multi-channel pricing; does not list third-party account shops.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1331,
-      "last_probed_at": "2026-12-30T07:59:37.148411Z",
+      "latency_ms": 1198,
+      "last_probed_at": "2026-12-31T07:48:00.158285Z",
       "sort_rank": 310,
-      "updated_at": "2026-12-30T07:59:37.148411Z"
+      "updated_at": "2026-12-31T07:48:00.158285Z"
     },
     {
       "slug": "llmpricing-dev",
@@ -2694,12 +2694,12 @@
       "summary_en": "Developer-focused global LLM token pricing, cache-discount math, and cloud inference provider comparison tool.",
       "evidence_note_zh": "纯开发者 API 算价定位，无发卡与个人订阅号比价。",
       "evidence_note_en": "Pure developer API pricing calculator with no retail subscription or card-shop coverage.",
-      "probe_status": "offline",
-      "http_status": 0,
-      "latency_ms": 8447,
-      "last_probed_at": "2026-12-30T07:59:44.264782Z",
+      "probe_status": "online",
+      "http_status": 200,
+      "latency_ms": 2548,
+      "last_probed_at": "2026-12-31T07:48:02.195897Z",
       "sort_rank": 312,
-      "updated_at": "2026-12-30T07:59:44.264782Z"
+      "updated_at": "2026-12-31T07:48:02.195897Z"
     },
     {
       "slug": "tokenbigking-com",
@@ -2727,10 +2727,10 @@
       "evidence_note_en": "Focused strictly on high-breadth API relay price indexing.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 904,
-      "last_probed_at": "2026-12-30T07:59:36.845157Z",
+      "latency_ms": 2050,
+      "last_probed_at": "2026-12-31T07:48:01.462287Z",
       "sort_rank": 314,
-      "updated_at": "2026-12-30T07:59:36.845157Z"
+      "updated_at": "2026-12-31T07:48:01.462287Z"
     },
     {
       "slug": "jvlangai-com",
@@ -2758,10 +2758,10 @@
       "evidence_note_en": "Specializes in relay availability tracking and runaway risk alerts.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 210,
-      "last_probed_at": "2026-12-30T07:59:36.204763Z",
+      "latency_ms": 176,
+      "last_probed_at": "2026-12-31T07:47:59.928784Z",
       "sort_rank": 316,
-      "updated_at": "2026-12-30T07:59:36.204763Z"
+      "updated_at": "2026-12-31T07:47:59.928784Z"
     },
     {
       "slug": "cheapertokens-com",
@@ -2788,10 +2788,10 @@
       "summary_en": "Prompt-cache blended-billing index with ZDR privacy matrix, TTFT/TPS benchmarks, and cache cost calculator.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1878,
-      "last_probed_at": "2026-12-30T07:59:38.063193Z",
+      "latency_ms": 1987,
+      "last_probed_at": "2026-12-31T07:48:01.995937Z",
       "sort_rank": 318,
-      "updated_at": "2026-12-30T07:59:38.063193Z"
+      "updated_at": "2026-12-31T07:48:01.995937Z"
     },
     {
       "slug": "grandet-ai",
@@ -2817,12 +2817,12 @@
       "summary_en": "Popular open-source-backed AI API cost optimization and relay comparison site.",
       "evidence_note_zh": "侧重开发者 API 调用成本对比，不覆盖个人订阅账号卡网。",
       "evidence_note_en": "Geared toward developer API token cost comparison rather than retail card shops.",
-      "probe_status": "offline",
-      "http_status": 0,
-      "latency_ms": 10000,
-      "last_probed_at": "2026-12-30T07:59:46.05266Z",
+      "probe_status": "online",
+      "http_status": 200,
+      "latency_ms": 1265,
+      "last_probed_at": "2026-12-31T07:48:01.281071Z",
       "sort_rank": 318,
-      "updated_at": "2026-12-30T07:59:46.05266Z"
+      "updated_at": "2026-12-31T07:48:01.281071Z"
     },
     {
       "slug": "realapipricing-com",
@@ -2848,10 +2848,10 @@
       "summary_en": "Cost-per-intelligence Pareto frontier normalizing official subscriptions against pay-as-you-go APIs (MIT open data).",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1146,
-      "last_probed_at": "2026-12-30T07:59:37.621641Z",
+      "latency_ms": 1014,
+      "last_probed_at": "2026-12-31T07:48:01.380683Z",
       "sort_rank": 319,
-      "updated_at": "2026-12-30T07:59:37.621641Z"
+      "updated_at": "2026-12-31T07:48:01.380683Z"
     },
     {
       "slug": "appstoreprice-org",
@@ -2877,10 +2877,10 @@
       "summary_en": "Global lowest Apple App Store regional subscription price comparator.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1204,
-      "last_probed_at": "2026-12-30T07:59:37.792586Z",
+      "latency_ms": 2033,
+      "last_probed_at": "2026-12-31T07:48:02.241729Z",
       "sort_rank": 320,
-      "updated_at": "2026-12-30T07:59:37.792586Z"
+      "updated_at": "2026-12-31T07:48:02.241729Z"
     },
     {
       "slug": "hvoyai-com",
@@ -2909,10 +2909,10 @@
       "evidence_note_en": "Focused purely on API relay navigation and health status.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 4801,
-      "last_probed_at": "2026-12-30T07:59:41.6489Z",
+      "latency_ms": 2255,
+      "last_probed_at": "2026-12-31T07:48:02.486109Z",
       "sort_rank": 320,
-      "updated_at": "2026-12-30T07:59:41.6489Z"
+      "updated_at": "2026-12-31T07:48:02.486109Z"
     },
     {
       "slug": "lmspeed-net",
@@ -2938,10 +2938,10 @@
       "summary_en": "Benchmarks pricing, latency, and throughput across 100+ free and commercial LLM APIs.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 851,
-      "last_probed_at": "2026-12-30T07:59:38.328696Z",
+      "latency_ms": 1067,
+      "last_probed_at": "2026-12-31T07:48:02.449293Z",
       "sort_rank": 321,
-      "updated_at": "2026-12-30T07:59:38.328696Z"
+      "updated_at": "2026-12-31T07:48:02.449293Z"
     },
     {
       "slug": "china-ai-arbitrage",
@@ -2967,10 +2967,10 @@
       "summary_en": "English-language guide tracking official vs CN-origin LLM API pricing arbitrage and free quotas.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1037,
-      "last_probed_at": "2026-12-30T07:59:38.854117Z",
+      "latency_ms": 1769,
+      "last_probed_at": "2026-12-31T07:48:03.862997Z",
       "sort_rank": 322,
-      "updated_at": "2026-12-30T07:59:38.854117Z"
+      "updated_at": "2026-12-31T07:48:03.862997Z"
     },
     {
       "slug": "zhongzhuancha-com",
@@ -2998,10 +2998,10 @@
       "evidence_note_en": "Dedicated to continuous 72h relay benchmarking.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1820,
-      "last_probed_at": "2026-12-30T07:59:39.783039Z",
+      "latency_ms": 1758,
+      "last_probed_at": "2026-12-31T07:48:03.103132Z",
       "sort_rank": 322,
-      "updated_at": "2026-12-30T07:59:39.783039Z"
+      "updated_at": "2026-12-31T07:48:03.103132Z"
     },
     {
       "slug": "llm-minprices-com",
@@ -3027,10 +3027,10 @@
       "summary_en": "Clean USD per 1M token pricing comparison table across flagship LLMs.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 855,
-      "last_probed_at": "2026-12-30T07:59:39.310979Z",
+      "latency_ms": 1198,
+      "last_probed_at": "2026-12-31T07:48:03.424461Z",
       "sort_rank": 323,
-      "updated_at": "2026-12-30T07:59:39.310979Z"
+      "updated_at": "2026-12-31T07:48:03.424461Z"
     },
     {
       "slug": "aibijia-xyz",
@@ -3058,10 +3058,10 @@
       "evidence_note_en": "Completely independent from aibijia.top and aibijia.org; covers APIs & cloud GPUs only.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1263,
-      "last_probed_at": "2026-12-30T07:59:39.359217Z",
+      "latency_ms": 3057,
+      "last_probed_at": "2026-12-31T07:48:05.259444Z",
       "sort_rank": 324,
-      "updated_at": "2026-12-30T07:59:39.359217Z"
+      "updated_at": "2026-12-31T07:48:05.259444Z"
     },
     {
       "slug": "bbwith-com",
@@ -3089,10 +3089,10 @@
       "evidence_note_en": "Specializes in Apple App Store regional pricing across 174 storefronts.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 963,
-      "last_probed_at": "2026-12-30T07:59:39.033976Z",
+      "latency_ms": 886,
+      "last_probed_at": "2026-12-31T07:48:02.974242Z",
       "sort_rank": 326,
-      "updated_at": "2026-12-30T07:59:39.033976Z"
+      "updated_at": "2026-12-31T07:48:02.974242Z"
     },
     {
       "slug": "codingplan-fyi",
@@ -3120,10 +3120,10 @@
       "evidence_note_en": "Laser-focused on AI coding subscription quotas and pricing.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1317,
-      "last_probed_at": "2026-12-30T07:59:40.38878Z",
+      "latency_ms": 3117,
+      "last_probed_at": "2026-12-31T07:48:06.340568Z",
       "sort_rank": 328,
-      "updated_at": "2026-12-30T07:59:40.38878Z"
+      "updated_at": "2026-12-31T07:48:06.340568Z"
     },
     {
       "slug": "g2g-com",
@@ -3150,10 +3150,10 @@
       "linked_shop_key": "cb:hub:g2g.com",
       "probe_status": "cf_protected",
       "http_status": 403,
-      "latency_ms": 2959,
-      "last_probed_at": "2026-12-30T07:59:41.620739Z",
+      "latency_ms": 2415,
+      "last_probed_at": "2026-12-31T07:48:04.680651Z",
       "sort_rank": 403,
-      "updated_at": "2026-12-30T07:59:41.620739Z"
+      "updated_at": "2026-12-31T07:48:04.680651Z"
     },
     {
       "slug": "eldorado-gg",
@@ -3180,10 +3180,10 @@
       "linked_shop_key": "cb:hub:eldorado.gg",
       "probe_status": "degraded",
       "http_status": 404,
-      "latency_ms": 308,
-      "last_probed_at": "2026-12-30T07:59:39.164526Z",
+      "latency_ms": 603,
+      "last_probed_at": "2026-12-31T07:48:03.302084Z",
       "sort_rank": 404,
-      "updated_at": "2026-12-30T07:59:39.164526Z"
+      "updated_at": "2026-12-31T07:48:03.302084Z"
     },
     {
       "slug": "funpay-com",
@@ -3210,10 +3210,10 @@
       "linked_shop_key": "cb:hub:funpay.com",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 402,
-      "last_probed_at": "2026-12-30T07:59:42.449721Z",
+      "latency_ms": 350,
+      "last_probed_at": "2026-12-31T07:48:03.44595Z",
       "sort_rank": 405,
-      "updated_at": "2026-12-30T07:59:42.449721Z"
+      "updated_at": "2026-12-31T07:48:03.44595Z"
     },
     {
       "slug": "kotas-com-br",
@@ -3240,10 +3240,10 @@
       "linked_shop_key": "cb:hub:kotas.com.br",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 2989,
-      "last_probed_at": "2026-12-30T07:59:42.166287Z",
+      "latency_ms": 1382,
+      "last_probed_at": "2026-12-31T07:48:04.416764Z",
       "sort_rank": 408,
-      "updated_at": "2026-12-30T07:59:42.166287Z"
+      "updated_at": "2026-12-31T07:48:04.416764Z"
     },
     {
       "slug": "coinsbee-com",
@@ -3270,10 +3270,10 @@
       "linked_shop_key": "cb:hub:coinsbee.com",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 891,
-      "last_probed_at": "2026-12-30T07:59:40.689122Z",
+      "latency_ms": 1199,
+      "last_probed_at": "2026-12-31T07:48:05.196034Z",
       "sort_rank": 409,
-      "updated_at": "2026-12-30T07:59:40.689122Z"
+      "updated_at": "2026-12-31T07:48:05.196034Z"
     },
     {
       "slug": "awesome-ai-relay-and-cards",
@@ -3300,12 +3300,12 @@
       "summary_en": "Community-audited GitHub meta-directory tracking neutral CN AI card-shop comparators and API relay benchmarks.",
       "evidence_note_zh": "对所有提交站点逐一核查是否夹带自营店铺、假探针或隐藏返佣，社区参考度高。",
       "evidence_note_en": "Manually audits submitted sites for undisclosed self-op shops, empty probes, and hidden affiliate redirects.",
-      "probe_status": "online",
-      "http_status": 200,
-      "latency_ms": 707,
-      "last_probed_at": "2026-12-30T07:59:40.083168Z",
+      "probe_status": "offline",
+      "http_status": 0,
+      "latency_ms": 10016,
+      "last_probed_at": "2026-12-31T07:48:13.387064Z",
       "sort_rank": 410,
-      "updated_at": "2026-12-30T07:59:40.083168Z"
+      "updated_at": "2026-12-31T07:48:13.387064Z"
     },
     {
       "slug": "ldxp-qizhang-org",
@@ -3331,10 +3331,10 @@
       "summary_en": "Static curated directory of wzyp/ldxp and Telegram AI card shops.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1473,
-      "last_probed_at": "2026-12-30T07:59:41.95415Z",
+      "latency_ms": 1420,
+      "last_probed_at": "2026-12-31T07:48:05.959603Z",
       "sort_rank": 412,
-      "updated_at": "2026-12-30T07:59:41.95415Z"
+      "updated_at": "2026-12-31T07:48:05.959603Z"
     },
     {
       "slug": "plati-market",
@@ -3362,10 +3362,10 @@
       "evidence_note_en": "Provides an official public search JSON API; integrated into AllAIPrice for live RU SBP/Mir rail price comparisons.",
       "probe_status": "offline",
       "http_status": 0,
-      "latency_ms": 9723,
-      "last_probed_at": "2026-12-30T07:59:49.813216Z",
+      "latency_ms": 10001,
+      "last_probed_at": "2026-12-31T07:48:13.470737Z",
       "sort_rank": 412,
-      "updated_at": "2026-12-30T07:59:49.813216Z"
+      "updated_at": "2026-12-31T07:48:13.470737Z"
     },
     {
       "slug": "ai-api-gongyi-nav",
@@ -3392,10 +3392,10 @@
       "summary_en": "Community-maintained open-source directory of free and welfare AI API relay stations.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 5393,
-      "last_probed_at": "2026-12-30T07:59:50.764514Z",
+      "latency_ms": 4309,
+      "last_probed_at": "2026-12-31T07:48:10.372911Z",
       "sort_rank": 413,
-      "updated_at": "2026-12-30T07:59:50.764514Z"
+      "updated_at": "2026-12-31T07:48:10.372911Z"
     },
     {
       "slug": "ggsel-net",
@@ -3423,10 +3423,10 @@
       "evidence_note_en": "Supports RU local SBP/Mir/USDT payment rails as a multi-vendor escrow marketplace.",
       "probe_status": "cf_protected",
       "http_status": 401,
-      "latency_ms": 762,
-      "last_probed_at": "2026-12-30T07:59:41.45256Z",
+      "latency_ms": 1248,
+      "last_probed_at": "2026-12-31T07:48:05.754567Z",
       "sort_rank": 414,
-      "updated_at": "2026-12-30T07:59:41.45256Z"
+      "updated_at": "2026-12-31T07:48:05.754567Z"
     },
     {
       "slug": "meow-llm-detector",
@@ -3451,12 +3451,12 @@
       "reported_scale": "GitHub ★1,566 · 开源大模型行为指纹验真",
       "summary_zh": "GitHub 高星开源大模型行为指纹检测工具，用于识别中转站模型掺假与降智。",
       "summary_en": "High-star open-source behavioral fingerprinting detector for identifying spoofed or downgraded LLM relays.",
-      "probe_status": "online",
-      "http_status": 200,
-      "latency_ms": 813,
-      "last_probed_at": "2026-12-30T07:59:42.269448Z",
+      "probe_status": "offline",
+      "http_status": 0,
+      "latency_ms": 10000,
+      "last_probed_at": "2026-12-31T07:48:14.768278Z",
       "sort_rank": 414,
-      "updated_at": "2026-12-30T07:59:42.269448Z"
+      "updated_at": "2026-12-31T07:48:14.768278Z"
     },
     {
       "slug": "gamsgo-com",
@@ -3484,10 +3484,10 @@
       "evidence_note_en": "Self-operated seat-sharing pool rather than a comparator; useful as a global shared-seat benchmark.",
       "probe_status": "offline",
       "http_status": 0,
-      "latency_ms": 4030,
-      "last_probed_at": "2026-12-30T07:59:45.652471Z",
+      "latency_ms": 7157,
+      "last_probed_at": "2026-12-31T07:48:12.489186Z",
       "sort_rank": 416,
-      "updated_at": "2026-12-30T07:59:45.652471Z"
+      "updated_at": "2026-12-31T07:48:12.489186Z"
     },
     {
       "slug": "bitrefill-com",
@@ -3515,10 +3515,10 @@
       "evidence_note_en": "Primary crypto rail benchmark for acquiring regional App Store and Google Play gift cards.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 1432,
-      "last_probed_at": "2026-12-30T07:59:43.090275Z",
+      "latency_ms": 2918,
+      "last_probed_at": "2026-12-31T07:48:08.330832Z",
       "sort_rank": 418,
-      "updated_at": "2026-12-30T07:59:43.090275Z"
+      "updated_at": "2026-12-31T07:48:08.330832Z"
     },
     {
       "slug": "allkeyshop-com",
@@ -3546,10 +3546,10 @@
       "evidence_note_en": "Affiliate-funded comparator whose fee-inclusive checkout comparison UX is a classic industry reference.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 2918,
-      "last_probed_at": "2026-12-30T07:59:46.927932Z",
+      "latency_ms": 2402,
+      "last_probed_at": "2026-12-31T07:48:09.384356Z",
       "sort_rank": 420,
-      "updated_at": "2026-12-30T07:59:46.927932Z"
+      "updated_at": "2026-12-31T07:48:09.384356Z"
     },
     {
       "slug": "lowermysubs-com",
@@ -3577,10 +3577,10 @@
       "evidence_note_en": "Focuses on regional official subscription savings with MCP support.",
       "probe_status": "online",
       "http_status": 200,
-      "latency_ms": 675,
-      "last_probed_at": "2026-12-30T07:59:42.846913Z",
+      "latency_ms": 2154,
+      "last_probed_at": "2026-12-31T07:48:08.252676Z",
       "sort_rank": 422,
-      "updated_at": "2026-12-30T07:59:42.846913Z"
+      "updated_at": "2026-12-31T07:48:08.252676Z"
     },
     {
       "slug": "radarai-cc",
@@ -3610,7 +3610,7 @@
       "http_status": 0,
       "latency_ms": 0,
       "sort_rank": 901,
-      "updated_at": "2026-12-30T07:59:22.399554Z"
+      "updated_at": "2026-12-31T07:47:36.109584Z"
     },
     {
       "slug": "pickai-cc",
@@ -3640,7 +3640,7 @@
       "http_status": 521,
       "latency_ms": 0,
       "sort_rank": 902,
-      "updated_at": "2026-12-30T07:59:22.399554Z"
+      "updated_at": "2026-12-31T07:47:36.109584Z"
     },
     {
       "slug": "aipricespy-com",
@@ -3670,7 +3670,7 @@
       "http_status": 402,
       "latency_ms": 0,
       "sort_rank": 903,
-      "updated_at": "2026-12-30T07:59:22.399554Z"
+      "updated_at": "2026-12-31T07:47:36.109584Z"
     },
     {
       "slug": "pricememo-legacy-clones",
@@ -3702,7 +3702,7 @@
       "http_status": 0,
       "latency_ms": 0,
       "sort_rank": 904,
-      "updated_at": "2026-12-30T07:59:22.399554Z"
+      "updated_at": "2026-12-31T07:47:36.109584Z"
     },
     {
       "slug": "aigood-chat-radar",
@@ -3732,7 +3732,7 @@
       "http_status": 410,
       "latency_ms": 0,
       "sort_rank": 905,
-      "updated_at": "2026-12-30T07:59:22.399554Z"
+      "updated_at": "2026-12-31T07:47:36.109584Z"
     },
     {
       "slug": "metshop-cn",
@@ -3761,7 +3761,7 @@
       "http_status": 701,
       "latency_ms": 0,
       "sort_rank": 906,
-      "updated_at": "2026-12-30T07:59:22.399554Z"
+      "updated_at": "2026-12-31T07:47:36.109584Z"
     },
     {
       "slug": "bewildcard-com",
@@ -3790,7 +3790,7 @@
       "http_status": 200,
       "latency_ms": 0,
       "sort_rank": 907,
-      "updated_at": "2026-12-30T07:59:22.399554Z"
+      "updated_at": "2026-12-31T07:47:36.109584Z"
     },
     {
       "slug": "recch-com",
@@ -3818,7 +3818,7 @@
       "http_status": 0,
       "latency_ms": 0,
       "sort_rank": 908,
-      "updated_at": "2026-12-30T07:59:22.399554Z"
+      "updated_at": "2026-12-31T07:47:36.109584Z"
     },
     {
       "slug": "17nas-ai-subs",
@@ -3846,7 +3846,7 @@
       "http_status": 410,
       "latency_ms": 0,
       "sort_rank": 909,
-      "updated_at": "2026-12-30T07:59:22.399554Z"
+      "updated_at": "2026-12-31T07:47:36.109584Z"
     }
   ]
 }

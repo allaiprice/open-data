@@ -1,38 +1,48 @@
 {
   "license": "CC-BY-4.0",
   "source": "https://allaiprice.com/en/welfare",
-  "synced_at": "2026-12-30T08:26:09.435Z",
-  "count": 32,
+  "synced_at": "2026-12-31T08:28:52.222Z",
+  "count": 28,
   "grants": [
-    {
-      "slug": "startup-google-cloud-ai",
-      "vendor": "Google Cloud for Startups (AI)",
-      "cycle": "startup",
-      "region": "overseas",
-      "value_cny": 2340000,
-      "gives": "最高 $350,000（首年 $250K + 次年 $100K，0 股权）· API 直连 Vertex AI / Gemini / Claude / TPU，未融资起步档 $2,000",
-      "url": "https://cloud.google.com/startup",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
     {
       "slug": "startup-cloudflare-workers",
       "vendor": "Cloudflare for Startups",
       "cycle": "startup",
       "region": "overseas",
-      "value_cny": 1670000,
-      "gives": "最高 $250,000 云/Workers AI/R2/边缘网络额度（0 股权）· API 直连 Workers AI，起步档 $5,000",
+      "value_cny": 2341500,
+      "gives": "最高 $350,000 云/Workers AI/R2/边缘网络额度（0 股权 · T1 $350K / T2 $100K / 自筹起步档已提至 $10,000）",
       "url": "https://www.cloudflare.com/forstartups/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "updated_at": "2026-12-31T07:47:14.116715Z"
+    },
+    {
+      "slug": "startup-google-cloud-ai",
+      "vendor": "Google Cloud for Startups (AI)",
+      "cycle": "startup",
+      "region": "overseas",
+      "value_cny": 2341500,
+      "gives": "最高 $350,000（首年 100% 抵扣至 $250K + 次年 20% 匹配至 $100K，0 股权）· API 直连 Vertex AI / Gemini / TPU，未融资起步档 $2,000（需 <24 月龄 + MVP）",
+      "url": "https://cloud.google.com/startup",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
       "slug": "startup-microsoft-founders",
-      "vendor": "Microsoft Founders Hub",
+      "vendor": "Microsoft for Startups (原 Founders Hub)",
       "cycle": "startup",
       "region": "overseas",
-      "value_cny": 1003000,
-      "gives": "最高 $150,000 Azure + Azure OpenAI 额度（0 股权）· 个人/独立开发者无需融资即可领 $1,000–$5,000 API 直连额度",
+      "value_cny": 1003500,
+      "gives": "2025-07 改制双轨：自助档起步 ~$200，需企业法人认证（EIN/营业执照）最高 $5,000（不再向未注册个人发 $1K–$5K）；投资机构推荐轨最高 $100K–$150K Azure / OpenAI 额度",
       "url": "https://www.microsoft.com/en-us/startups",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "updated_at": "2026-12-31T07:47:14.116715Z"
+    },
+    {
+      "slug": "startup-huawei-cloud-startup",
+      "vendor": "华为云初创扶持计划（中国站）",
+      "cycle": "startup",
+      "region": "domestic",
+      "value_cny": 1000000,
+      "gives": "中国站最高 ¥1,000,000 云资源与昇腾 ModelArts Studio 算力券（国际站最高 $150,000，0 股权，需企业认证）",
+      "url": "https://startup.huaweicloud.com/",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
       "slug": "startup-aliyun-star",
@@ -40,9 +50,9 @@
       "cycle": "startup",
       "region": "domestic",
       "value_cny": 1000000,
-      "gives": "¥3,500–¥1,000,000 阿里云与百炼大模型 API 直连抵扣券（0 股权）· 个人/初创企业均可申领",
+      "gives": "¥3,500–¥1,000,000 阿里云与百炼大模型 API 抵扣券（0 股权 · 严格限已完成企业实名认证的未上市企业新用户，个人不可申请）",
       "url": "https://startup.aliyun.com/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
       "slug": "startup-ovhcloud-startup",
@@ -50,9 +60,9 @@
       "cycle": "startup",
       "region": "overseas",
       "value_cny": 720000,
-      "gives": "最高 €100,000 欧洲云主机与 GPU 推理算力额度（0 股权）· 含一对一架构顾问",
+      "gives": "最高 €100,000 欧洲云主机与 GPU 推理算力额度（Start 档 €10,000，12 个月有效，0 股权）· 含 1 对 1 架构顾问",
       "url": "https://startup.ovhcloud.com/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
       "slug": "startup-aws-activate",
@@ -60,9 +70,9 @@
       "cycle": "startup",
       "region": "overseas",
       "value_cny": 669000,
-      "gives": "最高 $100,000 AWS 与 Amazon Bedrock (Claude / Nova) 算力券（0 股权）· 自筹项目可领 $1,000 起步",
+      "gives": "最高 $100,000 AWS 与 Amazon Bedrock (Claude / Nova) 算力券（0 股权 · 自筹 Founders 档 $1,000 起步）",
       "url": "https://aws.amazon.com/startups/credits",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
       "slug": "startup-anthropic-startups",
@@ -70,9 +80,9 @@
       "cycle": "startup",
       "region": "overseas",
       "value_cny": 669000,
-      "gives": "最高 $100,000 Claude API 直连额度（合作 VC/加速器通常批 $25,000 起，0 股权）+ 高速率 RPM",
+      "gives": "最高 $100,000 Claude API 直连额度（合作 VC/加速器推荐轨，0 股权）+ 高速率 RPM",
       "url": "https://www.anthropic.com/startups",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
       "slug": "startup-digitalocean-hatch",
@@ -80,19 +90,9 @@
       "cycle": "startup",
       "region": "overseas",
       "value_cny": 669000,
-      "gives": "最高 $100,000 云资源与 GPU Droplets 额度（12 个月有效，0 股权）",
+      "gives": "最高 $100,000 云主机/K8s/数据库额度（12 个月有效，0 股权 · 注意：标准额度不含 GPU Droplets，GPU 另享折扣）",
       "url": "https://www.digitalocean.com/hatch",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
-      "slug": "startup-huawei-cloud-startup",
-      "vendor": "华为云初创扶持计划",
-      "cycle": "startup",
-      "region": "domestic",
-      "value_cny": 500000,
-      "gives": "最高 ¥500,000 云资源与昇腾 ModelArts Studio API 直连算力券（0 股权）",
-      "url": "https://www.huaweicloud.com/intl/zh-cn/startup/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
       "slug": "startup-tencent-cloud-startup",
@@ -100,9 +100,9 @@
       "cycle": "startup",
       "region": "domestic",
       "value_cny": 500000,
-      "gives": "最高 ¥500,000 腾讯云算力与混元/LKEAP API 直连代金券（0 股权）",
+      "gives": "最高 ¥500,000 腾讯云算力与混元/LKEAP API 抵扣券（0 股权，限企业实名认证团队按赛道评审）",
       "url": "https://cloud.tencent.com/act/pro/startup",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
       "slug": "startup-modal-startups",
@@ -110,39 +110,29 @@
       "cycle": "startup",
       "region": "overseas",
       "value_cny": 334500,
-      "gives": "最高 $50,000 Serverless GPU（H100 / B200 按秒计费）算力额度（0 股权）· API 直连推理部署",
+      "gives": "最高 $50,000 Serverless GPU（H100 / B200 按秒计费）算力额度（需合作 VC 或 >$1M 机构融资，0 股权）",
       "url": "https://modal.com/startups",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
-      "slug": "startup-volcengine-startup",
-      "vendor": "火山引擎 AI 创业扶持",
+      "slug": "startup-together-startups",
+      "vendor": "Together AI Startup Accelerator",
       "cycle": "startup",
-      "region": "domestic",
-      "value_cny": 300000,
-      "gives": "最高 ¥300,000 火山方舟豆包大模型 Token API 直连与 GPU 算力券（0 股权）",
-      "url": "https://www.volcengine.com/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "region": "overseas",
+      "value_cny": 334500,
+      "gives": "最高 $50,000 开源模型 Serverless API 与微调算力额度（$15K/$30K/$50K 按融资分档，不含包机集群，0 股权）",
+      "url": "https://www.together.ai/startup-accelerator",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
-      "slug": "startup-baidu-qianfan-startup",
-      "vendor": "百度智能云千帆初创扶持",
+      "slug": "startup-vercel-startups",
+      "vendor": "Vercel for Startups",
       "cycle": "startup",
-      "region": "domestic",
-      "value_cny": 300000,
-      "gives": "最高 ¥300,000 千帆大模型平台 API 直连与算力抵扣券（0 股权）",
-      "url": "https://cloud.baidu.com/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
-      "slug": "startup-jdcloud-startup",
-      "vendor": "京东云初创星火计划",
-      "cycle": "startup",
-      "region": "domestic",
-      "value_cny": 200000,
-      "gives": "最高 ¥200,000 云主机与大模型推理 API 直连抵扣券（0 股权）",
-      "url": "https://www.jdcloud.com/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "region": "overseas",
+      "value_cny": 200700,
+      "gives": "最高 $30,000 托管 + AI Gateway / Enterprise 弹性额度（A 轮及以前通过合作 VC/加速器申请）",
+      "url": "https://vercel.com/startups",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
       "slug": "startup-openai-startups",
@@ -150,179 +140,149 @@
       "cycle": "startup",
       "region": "overseas",
       "value_cny": 167250,
-      "gives": "$2,500–$25,000 OpenAI API 直连额度 + Tier 升级（需合作 VC 或加速器推荐，0 股权）",
-      "url": "https://openai.com/startups/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
-      "slug": "startup-together-startups",
-      "vendor": "Together AI Startup Credits",
-      "cycle": "startup",
-      "region": "overseas",
-      "value_cny": 167250,
-      "gives": "$5,000–$25,000 开源模型 Serverless API 直连与微调算力额度（0 股权）",
-      "url": "https://www.together.ai/startups",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
-      "slug": "startup-vercel-startups",
-      "vendor": "Vercel for Startups",
-      "cycle": "startup",
-      "region": "overseas",
-      "value_cny": 133800,
-      "gives": "最高 $20,000 托管 + AI Gateway / Fluid Compute 额度（通过合作加速器申请）",
-      "url": "https://vercel.com/startups",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
-      "slug": "startup-zhipu-z-plan",
-      "vendor": "智谱 AI「Z 计划」孵化",
-      "cycle": "startup",
-      "region": "domestic",
-      "value_cny": 100000,
-      "gives": "最高 ¥100,000 GLM 全系列模型 API 直连额度 + 创业加速对接",
-      "url": "https://open.bigmodel.cn/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
-      "slug": "startup-cohere-startups",
-      "vendor": "Cohere Startup Program",
-      "cycle": "startup",
-      "region": "overseas",
-      "value_cny": 66900,
-      "gives": "最高 $10,000 Command / Embed / Rerank API 直连额度（0 股权）",
-      "url": "https://cohere.com/startups",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
-      "slug": "startup-fireworks-startups",
-      "vendor": "Fireworks AI Startup Credits",
-      "cycle": "startup",
-      "region": "overseas",
-      "value_cny": 66900,
-      "gives": "最高 $10,000 Serverless 推理与 LoRA 部署 API 直连额度",
-      "url": "https://fireworks.ai/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
-      "slug": "startup-groq-startups",
-      "vendor": "Groq for Startups",
-      "cycle": "startup",
-      "region": "overseas",
-      "value_cny": 66900,
-      "gives": "最高 $10,000 LPU 超低延迟推理 API 直连额度 + 专属并发通道",
-      "url": "https://groq.com/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
-      "slug": "startup-mistral-startups",
-      "vendor": "Mistral AI Startup Program",
-      "cycle": "startup",
-      "region": "overseas",
-      "value_cny": 66900,
-      "gives": "最高 $10,000 Mistral / Codestral API 直连额度 + 欧盟合规部署辅导",
-      "url": "https://mistral.ai/startups/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
-      "slug": "startup-nvidia-inception",
-      "vendor": "NVIDIA Inception Program",
-      "cycle": "startup",
-      "region": "overseas",
-      "value_cny": 66900,
-      "gives": "免费加入（无融资门槛，0 股权）· 含云厂商合作 GPU 抵扣券、NIM API 直连与硬件折扣",
-      "url": "https://www.nvidia.com/en-us/startups/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
-      "slug": "startup-minimax-startup",
-      "vendor": "MiniMax 创业扶持计划",
-      "cycle": "startup",
-      "region": "domestic",
-      "value_cny": 50000,
-      "gives": "最高 ¥50,000 文本 / 语音 / 海螺视频多模态 API 直连定向额度",
-      "url": "https://platform.minimaxi.com/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
-      "slug": "startup-infini-startup",
-      "vendor": "无问芯穹 AI 创业算力券",
-      "cycle": "startup",
-      "region": "domestic",
-      "value_cny": 50000,
-      "gives": "异构 GPU 集群与 MaaS API 直连创业抵扣额度",
-      "url": "https://cloud.infini-ai.com/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
-      "slug": "startup-siliconflow-startup",
-      "vendor": "硅基流动初创算力扶持",
-      "cycle": "startup",
-      "region": "domestic",
-      "value_cny": 50000,
-      "gives": "开源大模型高速 API 直连算力券 + 高并发 RPM 企业白名单",
-      "url": "https://cloud.siliconflow.cn/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "gives": "$2,500–$25,000 OpenAI API 直连额度 + Tier 升级（仅限合作 VC/加速器推荐码申领，无公开自助入口）",
+      "url": "https://openai.com/api/",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
       "slug": "startup-mongodb-startups",
       "vendor": "MongoDB for Startups",
       "cycle": "startup",
       "region": "overseas",
-      "value_cny": 33450,
-      "gives": "$500–$5,000 Atlas Vector Search 数据库额度 + 一对一技术辅导",
+      "value_cny": 100350,
+      "gives": "$500–$15,000 Atlas Vector Search 数据库额度 + Voyage AI Token（成立 ≤7 年、B 轮及以前）",
       "url": "https://www.mongodb.com/solutions/startups",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
-      "slug": "startup-supabase-startups",
-      "vendor": "Supabase Startup Credits",
-      "cycle": "startup",
-      "region": "overseas",
-      "value_cny": 33450,
-      "gives": "$300–$5,000 Postgres + pgvector + Auth 托管额度（合作加速器专享）",
-      "url": "https://supabase.com/partners/integrations",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
-    },
-    {
-      "slug": "startup-stepfun-startup",
-      "vendor": "阶跃星辰开发者激励",
-      "cycle": "startup",
-      "region": "domestic",
-      "value_cny": 30000,
-      "gives": "多模态 Step 系列 API 直连初创启动包与技术支持",
-      "url": "https://platform.stepfun.com/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
       "slug": "startup-elevenlabs-grants",
       "vendor": "ElevenLabs Grants",
       "cycle": "startup",
       "region": "overseas",
-      "value_cny": 27000,
-      "gives": "最高 12 个月 Scale 级 AI 语音 API 直连额度（约 $4,090 / 33M 字符，0 股权）",
+      "value_cny": 27400,
+      "gives": "12 个月 Scale 级 AI 语音 API 额度（33M 字符 ≈ $4,090，限 <25 人初创团队，0 股权）",
       "url": "https://elevenlabs.io/grants",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
-      "slug": "startup-modelscope-dev",
-      "vendor": "魔搭社区 ModelScope 开发者扶持",
+      "slug": "startup-supabase-startups",
+      "vendor": "Supabase Startup Perks",
       "cycle": "startup",
-      "region": "domestic",
-      "value_cny": 10000,
-      "gives": "开源模型免费每日 API 直连调用（2,000 次/日）+ 免费 GPU Notebook 算力",
-      "url": "https://modelscope.cn/",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "region": "overseas",
+      "value_cny": 2007,
+      "gives": "已关闭独立直申；通过 Mercury / AWS Activate 等合作生态可领 $300（12 个月 Postgres + pgvector 抵扣）",
+      "url": "https://supabase.com/pricing",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     },
     {
       "slug": "startup-github-edu-pack",
-      "vendor": "GitHub Student Developer Pack",
+      "vendor": "GitHub Student Developer Pack (高校学生包)",
       "cycle": "startup",
       "region": "overseas",
-      "value_cny": 6690,
-      "gives": "高校学生认证即领：Copilot Pro 免费 + Azure $100 + DigitalOcean $200 + JetBrains 全家桶（0 股权）",
+      "value_cny": 1500,
+      "gives": "高校学生认证即领：GitHub Copilot Student（自动模型）+ Azure $100 + JetBrains 全家桶（注：DigitalOcean $200 已退出）",
       "url": "https://education.github.com/pack",
-      "updated_at": "2026-12-30T07:59:06.381743Z"
+      "updated_at": "2026-12-31T07:47:14.116715Z"
+    },
+    {
+      "slug": "startup-cohere-startups",
+      "vendor": "Cohere Startup Program",
+      "cycle": "startup",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "公开初创权益为 12 个月专属模型 API 75 折（25% off，B 轮及以前）；高额抵扣券仅限合作 VC 渠道",
+      "url": "https://cohere.com/startups",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
+    },
+    {
+      "slug": "startup-fireworks-startups",
+      "vendor": "Fireworks AI Startup Credits",
+      "cycle": "startup",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "合作孵化器/商务定制 Serverless 推理算力抵扣（无固定公开 $10K 档位，公开自助入口间歇暂停）",
+      "url": "https://fireworks.ai/",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
+    },
+    {
+      "slug": "startup-minimax-startup",
+      "vendor": "MiniMax 开发者与创业扶持",
+      "cycle": "startup",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "黑客松/Agent 挑战赛与企业商务定制多模态 API 定向额度（无公开固定额度）",
+      "url": "https://platform.minimaxi.com/",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
+    },
+    {
+      "slug": "startup-nvidia-inception",
+      "vendor": "NVIDIA Inception Program",
+      "cycle": "startup",
+      "region": "overseas",
+      "value_cny": 0,
+      "gives": "免费加入（需已注册法人企业，无固定现金券）· 解锁合作云厂商 GPU 券、硬件折扣与 DLI 培训",
+      "url": "https://www.nvidia.com/en-us/startups/",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
+    },
+    {
+      "slug": "startup-infini-startup",
+      "vendor": "无问芯穹 AI 创业算力对接",
+      "cycle": "startup",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "异构 GPU 集群与 MaaS API 商务定制创业抵扣（按项目评审，无固定公开上限）",
+      "url": "https://cloud.infini-ai.com/",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
+    },
+    {
+      "slug": "startup-zhipu-z-plan",
+      "vendor": "智谱 AI「Z 计划」孵化",
+      "cycle": "startup",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "生态投资加速与项目制 GLM 全系列 API 算力券赞助（无公开固定额度上限）",
+      "url": "https://open.bigmodel.cn/",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
+    },
+    {
+      "slug": "startup-volcengine-startup",
+      "vendor": "火山引擎 AI 创业扶持",
+      "cycle": "startup",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "区域园区（如 V-START / 合火人）与 NVIDIA Inception 合作项目制算力扶持（按项目评审，无全国固定额度）",
+      "url": "https://www.volcengine.com/",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
+    },
+    {
+      "slug": "startup-baidu-qianfan-startup",
+      "vendor": "百度智能云千帆 / OPC 园区扶持",
+      "cycle": "startup",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "城市 OPC 产业园联建算力券与秒哒筑梦计划（按地区与项目评审发放）",
+      "url": "https://cloud.baidu.com/",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
+    },
+    {
+      "slug": "startup-siliconflow-startup",
+      "vendor": "硅基流动初创与市政算力券对接",
+      "cycle": "startup",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "支持对接地方算力券与企业高并发 RPM 白名单（个人新户实名即领 ¥16 抵扣券）",
+      "url": "https://cloud.siliconflow.cn/",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
+    },
+    {
+      "slug": "startup-stepfun-startup",
+      "vendor": "阶跃星辰 Builder 开发者激励",
+      "cycle": "startup",
+      "region": "domestic",
+      "value_cny": 0,
+      "gives": "官方 Builder Program 提供按需审批的 Step 多模态 API 启动额度与技术支持",
+      "url": "https://platform.stepfun.com/",
+      "updated_at": "2026-12-31T07:47:14.116715Z"
     }
   ]
 }
