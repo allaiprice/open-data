@@ -1,7 +1,7 @@
 {
   "license": "CC-BY-4.0",
   "source": "https://allaiprice.com/en/models",
-  "synced_at": "2026-12-31T08:28:52.222Z",
+  "synced_at": "2027-01-01T08:50:07.385Z",
   "count": 250,
   "models": [
     {
@@ -77,15 +77,8 @@
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "provider": "deepseek",
-      "input_usd_per_1m": 0.3,
-      "output_usd_per_1m": 1.2,
-      "release_date": "2026-12-14"
-    },
-    {
-      "id": "deepseek/deepseek-chat",
-      "provider": "deepseek",
-      "input_usd_per_1m": 0.2574,
-      "output_usd_per_1m": 1.0287,
+      "input_usd_per_1m": 0.15,
+      "output_usd_per_1m": 0.6,
       "release_date": "2026-12-14"
     },
     {
@@ -168,8 +161,8 @@
     {
       "id": "qwen/qwen4-35b-a3b",
       "provider": "alibaba",
-      "input_usd_per_1m": 0.06,
-      "output_usd_per_1m": 0.36,
+      "input_usd_per_1m": 0.02,
+      "output_usd_per_1m": 0.15,
       "release_date": "2026-12-04"
     },
     {
@@ -285,6 +278,13 @@
       "release_date": "2026-11-12"
     },
     {
+      "id": "baidu/ernie-light-dt-1.0-intl",
+      "provider": "baidu",
+      "input_usd_per_1m": 1.13,
+      "output_usd_per_1m": 3.94,
+      "release_date": "2026-11-11"
+    },
+    {
       "id": "baidu/ernie-5.5-flash-preview",
       "provider": "baidu",
       "input_usd_per_1m": 0.28,
@@ -299,17 +299,17 @@
       "release_date": "2026-11-10"
     },
     {
-      "id": "baidu/ernie-light-dt-1.0-intl",
-      "provider": "baidu",
-      "input_usd_per_1m": 1.13,
-      "output_usd_per_1m": 3.94,
-      "release_date": "2026-11-10"
-    },
-    {
       "id": "claude-fable-5-2",
       "provider": "anthropic",
       "input_usd_per_1m": 8,
       "output_usd_per_1m": 40,
+      "release_date": "2026-11-09"
+    },
+    {
+      "id": "meta/muse-ember-1.0",
+      "provider": "meta",
+      "input_usd_per_1m": 0.1,
+      "output_usd_per_1m": 0.5,
       "release_date": "2026-11-09"
     },
     {
@@ -355,17 +355,17 @@
       "release_date": "2026-10-23"
     },
     {
-      "id": "moonshotai/kimi-k3.1-pro-highspeed",
-      "provider": "moonshot",
-      "input_usd_per_1m": 4,
-      "output_usd_per_1m": 20,
-      "release_date": "2026-10-23"
-    },
-    {
       "id": "moonshotai/kimi-k3.1-pro",
       "provider": "moonshot",
       "input_usd_per_1m": 0.3,
       "output_usd_per_1m": 8,
+      "release_date": "2026-10-23"
+    },
+    {
+      "id": "moonshot/kimi-k3.1-pro-highspeed",
+      "provider": "moonshot",
+      "input_usd_per_1m": 4,
+      "output_usd_per_1m": 20,
       "release_date": "2026-10-23"
     },
     {
@@ -423,6 +423,13 @@
       "input_usd_per_1m": 4,
       "output_usd_per_1m": 20,
       "release_date": "2026-10-13"
+    },
+    {
+      "id": "meta/muse-wonder-1.0",
+      "provider": "meta",
+      "input_usd_per_1m": 4,
+      "output_usd_per_1m": 20,
+      "release_date": "2026-10-12"
     },
     {
       "id": "meta/muse-wonder",
@@ -551,6 +558,13 @@
       "release_date": "2026-09-22"
     },
     {
+      "id": "xai/grok-4.7",
+      "provider": "xai",
+      "input_usd_per_1m": 2,
+      "output_usd_per_1m": 6,
+      "release_date": "2026-09-21"
+    },
+    {
       "id": "zhipuai/glm-5.3-flashx",
       "provider": "zhipu",
       "input_usd_per_1m": 0.29879,
@@ -565,24 +579,10 @@
       "release_date": "2026-09-17"
     },
     {
-      "id": "stepfun/step-5-preview",
-      "provider": "stepfun",
-      "input_usd_per_1m": 1.04613,
-      "output_usd_per_1m": 2.98895,
-      "release_date": "2026-09-16"
-    },
-    {
-      "id": "stepfun-ai/step-5-preview",
-      "provider": "nvidia",
-      "input_usd_per_1m": 0,
-      "output_usd_per_1m": 0,
-      "release_date": "2026-09-16"
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash",
       "provider": "deepseek",
-      "input_usd_per_1m": 0.05,
-      "output_usd_per_1m": 0.24,
+      "input_usd_per_1m": 0.13,
+      "output_usd_per_1m": 0.59,
       "release_date": "2026-09-10"
     },
     {
@@ -633,13 +633,6 @@
       "input_usd_per_1m": 10,
       "output_usd_per_1m": 50,
       "release_date": "2026-09-04"
-    },
-    {
-      "id": "google/gemini-flash-latest",
-      "provider": "google",
-      "input_usd_per_1m": 1.5,
-      "output_usd_per_1m": 7.5,
-      "release_date": "2026-09-02"
     },
     {
       "id": "google/gemini-3.8-flash",
@@ -733,6 +726,13 @@
       "release_date": "2026-08-13"
     },
     {
+      "id": "xai/grok-4.6",
+      "provider": "xai",
+      "input_usd_per_1m": 2,
+      "output_usd_per_1m": 6,
+      "release_date": "2026-08-12"
+    },
+    {
       "id": "qwen/qwen3.8-2.4t-a95b",
       "provider": "alibaba",
       "input_usd_per_1m": 2,
@@ -775,6 +775,13 @@
       "release_date": "2026-08-07"
     },
     {
+      "id": "meta/muse-spark-1.2-contributor",
+      "provider": "meta",
+      "input_usd_per_1m": 0.1,
+      "output_usd_per_1m": 0.2,
+      "release_date": "2026-08-05"
+    },
+    {
       "id": "meta/muse-spark-1.2",
       "provider": "meta",
       "input_usd_per_1m": 1.25,
@@ -801,13 +808,6 @@
       "input_usd_per_1m": 5,
       "output_usd_per_1m": 25,
       "release_date": "2026-07-24"
-    },
-    {
-      "id": "google/gemini-flash-lite-latest",
-      "provider": "google",
-      "input_usd_per_1m": 0.3,
-      "output_usd_per_1m": 2.5,
-      "release_date": "2026-07-21"
     },
     {
       "id": "google/gemini-3.6-flash",
@@ -901,6 +901,13 @@
       "release_date": "2026-07-09"
     },
     {
+      "id": "xai/grok-4.5",
+      "provider": "xai",
+      "input_usd_per_1m": 2,
+      "output_usd_per_1m": 6,
+      "release_date": "2026-07-08"
+    },
+    {
       "id": "poolside/laguna-xs-2.1",
       "provider": "nvidia",
       "input_usd_per_1m": 0,
@@ -927,13 +934,6 @@
       "input_usd_per_1m": 1.19516,
       "output_usd_per_1m": 4.18306,
       "release_date": "2026-06-16"
-    },
-    {
-      "id": "moonshotai/kimi-k2.7-code-highspeed",
-      "provider": "moonshot",
-      "input_usd_per_1m": 1.9,
-      "output_usd_per_1m": 8,
-      "release_date": "2026-06-12"
     },
     {
       "id": "moonshotai/kimi-k2.7-code",
@@ -1080,10 +1080,17 @@
       "provider": "openai",
       "input_usd_per_1m": 5,
       "output_usd_per_1m": 30,
-      "release_date": "2026-05-05"
+      "release_date": "2026-05-03"
     },
     {
       "id": "mistral/mistral-medium-latest",
+      "provider": "mistral",
+      "input_usd_per_1m": 1.5,
+      "output_usd_per_1m": 7.5,
+      "release_date": "2026-04-28"
+    },
+    {
+      "id": "mistral/mistral-medium-3.5",
       "provider": "mistral",
       "input_usd_per_1m": 1.5,
       "output_usd_per_1m": 7.5,
@@ -1176,9 +1183,16 @@
     {
       "id": "qwen/qwen3.6-27b",
       "provider": "alibaba",
-      "input_usd_per_1m": 0.45,
+      "input_usd_per_1m": 0.32,
       "output_usd_per_1m": 3.2,
       "release_date": "2026-04-22"
+    },
+    {
+      "id": "openai/gpt-image-2",
+      "provider": "openai",
+      "input_usd_per_1m": 5,
+      "output_usd_per_1m": 0,
+      "release_date": "2026-04-21"
     },
     {
       "id": "openai/gpt-5.4-image-2",
@@ -1189,13 +1203,6 @@
     },
     {
       "id": "gpt-image-2-2026-04-21",
-      "provider": "openai",
-      "input_usd_per_1m": 5,
-      "output_usd_per_1m": 0,
-      "release_date": "2026-04-21"
-    },
-    {
-      "id": "gpt-image-2",
       "provider": "openai",
       "input_usd_per_1m": 5,
       "output_usd_per_1m": 0,
@@ -1223,6 +1230,13 @@
       "release_date": "2026-04-20"
     },
     {
+      "id": "xai/grok-4.3",
+      "provider": "xai",
+      "input_usd_per_1m": 1.25,
+      "output_usd_per_1m": 2.5,
+      "release_date": "2026-04-17"
+    },
+    {
       "id": "qwen/qwen3.6-35b-a3b",
       "provider": "alibaba",
       "input_usd_per_1m": 0.12,
@@ -1241,6 +1255,13 @@
       "provider": "anthropic",
       "input_usd_per_1m": 5,
       "output_usd_per_1m": 25,
+      "release_date": "2026-04-16"
+    },
+    {
+      "id": "xai/grok-build-0.1",
+      "provider": "xai",
+      "input_usd_per_1m": 1,
+      "output_usd_per_1m": 2,
       "release_date": "2026-04-16"
     },
     {
@@ -1295,8 +1316,8 @@
     {
       "id": "google/gemma-4-31b-it",
       "provider": "google",
-      "input_usd_per_1m": 0.076,
-      "output_usd_per_1m": 0.127,
+      "input_usd_per_1m": 0.079,
+      "output_usd_per_1m": 0.132,
       "release_date": "2026-04-02"
     },
     {
@@ -1309,8 +1330,8 @@
     {
       "id": "google/gemma-4-26b-a4b-it",
       "provider": "google",
-      "input_usd_per_1m": 0.0455,
-      "output_usd_per_1m": 0.221,
+      "input_usd_per_1m": 0.032878,
+      "output_usd_per_1m": 0.120553,
       "release_date": "2026-04-02"
     },
     {
@@ -1325,13 +1346,6 @@
       "provider": "zhipu",
       "input_usd_per_1m": 0.74698,
       "output_usd_per_1m": 3.28669,
-      "release_date": "2026-04-02"
-    },
-    {
-      "id": "stepfun/step-3.5-flash-2603",
-      "provider": "stepfun",
-      "input_usd_per_1m": 0.10461,
-      "output_usd_per_1m": 0.31384,
       "release_date": "2026-04-02"
     },
     {
@@ -1433,6 +1447,20 @@
       "release_date": "2026-03-16"
     },
     {
+      "id": "mistral/mistral-small",
+      "provider": "mistral",
+      "input_usd_per_1m": 0.1,
+      "output_usd_per_1m": 0.3,
+      "release_date": "2026-03-16"
+    },
+    {
+      "id": "xai/grok-4.20-multi-agent",
+      "provider": "xai",
+      "input_usd_per_1m": 1.25,
+      "output_usd_per_1m": 2.5,
+      "release_date": "2026-03-13"
+    },
+    {
       "id": "nvidia/nemotron-3-super-120b-a12b",
       "provider": "nvidia",
       "input_usd_per_1m": 0.075,
@@ -1440,7 +1468,35 @@
       "release_date": "2026-03-11"
     },
     {
+      "id": "xai/grok-4.20-reasoning",
+      "provider": "xai",
+      "input_usd_per_1m": 1.25,
+      "output_usd_per_1m": 2.5,
+      "release_date": "2026-03-09"
+    },
+    {
+      "id": "xai/grok-4.20-non-reasoning",
+      "provider": "xai",
+      "input_usd_per_1m": 1.25,
+      "output_usd_per_1m": 2.5,
+      "release_date": "2026-03-09"
+    },
+    {
       "id": "xai/grok-4.20-multi-agent-0309",
+      "provider": "xai",
+      "input_usd_per_1m": 1.25,
+      "output_usd_per_1m": 2.5,
+      "release_date": "2026-03-09"
+    },
+    {
+      "id": "xai/grok-4.20-0309-reasoning",
+      "provider": "xai",
+      "input_usd_per_1m": 1.25,
+      "output_usd_per_1m": 2.5,
+      "release_date": "2026-03-09"
+    },
+    {
+      "id": "xai/grok-4.20-0309-non-reasoning",
       "provider": "xai",
       "input_usd_per_1m": 1.25,
       "output_usd_per_1m": 2.5,
@@ -1512,8 +1568,8 @@
     {
       "id": "qwen/qwen3.5-27b",
       "provider": "alibaba",
-      "input_usd_per_1m": 0.26,
-      "output_usd_per_1m": 2.6,
+      "input_usd_per_1m": 0.195,
+      "output_usd_per_1m": 1.56,
       "release_date": "2026-02-23"
     },
     {
@@ -1521,6 +1577,13 @@
       "provider": "alibaba",
       "input_usd_per_1m": 0.26,
       "output_usd_per_1m": 2.08,
+      "release_date": "2026-02-23"
+    },
+    {
+      "id": "alibaba/qwen3.5-flash",
+      "provider": "alibaba",
+      "input_usd_per_1m": 0.1,
+      "output_usd_per_1m": 0.4,
       "release_date": "2026-02-23"
     },
     {
@@ -1591,6 +1654,13 @@
       "provider": "alibaba",
       "input_usd_per_1m": 0.26,
       "output_usd_per_1m": 1.56,
+      "release_date": "2026-02-16"
+    },
+    {
+      "id": "alibaba/qwen3.5-plus",
+      "provider": "alibaba",
+      "input_usd_per_1m": 0.4,
+      "output_usd_per_1m": 2.4,
       "release_date": "2026-02-16"
     },
     {
@@ -1671,13 +1741,6 @@
       "release_date": "2026-01-30"
     },
     {
-      "id": "stepfun/step-3.5-flash",
-      "provider": "stepfun",
-      "input_usd_per_1m": 0.10461,
-      "output_usd_per_1m": 0.31384,
-      "release_date": "2026-01-29"
-    },
-    {
       "id": "xai/grok-imagine-video",
       "provider": "xai",
       "input_usd_per_1m": 0,
@@ -1690,69 +1753,6 @@
       "input_usd_per_1m": 0,
       "output_usd_per_1m": 0,
       "release_date": "2026-01-28"
-    },
-    {
-      "id": "moonshotai/kimi-k2.5",
-      "provider": "moonshot",
-      "input_usd_per_1m": 0.6,
-      "output_usd_per_1m": 3,
-      "release_date": "2026-01-27"
-    },
-    {
-      "id": "zhipuai/glm-4.7-flashx",
-      "provider": "zhipu",
-      "input_usd_per_1m": 0.0747,
-      "output_usd_per_1m": 0.44819,
-      "release_date": "2026-01-19"
-    },
-    {
-      "id": "zhipuai/glm-4.7-flash",
-      "provider": "zhipu",
-      "input_usd_per_1m": 0,
-      "output_usd_per_1m": 0,
-      "release_date": "2026-01-19"
-    },
-    {
-      "id": "black-forest-labs/flux_2-klein-4b",
-      "provider": "nvidia",
-      "input_usd_per_1m": 0,
-      "output_usd_per_1m": 0,
-      "release_date": "2026-01-15"
-    },
-    {
-      "id": "alibaba/qwen-flash-character",
-      "provider": "alibaba",
-      "input_usd_per_1m": 0.05,
-      "output_usd_per_1m": 0.4,
-      "release_date": "2026-01-13"
-    },
-    {
-      "id": "minimax/MiniMax-M2.1",
-      "provider": "minimax",
-      "input_usd_per_1m": 0.3,
-      "output_usd_per_1m": 1.2,
-      "release_date": "2025-12-23"
-    },
-    {
-      "id": "zhipuai/glm-4.7",
-      "provider": "zhipu",
-      "input_usd_per_1m": 0.44819,
-      "output_usd_per_1m": 2.09153,
-      "release_date": "2025-12-22"
-    },
-    {
-      "id": "google/gemini-3-flash-preview",
-      "provider": "google",
-      "input_usd_per_1m": 0.5,
-      "output_usd_per_1m": 3,
-      "release_date": "2025-12-17"
-    },
-    {
-      "id": "gpt-image-1.5-2025-12-16",
-      "provider": "openai",
-      "input_usd_per_1m": 5,
-      "output_usd_per_1m": 10,
-      "release_date": "2025-12-16"
     }
   ]
 }

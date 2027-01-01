@@ -1,8 +1,8 @@
 {
   "license": "CC-BY-4.0",
   "source": "https://allaiprice.com/en/welfare",
-  "synced_at": "2026-12-31T08:28:52.222Z",
-  "count": 126,
+  "synced_at": "2027-01-01T08:50:07.385Z",
+  "count": 120,
   "quotas": [
     {
       "slug": "openai-researcher-access-program",
@@ -185,22 +185,22 @@
       "updated_at": "2026-12-24T22:42:17.592444Z"
     },
     {
-      "slug": "exa-api-monthly",
-      "vendor": "Exa",
-      "cycle": "month",
-      "region": "overseas",
-      "value_cny": 66.78,
-      "gives": "首个团队每月 1 日自动重置 10 美元搜索和网页提取额度，最多约 2500 次 Lite 搜索，不结转",
-      "url": "https://dashboard.exa.ai/",
-      "updated_at": "2026-12-24T22:42:17.592444Z"
-    },
-    {
       "slug": "exa-onboarding-new",
       "vendor": "Exa",
       "cycle": "new",
       "region": "overseas",
       "value_cny": 66.78,
       "gives": "首个团队在控制台完成新手引导送一次性 10 美元搜索和网页提取额度，不过期",
+      "url": "https://dashboard.exa.ai/",
+      "updated_at": "2026-12-24T22:42:17.592444Z"
+    },
+    {
+      "slug": "exa-api-monthly",
+      "vendor": "Exa",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 66.78,
+      "gives": "首个团队每月 1 日自动重置 10 美元搜索和网页提取额度，最多约 2500 次 Lite 搜索，不结转",
       "url": "https://dashboard.exa.ai/",
       "updated_at": "2026-12-24T22:42:17.592444Z"
     },
@@ -213,16 +213,6 @@
       "gives": "免费档每月 1000 点，普通搜索每次 1 点，按官方按量价折算",
       "url": "https://app.tavily.com/",
       "updated_at": "2026-12-24T22:42:17.592444Z"
-    },
-    {
-      "slug": "langsmith-managed-agents-202612",
-      "vendor": "LangSmith",
-      "cycle": "limited",
-      "region": "overseas",
-      "value_cny": 50,
-      "gives": "新用户 12 月 31 日前免费构建 Managed Agents，免费档含每月 7 美元 Fleet 模型额度 [2026-12-31 截止]",
-      "url": "https://smith.langchain.com/",
-      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "trae-cn-new",
@@ -265,22 +255,22 @@
       "updated_at": "2026-12-24T22:42:17.592444Z"
     },
     {
-      "slug": "nace-drex-monthly",
-      "vendor": "Nace Drex",
-      "cycle": "month",
-      "region": "overseas",
-      "value_cny": 33.33,
-      "gives": "注册满一个月后每月送 5 美元，按注册日发放，下次发放时清零",
-      "url": "https://nace.ai/",
-      "updated_at": "2026-12-30T10:11:28.470319Z"
-    },
-    {
       "slug": "nace-drex-new",
       "vendor": "Nace Drex",
       "cycle": "new",
       "region": "overseas",
       "value_cny": 33.33,
       "gives": "新账号通过验证后送 5 美元，可用于模型、文档解析和搜索，三个月有效",
+      "url": "https://nace.ai/",
+      "updated_at": "2026-12-30T10:11:28.470319Z"
+    },
+    {
+      "slug": "nace-drex-monthly",
+      "vendor": "Nace Drex",
+      "cycle": "month",
+      "region": "overseas",
+      "value_cny": 33.33,
+      "gives": "注册满一个月后每月送 5 美元，按注册日发放，下次发放时清零",
       "url": "https://nace.ai/",
       "updated_at": "2026-12-30T10:11:28.470319Z"
     },
@@ -582,7 +572,7 @@
       "value_cny": 2,
       "gives": "API 直连免绑卡 · 每模型每日 20 次请求（20 RPD / 200K TPD，20 RPM）RDU 高速开源推理",
       "url": "https://cloud.sambanova.ai/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "slug": "sense-raccoon-daily",
@@ -875,16 +865,6 @@
       "updated_at": "2026-12-24T22:42:17.592444Z"
     },
     {
-      "slug": "langsmith-raven-1-202612",
-      "vendor": "LangSmith",
-      "cycle": "limited",
-      "region": "overseas",
-      "value_cny": 0,
-      "gives": "智能体轨迹评估模型 raven-1 在 LangSmith 在线评估器中限免至 12 月 31 日 [2026-12-31 截止]",
-      "url": "https://smith.langchain.com/",
-      "updated_at": "2026-12-30T10:11:28.470319Z"
-    },
-    {
       "slug": "api-mistral-experiment",
       "vendor": "Mistral Studio (Free Mode)",
       "cycle": "month",
@@ -892,7 +872,7 @@
       "value_cny": 0,
       "gives": "API 直连免绑卡（需手机验证且允许数据用于改进模型）· 控制台动态分配免费速率与实验额度 + Codestral 免费补全",
       "url": "https://console.mistral.ai/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "slug": "nvidia-nim",
@@ -1035,26 +1015,6 @@
       "updated_at": "2026-12-24T22:42:17.592444Z"
     },
     {
-      "slug": "workbuddy-intl-deepseek-v41-flash-202612",
-      "vendor": "WorkBuddy 国际版",
-      "cycle": "limited",
-      "region": "overseas",
-      "value_cny": 0,
-      "gives": "国际版客户端可选用 DeepSeek-V4.1-Flash-1214，12 月底前免费使用 [2026-12-31 截止]",
-      "url": "https://www.workbuddy.ai/",
-      "updated_at": "2026-12-30T10:11:28.470319Z"
-    },
-    {
-      "slug": "qiniu-conatus-daily-202612",
-      "vendor": "七牛云",
-      "cycle": "limited",
-      "region": "domestic",
-      "value_cny": 0,
-      "gives": "实名认证用户每日可免费领 1 亿 Token 调用 Conatus 聚合模型，当日用尽报错不扣余额 [2026-12-31 截止]",
-      "url": "https://www.qiniu.com/products/ai-token-api",
-      "updated_at": "2026-12-30T10:11:28.470319Z"
-    },
-    {
       "slug": "qwenwork-new",
       "vendor": "千问办公",
       "cycle": "new",
@@ -1063,26 +1023,6 @@
       "gives": "新用户首次注册送 300 通用积分，有效期 3 个月，可用于办公任务与对话",
       "url": "https://tongyi.aliyun.com/",
       "updated_at": "2026-12-24T22:42:17.592444Z"
-    },
-    {
-      "slug": "huawei-codearts-checkin-2026",
-      "vendor": "华为云码道",
-      "cycle": "limited",
-      "region": "domestic",
-      "value_cny": 0,
-      "gives": "积分制个人体验版每天签到领 50 积分，畅享/尊享版更高，当天用完，活动到 12 月 31 日 [2026-12-31 截止]",
-      "url": "https://www.huaweicloud.com/product/codearts.html",
-      "updated_at": "2026-12-30T10:11:28.470319Z"
-    },
-    {
-      "slug": "wechat-cloudbase-2026",
-      "vendor": "微信小程序云开发",
-      "cycle": "limited",
-      "region": "domestic",
-      "value_cny": 0,
-      "gives": "成长计划第二期送 10 亿词元和 10 万张生图，12月24日起限小程序及云开发控制台调用，6个月有效 [2026-12-31 截止]",
-      "url": "https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/basis/getting-started.html",
-      "updated_at": "2026-12-30T10:11:28.470319Z"
     },
     {
       "slug": "zhipu-flash",

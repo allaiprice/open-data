@@ -1,7 +1,7 @@
 {
   "license": "CC-BY-4.0",
   "source": "https://allaiprice.com/en/coding",
-  "synced_at": "2026-12-31T08:28:52.222Z",
+  "synced_at": "2027-01-01T08:50:07.385Z",
   "count": 68,
   "plans": [
     {
@@ -15,7 +15,7 @@
       "peak_rule": "¥29–¥49/月起 · 原独立 Coding Plan 升级为多模态 M Plan / Token Plan",
       "models_supported": "MiniMax M4 / M3.1 Flash / DeepSeek-V4.1-Flash",
       "source_url": "https://platform.minimaxi.com/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "zhipu:glm-coding-max",
@@ -28,7 +28,7 @@
       "peak_rule": "¥1,078/月（年付 ¥862.4/月，国际站 $168/月）· 14x Lite 额度（每 5h 28,000 Credits）· 非高峰（工作日 14:00–18:00 外）5 折",
       "models_supported": "GLM-5.4 / GLM-5.3 / GLM-5.3-Flash",
       "source_url": "https://open.bigmodel.cn/glm-coding",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "deepseek:offpeak-direct",
@@ -41,7 +41,7 @@
       "peak_rule": "按量直连折算参考（非固定包月）· 仅工作日 UTC 01:00–04:00 & 06:00–10:00 高峰，其余全部时段含周末半价 + 缓存 0.1x",
       "models_supported": "DeepSeek-V4 Pro / DeepSeek-V4.1 Flash",
       "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "alibaba:token-plan-lite",
@@ -54,7 +54,7 @@
       "peak_rule": "¥39/月 · 原 ¥40 Coding Lite 已停售，全面切换按 Token 计费多模型套餐",
       "models_supported": "Qwen4-Max / Qwen4-Coder / DeepSeek-V4 / GLM-5.4",
       "source_url": "https://bailian.console.aliyun.com/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "volcengine:ark-coding-pro",
@@ -67,7 +67,7 @@
       "peak_rule": "¥200/月 · 90,000 次/月高并发多模型编程池 · 按次计费（缓存不折算）",
       "models_supported": "Doubao-Seed-Code / DeepSeek-V4 / GLM-5.4 / Kimi K3",
       "source_url": "https://www.volcengine.com/product/ark",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "alibaba:qwen-coding-pro",
@@ -80,7 +80,7 @@
       "peak_rule": "¥200/月 · 90,000 次/月 · 按次计费（长上下文多轮缓存不折算；亦可换选 Token Plan）",
       "models_supported": "Qwen4-Max / Qwen4-Coder / GLM-5.4 / Kimi K3",
       "source_url": "https://bailian.console.aliyun.com/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "volcengine:ark-coding-lite",
@@ -93,7 +93,7 @@
       "peak_rule": "¥40/月 · 18,000 次/月 · 按次计费（缓存不折算）",
       "models_supported": "Doubao-Seed-Code / DeepSeek-V4 / GLM-5.4 / Kimi K3",
       "source_url": "https://www.volcengine.com/product/ark",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "zhipu:glm-coding-pro",
@@ -106,7 +106,7 @@
       "peak_rule": "¥538/月（年付 ¥430.4/月，国际站 $80/月）· 6x Lite 额度（每 5h 12,000 Credits）· 非高峰 5 折",
       "models_supported": "GLM-5.4 / GLM-5.3 / GLM-5.3-Flash",
       "source_url": "https://open.bigmodel.cn/glm-coding",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "minimax:coding-pro",
@@ -119,7 +119,7 @@
       "peak_rule": "¥119/月 · 5h 滚动多模态编程与 Agent 配额池 · 夜间闲时折扣友好",
       "models_supported": "MiniMax M4 / M3.1 Flash",
       "source_url": "https://platform.minimaxi.com/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "tencent:lkeap-coding-pro",
@@ -132,7 +132,7 @@
       "peak_rule": "¥200/月 · 5x 编程高配额 + 更高 RPM 并发 · 按次计费（缓存不折算）",
       "models_supported": "Hunyuan-T1 / DeepSeek-V4 / GLM-5.4 / Kimi K3",
       "source_url": "https://cloud.tencent.com/product/lkeap",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "baidu:qianfan-coding-pro",
@@ -145,20 +145,7 @@
       "peak_rule": "¥200/月 · 高额编程调用池 · 兼容 Anthropic / OpenAI 协议",
       "models_supported": "ERNIE / DeepSeek-V4 / Qwen4-Coder / GLM-5.4",
       "source_url": "https://cloud.baidu.com/product/wenxinworkshop",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
-    },
-    {
-      "plan_key": "jdcloud:coding-plan",
-      "vendor": "京东云 (JoyCode)",
-      "plan_name": "京东云 Coding Plan",
-      "monthly_usd": 6,
-      "included_tokens_m": 300,
-      "effective_usd_per_100m": 2,
-      "api_value_multiplier": 30,
-      "peak_rule": "¥40/月 · 企业级多模型编程接口 · 按次计费（缓存不折算）",
-      "models_supported": "DeepSeek-V4 / Qwen4-Coder / GLM-5.4",
-      "source_url": "https://www.jdcloud.com/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "tencent:lkeap-coding-lite",
@@ -171,7 +158,20 @@
       "peak_rule": "¥40/月 · 兼容 Claude Code / OpenCode · 按次计费（部分向 Token Plan 迁移，以控制台为准）",
       "models_supported": "Hunyuan-T1 / DeepSeek-V4 / GLM-5.4 / Kimi K3",
       "source_url": "https://cloud.tencent.com/product/lkeap",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
+    },
+    {
+      "plan_key": "jdcloud:coding-plan",
+      "vendor": "京东云 (JoyCode)",
+      "plan_name": "京东云 Coding Plan",
+      "monthly_usd": 6,
+      "included_tokens_m": 300,
+      "effective_usd_per_100m": 2,
+      "api_value_multiplier": 30,
+      "peak_rule": "¥40/月 · 企业级多模型编程接口 · 按次计费（缓存不折算）",
+      "models_supported": "DeepSeek-V4 / Qwen4-Coder / GLM-5.4",
+      "source_url": "https://www.jdcloud.com/",
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "baidu:qianfan-coding-lite",
@@ -184,7 +184,7 @@
       "peak_rule": "¥40/月 · 多模型 CLI 聚合包月 · 按次计费（缓存不折算）",
       "models_supported": "ERNIE / DeepSeek-V4 / Qwen4-Coder",
       "source_url": "https://cloud.baidu.com/product/wenxinworkshop",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "infini:coding-plan",
@@ -197,7 +197,7 @@
       "peak_rule": "¥40–¥58/月 · 多国产旗舰开源编程模型统一入口",
       "models_supported": "DeepSeek-V4 / Qwen4-Coder / GLM-5.4 / Kimi K3",
       "source_url": "https://cloud.infini-ai.com/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "kimi:coding-pro",
@@ -210,7 +210,7 @@
       "peak_rule": "¥199/月 · 高额 Kimi Code 配额 · 原生兼容 Claude Code 与 Prompt Cache",
       "models_supported": "Kimi K3.1 Pro / Kimi K3.2 Flash",
       "source_url": "https://www.kimi.com/code",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "huawei:maas-coding",
@@ -223,7 +223,7 @@
       "peak_rule": "¥39–¥49/月 · 昇腾高吞吐推理池 · 兼容 Claude Code / Cline",
       "models_supported": "DeepSeek-V4 / Qwen4-Coder / GLM-5.4",
       "source_url": "https://www.huaweicloud.com/product/modelarts/studio.html",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "kimi:coding-plan",
@@ -236,7 +236,7 @@
       "peak_rule": "¥99/月起（注：¥49 Go 档不含 Kimi Code）· 原生兼容 Claude Code · 支持 Prompt Cache",
       "models_supported": "Kimi K3.1 Pro / Kimi K3.2 Flash",
       "source_url": "https://www.kimi.com/code",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "siliconflow:pro-pack",
@@ -249,7 +249,7 @@
       "peak_rule": "¥99 按量充值折算参考（无月费锁死）· 高并发 RPM · 真实按 Token 计费支持 Prompt Cache",
       "models_supported": "DeepSeek-V4 / Qwen4-Coder / GLM-5.4 / Kimi K3",
       "source_url": "https://cloud.siliconflow.cn/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "zhipu:glm-coding-lite",
@@ -262,7 +262,7 @@
       "peak_rule": "¥118/月（年付 ¥94.4/月，国际站 $18/月）· 每 5h 2,000 Credits / 周 10,000 · 非高峰时段 5 折",
       "models_supported": "GLM-5.4 / GLM-5.3 / GLM-5.3-Flash",
       "source_url": "https://open.bigmodel.cn/glm-coding",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "google:ai-plus",
@@ -275,7 +275,7 @@
       "peak_rule": "$4.99/月 轻享档 · Gemini App + 400GB 云盘 · 支持 Gemini CLI 基础额度",
       "models_supported": "Gemini 4 Neon / Gemini 4 Hydrogen",
       "source_url": "https://one.google.com/about/google-ai-plans/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "mistral:le-chat-pro",
@@ -288,7 +288,7 @@
       "peak_rule": "$14.99/月 · Mistral 统一品牌 Vibe（原 Le Chat）· 高速 Codestral / Devstral 编程助手",
       "models_supported": "Mistral Large 4 / Codestral / Devstral",
       "source_url": "https://mistral.ai/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "github:copilot-max",
@@ -314,7 +314,7 @@
       "peak_rule": "每席位 3,900 共享 AI Credits/月（按 Token 含缓存折算）+ 组织知识库与 PR 审查",
       "models_supported": "Claude Opus 5.6 / Sonnet 5.6 / GPT-6.3 Astra / Gemini 4",
       "source_url": "https://github.com/features/copilot/plans",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "github:copilot-pro-plus",
@@ -366,7 +366,7 @@
       "peak_rule": "重度 Agent / 深度研究最高配额 · 极速优先队列",
       "models_supported": "GPT-6.3 Astra Pro / Codex / Deep Research",
       "source_url": "https://chatgpt.com/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "github:copilot-business",
@@ -379,7 +379,7 @@
       "peak_rule": "每席位 1,900 共享 AI Credits/月（$0.01/credit，按 Token 含缓存折算）+ 无限代码补全",
       "models_supported": "Claude Sonnet 5.6 / GPT-6.3 Astra / Gemini 4",
       "source_url": "https://github.com/features/copilot/plans",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "cursor:plus",
@@ -434,6 +434,19 @@
       "updated_at": "2026-12-25T19:08:26.256678Z"
     },
     {
+      "plan_key": "perplexity:max",
+      "vendor": "Perplexity",
+      "plan_name": "Perplexity Max",
+      "monthly_usd": 200,
+      "included_tokens_m": 2100,
+      "effective_usd_per_100m": 9.52,
+      "api_value_multiplier": 63,
+      "peak_rule": "无限 Deep Research + Labs + Comet 优先通道",
+      "models_supported": "Claude Opus 5.6 / GPT-6.3 / Sonar Reasoning",
+      "source_url": "https://www.perplexity.ai/pro",
+      "updated_at": "2027-01-01T03:38:05.922377Z"
+    },
+    {
       "plan_key": "trae:ultra",
       "vendor": "TRAE (ByteDance)",
       "plan_name": "TRAE Ultra",
@@ -447,19 +460,6 @@
       "updated_at": "2026-12-25T19:08:26.256678Z"
     },
     {
-      "plan_key": "perplexity:max",
-      "vendor": "Perplexity",
-      "plan_name": "Perplexity Max",
-      "monthly_usd": 200,
-      "included_tokens_m": 2100,
-      "effective_usd_per_100m": 9.52,
-      "api_value_multiplier": 63,
-      "peak_rule": "无限 Deep Research + Labs + Comet 优先通道",
-      "models_supported": "Claude Opus 5.6 / GPT-6.3 / Sonar Reasoning",
-      "source_url": "https://www.perplexity.ai/pro",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
-    },
-    {
       "plan_key": "augment:developer",
       "vendor": "Augment Code",
       "plan_name": "Augment Code Developer",
@@ -470,7 +470,7 @@
       "peak_rule": "~$50/月 高配信用池 · Remote Agent + 全仓语义索引",
       "models_supported": "Claude Sonnet 5.6 / Opus 5.6 / Proprietary Context Engine",
       "source_url": "https://www.augmentcode.com/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "cursor:ultra",
@@ -509,7 +509,7 @@
       "peak_rule": "$125/席/月（年付 $100）· 5x Team 标准配额 · 原生含 Claude Code 高频额度",
       "models_supported": "Claude Opus 5.6 / Sonnet 5.6 / Haiku 5.5",
       "source_url": "https://claude.com/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "zed:pro",
@@ -522,7 +522,7 @@
       "peak_rule": "$10/月（含 $5 官方 Token 信用 + 无限预测编辑；超额按原厂价 +10% 按量计费）",
       "models_supported": "Claude Sonnet 5.6 / GPT-6.3 / Zeta Edit Prediction",
       "source_url": "https://zed.dev/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "jetbrains:ai-ultimate",
@@ -535,7 +535,7 @@
       "peak_rule": "$30/月（年付 $300；企业版 $60/席）· 高额 Junie Agent 积分池 · 按积分扣费（缓存不折算）",
       "models_supported": "Claude Opus 5.6 / Sonnet 5.6 / GPT-6.3 / Gemini 4",
       "source_url": "https://www.jetbrains.com/ai-ides/buy/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "jetbrains:ai-pro",
@@ -548,20 +548,7 @@
       "peak_rule": "$10/月 · IDEA / PyCharm / GoLand 原生集成 + Junie Agent · 按积分扣费（缓存不折算）",
       "models_supported": "Claude Sonnet 5.6 / GPT-6.3 / Gemini 4 / Mellum",
       "source_url": "https://www.jetbrains.com/ai-ides/buy/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
-    },
-    {
-      "plan_key": "perplexity:pro",
-      "vendor": "Perplexity",
-      "plan_name": "Perplexity Pro",
-      "monthly_usd": 20,
-      "included_tokens_m": 180,
-      "effective_usd_per_100m": 11.11,
-      "api_value_multiplier": 54,
-      "peak_rule": "$20/月 · 高频联网深度检索（注：2026-02 起已取消原每月 $5 Sonar API 赠金，API 独立按量计费）",
-      "models_supported": "Sonar / Claude Sonnet 5.6 / GPT-6.3 / Grok 4.7",
-      "source_url": "https://www.perplexity.ai/pro",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "augment:indie",
@@ -574,7 +561,7 @@
       "peak_rule": "$20/月起 · 超大型代码库语义上下文引擎 · 按信用用量池扣费",
       "models_supported": "Claude Sonnet 5.6 / Opus 5.6 / Proprietary Context Engine",
       "source_url": "https://www.augmentcode.com/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "trae:pro",
@@ -590,6 +577,19 @@
       "updated_at": "2026-12-25T19:08:26.256678Z"
     },
     {
+      "plan_key": "perplexity:pro",
+      "vendor": "Perplexity",
+      "plan_name": "Perplexity Pro",
+      "monthly_usd": 20,
+      "included_tokens_m": 180,
+      "effective_usd_per_100m": 11.11,
+      "api_value_multiplier": 54,
+      "peak_rule": "$20/月 · 高频联网深度检索（注：2026-02 起已取消原每月 $5 Sonar API 赠金，API 独立按量计费）",
+      "models_supported": "Sonar / Claude Sonnet 5.6 / GPT-6.3 / Grok 4.7",
+      "source_url": "https://www.perplexity.ai/pro",
+      "updated_at": "2027-01-01T03:38:05.922377Z"
+    },
+    {
       "plan_key": "kiro:pro-plus",
       "vendor": "AWS Kiro",
       "plan_name": "Kiro Pro+",
@@ -600,7 +600,7 @@
       "peak_rule": "2,000 统一 Credits/月 · 规范驱动 Agent 开发（Bedrock 原生托管）",
       "models_supported": "Claude Sonnet 5.6 / Opus 5.6 (Bedrock)",
       "source_url": "https://kiro.dev/pricing/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "devin:cloud-team",
@@ -616,19 +616,6 @@
       "updated_at": "2026-12-25T19:08:26.256678Z"
     },
     {
-      "plan_key": "kiro:pro-max",
-      "vendor": "AWS Kiro",
-      "plan_name": "Kiro Pro Max",
-      "monthly_usd": 100,
-      "included_tokens_m": 900,
-      "effective_usd_per_100m": 11.11,
-      "api_value_multiplier": 54,
-      "peak_rule": "5,000 统一 Credits/月 · 高并发规范驱动 Agent 开发",
-      "models_supported": "Claude Sonnet 5.6 / Opus 5.6 (Bedrock)",
-      "source_url": "https://kiro.dev/pricing/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
-    },
-    {
       "plan_key": "cursor:super",
       "vendor": "Grok Build（原 Cursor）",
       "plan_name": "Grok Build Super（15x）",
@@ -639,7 +626,20 @@
       "peak_rule": "The X Subscription 15x 高频编程池 + Tab 无限补全 · 按额度计费（缓存不折算注意超池）",
       "models_supported": "Claude Sonnet 5.6 / GPT-6.3 Astra / Grok 4.7 / Gemini 4",
       "source_url": "https://grok.com/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
+    },
+    {
+      "plan_key": "kiro:pro-max",
+      "vendor": "AWS Kiro",
+      "plan_name": "Kiro Pro Max",
+      "monthly_usd": 100,
+      "included_tokens_m": 900,
+      "effective_usd_per_100m": 11.11,
+      "api_value_multiplier": 54,
+      "peak_rule": "5,000 统一 Credits/月 · 高并发规范驱动 Agent 开发",
+      "models_supported": "Claude Sonnet 5.6 / Opus 5.6 (Bedrock)",
+      "source_url": "https://kiro.dev/pricing/",
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "kiro:power",
@@ -652,20 +652,7 @@
       "peak_rule": "10,000 统一 Credits/月 · 重度规范驱动 Agent 开发",
       "models_supported": "Claude Sonnet 5.6 / Opus 5.6 (Bedrock)",
       "source_url": "https://kiro.dev/pricing/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
-    },
-    {
-      "plan_key": "cursor:teams",
-      "vendor": "Grok Build（原 Cursor）",
-      "plan_name": "Grok Build Teams (Premium Seat)",
-      "monthly_usd": 30,
-      "included_tokens_m": 260,
-      "effective_usd_per_100m": 11.54,
-      "api_value_multiplier": 52,
-      "peak_rule": "$30/席/月起（可选 Super $100 / Ultra $200 席位）· 团队隐私模式 + SSO 集中计费",
-      "models_supported": "Claude Sonnet 5.6 / GPT-6.3 Astra / Grok 4.7 / Gemini 4",
-      "source_url": "https://grok.com/",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "cursor:premium",
@@ -681,6 +668,19 @@
       "updated_at": "2026-12-25T19:08:26.256678Z"
     },
     {
+      "plan_key": "cursor:teams",
+      "vendor": "Grok Build（原 Cursor）",
+      "plan_name": "Grok Build Teams (Premium Seat)",
+      "monthly_usd": 30,
+      "included_tokens_m": 260,
+      "effective_usd_per_100m": 11.54,
+      "api_value_multiplier": 52,
+      "peak_rule": "$30/席/月起（可选 Super $100 / Ultra $200 席位）· 团队隐私模式 + SSO 集中计费",
+      "models_supported": "Claude Sonnet 5.6 / GPT-6.3 Astra / Grok 4.7 / Gemini 4",
+      "source_url": "https://grok.com/",
+      "updated_at": "2027-01-01T03:38:05.922377Z"
+    },
+    {
       "plan_key": "factory:pro",
       "vendor": "Factory",
       "plan_name": "Factory Droid Pro",
@@ -691,7 +691,7 @@
       "peak_rule": "$20/月 · 5h / 7d / 30d 滚动限速窗口（超限回退开源 Droid Core）",
       "models_supported": "Claude Opus 5.6 / Sonnet 5.6 / GPT-6.3 / GLM-5.4",
       "source_url": "https://factory.com/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "openai:business",
@@ -704,20 +704,7 @@
       "peak_rule": "$25/席/月（年付 $20）· 团队工作区默认不训练数据 · 含 Codex CLI 席位",
       "models_supported": "GPT-6.3 Astra / GPT-6.2 Sol / Codex",
       "source_url": "https://chatgpt.com/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
-    },
-    {
-      "plan_key": "warp:build",
-      "vendor": "Warp",
-      "plan_name": "Warp Build (原 Warp Pro)",
-      "monthly_usd": 20,
-      "included_tokens_m": 160,
-      "effective_usd_per_100m": 12.5,
-      "api_value_multiplier": 48,
-      "peak_rule": "$20/月（年付约 $18）· 1,500 月度 AI Credits · 终端自主 Agent 排障与命令生成",
-      "models_supported": "Claude Sonnet 5.6 / GPT-6.3 / Gemini 4",
-      "source_url": "https://www.warp.dev/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "devin:desktop-pro",
@@ -733,6 +720,19 @@
       "updated_at": "2026-12-25T19:08:26.256678Z"
     },
     {
+      "plan_key": "warp:build",
+      "vendor": "Warp",
+      "plan_name": "Warp Build (原 Warp Pro)",
+      "monthly_usd": 20,
+      "included_tokens_m": 160,
+      "effective_usd_per_100m": 12.5,
+      "api_value_multiplier": 48,
+      "peak_rule": "$20/月（年付约 $18）· 1,500 月度 AI Credits · 终端自主 Agent 排障与命令生成",
+      "models_supported": "Claude Sonnet 5.6 / GPT-6.3 / Gemini 4",
+      "source_url": "https://www.warp.dev/pricing",
+      "updated_at": "2027-01-01T03:38:05.922377Z"
+    },
+    {
       "plan_key": "claude:team-standard",
       "vendor": "Anthropic",
       "plan_name": "Claude Team Standard",
@@ -743,7 +743,7 @@
       "peak_rule": "$25/席/月（年付 $20）· 团队工作区 5h + 周滚动配额 · 含 Claude Code",
       "models_supported": "Claude Opus 5.6 / Sonnet 5.6 / Haiku 5.5",
       "source_url": "https://claude.com/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "replit:pro",
@@ -756,7 +756,7 @@
       "peak_rule": "$100/月起（年付 $90）· 替代旧版 Teams · 支持最多 15 人协作与 $100 共享信用池",
       "models_supported": "Claude Sonnet 5.6 / GPT-6.3 / Replit Agent",
       "source_url": "https://replit.com/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "vercel:v0-plus",
@@ -769,7 +769,7 @@
       "peak_rule": "$30/席/月（替代旧版 $20 Premium）· 含 $30 生成信用 + 每日 $2 登录赠金",
       "models_supported": "v0 Mini / v0 Pro / v0 Max / Claude",
       "source_url": "https://v0.app/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "replit:core",
@@ -782,7 +782,7 @@
       "peak_rule": "$20/月含 $20 算力与 Agent 信用（年付 $18）· 按 Effort 难度分级扣费",
       "models_supported": "Claude Sonnet 5.6 / GPT-6.3 / Replit Agent",
       "source_url": "https://replit.com/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "openai:pro-100",
@@ -821,7 +821,7 @@
       "peak_rule": "$8/月 入门级官方订阅 · 轻量代码与日常问答 · 按次窗口限流",
       "models_supported": "GPT-6.2 Sol / GPT-6 Luna",
       "source_url": "https://chatgpt.com/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "openai:plus-codex",
@@ -860,7 +860,7 @@
       "peak_rule": "$25/月 · 100 月度信用 + 每日 5 免费构建信用 · 按消息扣费（缓存不折算）",
       "models_supported": "Claude Sonnet 5.6 / Gemini 4 / Lovable Agent",
       "source_url": "https://lovable.dev/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     },
     {
       "plan_key": "kiro:pro",
@@ -886,7 +886,7 @@
       "peak_rule": "$25/月（年付约 $18–$21）· 10M 浏览器端全栈生成 Token · 零配置 WebContainer 预览",
       "models_supported": "Claude Sonnet 5.6 / GPT-6.3",
       "source_url": "https://bolt.new/pricing",
-      "updated_at": "2026-12-31T07:47:14.116715Z"
+      "updated_at": "2027-01-01T03:38:05.922377Z"
     }
   ]
 }
