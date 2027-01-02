@@ -1,6 +1,6 @@
 # Equity-Free AI & Cloud Startup Credits (28 Grants)
 
-> Auto-synced from [AllAIPrice Welfare Hub](https://allaiprice.com/en/welfare) · Updated `2027-01-01` · License: CC-BY-4.0
+> Auto-synced from [AllAIPrice Welfare Hub](https://allaiprice.com/en/welfare) · Updated `2027-01-02` · License: CC-BY-4.0
 
 | Program | Region | Max Est. CNY | Details | Official |
 | --- | --- | ---: | --- | --- |

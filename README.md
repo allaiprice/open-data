@@ -23,7 +23,7 @@ Daily machine-readable **JSON & Markdown** snapshots of global AI pricing benchm
 | **Official LLM API Pricing** | 250 | [models-summary.json](data/models-summary.json) | — | [allaiprice.com/en/models](https://allaiprice.com/en/models) |
 | **AI Pricing Ecosystem Radar** | 125 | [ecosystem-directory.json](data/ecosystem-directory.json) | — | [allaiprice.com/en/ecosystem](https://allaiprice.com/en/ecosystem) |
 
-_Last synced: `2027-01-01T08:50:07.385Z`_
+_Last synced: `2027-01-02T08:16:20.584Z`_
 <!-- STATS:END -->
 
 ---
